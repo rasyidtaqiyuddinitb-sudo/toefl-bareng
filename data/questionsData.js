@@ -517,6 +517,104 @@ Woman: Not this week. You can switch online yourself, but do it today, before so
       minKata: 100
     },
 
+    {
+      id: "w-004",
+      tipe: "build-sentence",
+      judul: "Around the Library",
+      penulis: "Claude",
+      kalimat: [
+        {
+          awal: "I can't find the book for our history assignment.",
+          jawaban: "Have you / checked / the reserve shelf / near the front desk?"
+        },
+        {
+          awal: "The study rooms are always full.",
+          jawaban: "You should / book one / online / a day in advance."
+        },
+        {
+          awal: "Why did you leave the library so early?",
+          jawaban: "Because / my laptop battery / was / almost empty."
+        },
+        {
+          awal: "This article isn't available on the shelf.",
+          jawaban: "Did you know / that / you can / request it online?"
+        },
+        {
+          awal: "I returned my books a week late.",
+          jawaban: "How much / did / you / have to pay?"
+        }
+      ]
+    },
+    {
+      id: "w-005",
+      tipe: "build-sentence",
+      judul: "Making Weekend Plans",
+      penulis: "Claude",
+      kalimat: [
+        {
+          awal: "We're going hiking on Saturday.",
+          jawaban: "Do you mind / if / I / come with you?"
+        },
+        {
+          awal: "Did you enjoy the art exhibition?",
+          jawaban: "I did, / but / it was / more crowded / than I expected."
+        },
+        {
+          awal: "I might not be able to join dinner tonight.",
+          jawaban: "Let me / know / if / your plans / change."
+        },
+        {
+          awal: "The weather looks bad for the picnic.",
+          jawaban: "We could / move it / to my apartment / instead."
+        },
+        {
+          awal: "Sara is organizing the trip.",
+          jawaban: "Do you know / when / she needs / our answer?"
+        }
+      ]
+    },
+    {
+      id: "w-006",
+      tipe: "email",
+      judul: "Missing a Class",
+      penulis: "Claude",
+      situasi: "You will miss your economics class next Tuesday because you have a medical appointment that cannot be moved. A short quiz is scheduled for that day.",
+      kepada: "Professor Grant",
+      subjek: "Absence on Tuesday",
+      poin: ["Explain why you will be absent.", "Ask whether you can take the quiz at another time.", "Say how you will catch up on the lesson."],
+      waktuMenit: 7
+    },
+    {
+      id: "w-007",
+      tipe: "email",
+      judul: "An Order That Arrived Damaged",
+      penulis: "Claude",
+      situasi: "You ordered a desk lamp from an online store. It arrived yesterday with a cracked base, and you need it for studying.",
+      kepada: "Customer Service",
+      subjek: "Damaged desk lamp",
+      poin: ["Say what you ordered and when it arrived.", "Describe the damage.", "Say what you would like the store to do."],
+      waktuMenit: 7
+    },
+    {
+      id: "w-008",
+      tipe: "discussion",
+      judul: "Should Attendance Be Required?",
+      penulis: "Claude",
+      pertanyaanDosen: `Some universities require students to attend classes, while others let students decide. Should attendance be required in university courses? Why or why not?`,
+      diskusi: [
+        {
+          nama: "Maya",
+          pendapat: "I think it should be required. Students learn a lot from class discussions, and some would stay home if nothing pushed them to come."
+        },
+        {
+          nama: "Daniel",
+          pendapat: "I don't agree. University students are adults. Those who work or learn well on their own should be judged by their results."
+        }
+      ],
+      waktuMenit: 10,
+      minKata: 100
+    },
+
     // TAMBAHKAN SOAL BARU DI SINI (WRITING)
   ],
 
@@ -550,6 +648,49 @@ Woman: Not this week. You can switch online yourself, but do it today, before so
         "Some people say studying in a group is better than studying alone. Do you agree? Why or why not?",
         "Do you think universities should require students to do group projects? Why?"
       ],
+      bicara: 45
+    },
+
+    {
+      id: "s-003",
+      tipe: "listen-repeat",
+      judul: "Orientation at the Gym",
+      penulis: "Claude",
+      situasi: "You are training to work at the campus gym. Listen to your manager and repeat each sentence exactly.",
+      kalimat: ["Welcome to the campus gym.", "Lockers are next to the entrance.", "Please bring a towel to every class.", "The swimming pool closes at nine in the evening.", "Return all equipment to the racks after you finish.", "If a machine is not working, tell a staff member right away.", "New members are required to attend a short safety session before using the weight room."]
+    },
+    {
+      id: "s-004",
+      tipe: "listen-repeat",
+      judul: "Working at a Campus Cafe",
+      penulis: "Claude",
+      situasi: "You are learning to serve customers at a campus cafe. Listen to your coworker and repeat each sentence exactly.",
+      kalimat: ["Good morning, how are you?", "What can I get for you?", "Would you like that hot or iced?", "The sandwiches are in the case on your right.", "We offer a small discount if you bring your own cup.", "Your order will be ready at the counter in a few minutes.", "Please keep your receipt in case there is a problem with your order."]
+    },
+    {
+      id: "s-005",
+      tipe: "listen-repeat",
+      judul: "A Visit to the Science Museum",
+      penulis: "Claude",
+      situasi: "You are preparing to lead visitors through a science museum. Listen to the guide and repeat each sentence exactly.",
+      kalimat: ["The tour starts here.", "Please stay with your group.", "You may take photos without a flash.", "The planetarium show begins at half past two.", "Food and drinks are not allowed inside the exhibit halls.", "Children under ten should be accompanied by an adult at all times.", "Before we go upstairs, let me point out the model of the first steam engine."]
+    },
+    {
+      id: "s-006",
+      tipe: "interview",
+      judul: "Using Technology",
+      penulis: "Claude",
+      situasi: "You have agreed to take part in a study about technology in daily life. A researcher will ask you a few questions.",
+      pertanyaan: ["Thanks for joining. Which device do you use most often?", "Can you tell me about a time technology helped you solve a problem?", "Some people say smartphones make it harder to concentrate. Do you agree? Why or why not?", "Do you think schools should limit phone use during class? Why?"],
+      bicara: 45
+    },
+    {
+      id: "s-007",
+      tipe: "interview",
+      judul: "Life in Your City",
+      penulis: "Claude",
+      situasi: "You are speaking with a researcher who is studying city life. The researcher will ask you a few questions.",
+      pertanyaan: ["Thank you for your time. How do you usually get around your city?", "Can you describe a place in your city that you enjoy visiting?", "Some people prefer living in a big city to living in a small town. Which do you prefer, and why?", "Should city governments spend more money on parks? Why or why not?"],
       bicara: 45
     },
 
