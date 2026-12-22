@@ -317,6 +317,7 @@ app.post('/api/tts', async (req, res) => {
 });
 
 // Serve only the static frontend directories
+app.use('/assets', express.static(path.join(__dirname, 'assets')));
 app.use('/audio', express.static(path.join(__dirname, 'audio')));
 app.use('/css', express.static(path.join(__dirname, 'css')));
 app.use('/data', express.static(path.join(__dirname, 'data')));

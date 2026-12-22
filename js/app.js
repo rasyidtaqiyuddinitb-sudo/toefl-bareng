@@ -185,10 +185,30 @@
           h("ul", null, semua.map((m) => h("li", null, m)))));
     }
 
-    document.getElementById("kaki").append(
-      h("h2", null, "Credits / Tim Pembuat"),
-      h("ul", { class: "tim" }, (T.tim || []).map((a) => h("li", null, h("strong", null, a.nama), ` · ${a.peran}`))),
-      h("p", { class: "redup" }, "Website latihan kelompok, format TOEFL iBT 2026. Tidak berafiliasi dengan ETS; TOEFL iBT adalah merek dagang ETS."));
+    isiCredits(document.getElementById("kaki"));
+  }
+
+  /** Footer: identitas pemilik, tim, dan hak cipta. Datanya di data/team.js */
+  function isiCredits(kaki) {
+    const p = T.pemilik || {};
+    const tim = T.tim || [];
+    const tautan = [["GitHub", p.github], ["LinkedIn", p.linkedin], ["Instagram", p.instagram], ["Email", p.email && `mailto:${p.email}`]]
+      .filter(([, url]) => url)
+      .map(([label, url]) => h("a", { href: url, target: "_blank", rel: "noopener" }, label));
+
+    kaki.append(
+      h("div", { class: "kredit" },
+        h("img", { class: "kredit-logo", src: "assets/logo.png", alt: "", width: 96, height: 96 }),
+        h("div", null,
+          h("p", { class: "kredit-label" }, "Dibuat oleh"),
+          h("h2", null, p.nama),
+          h("p", null, [p.peran, p.instansi].filter(Boolean).join(" · ")),
+          h("p", { class: "kredit-tautan" }, tautan))),
+      tim.length ? h("div", null,
+        h("p", { class: "kredit-label" }, "Kontributor"),
+        h("ul", { class: "tim" }, tim.map((a) => h("li", null, h("strong", null, a.nama), ` · ${a.peran}`)))) : "",
+      h("p", { class: "redup kredit-hak" },
+        `© ${new Date().getFullYear()} ${p.nama}. Website latihan TOEFL iBT format 2026. Tidak berafiliasi dengan ETS; TOEFL iBT adalah merek dagang ETS.`));
   }
 
   T.render = render;

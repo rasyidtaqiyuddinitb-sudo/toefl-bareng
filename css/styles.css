@@ -1008,3 +1008,14 @@ input[type="text"].rumpang.salah { background: var(--merah-latar); border-color:
     font-size: .84rem;
   }
 }
+
+/* ---------- Logo & Credits ---------- */
+.merek-logo { width: 44px; height: 44px; border-radius: 50%; background: #FFFFFF; object-fit: cover; flex: none; }
+.merek-teks small { display: block; font-size: .72rem; font-weight: 400; opacity: .8; line-height: 1.2; }
+.kredit { display: flex; flex-wrap: wrap; gap: 1.25rem; align-items: center; margin-bottom: 1rem; }
+.kredit p { margin: 0; }
+.kredit h2 { margin: 0; font-size: 1.3rem; }
+.kredit-logo { width: 96px; height: 96px; border-radius: 50%; background: #FFFFFF; border: 1px solid var(--garis); }
+.kredit-label { font-size: .75rem; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; color: var(--redup); }
+.kredit-tautan { display: flex; flex-wrap: wrap; gap: 1rem; }
+.kredit-hak { border-top: 1px solid var(--garis); padding-top: .8rem; font-size: .85rem; }
