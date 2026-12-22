@@ -3,12 +3,38 @@
   const { h } = T;
   const HURUF = "ABCDEF";
 
-  /** Untuk Listen and Choose a Response: ucapan hanya terdengar. */
-  function tombolDengar(ucapan) {
-    const status = h("span", { class: "redup", role: "status" });
-    return h("div", { class: "baris" },
-      h("button", { class: "btn sekunder", type: "button", onclick: () => T.audio.ucapkan(ucapan, (t) => (status.textContent = t), () => {}) }, "▶ Dengarkan"),
-      status);
+  /** Untuk Listen and Choose a Response: ucapan diputar lewat playAudio/stopAudio. */
+  function tombolDengar(ucapan, audioUrl) {
+    const status = h("span", { class: "audio-status", role: "status" });
+    const btnStop = h("button", {
+      class: "btn sekunder btn-kecil",
+      type: "button",
+      disabled: true,
+      onclick: () => {
+        T.audio.stopAudio();
+        btnStop.disabled = true;
+        status.textContent = "Dihentikan.";
+      }
+    }, "■ Stop");
+
+    const btnPlay = h("button", {
+      class: "btn btn-kecil",
+      type: "button",
+      onclick: () => {
+        btnStop.disabled = false;
+        T.audio.playAudio({ audioUrl: audioUrl || "", transkrip: ucapan }, {
+          rate: 0.94,
+          onStatus: (t) => (status.textContent = t),
+          onStop: () => {
+            btnStop.disabled = true;
+            status.textContent = "";
+          },
+          onEnded: () => { btnStop.disabled = true; }
+        });
+      }
+    }, "▶ Dengarkan");
+
+    return h("div", { class: "baris" }, btnPlay, btnStop, status);
   }
 
   T.kuis = function (section, paket) {
@@ -20,13 +46,15 @@
     const daftar = paket.soal.map((s, i) => {
       const bahas = h("div", { class: "pembahasan", hidden: true });
       pembahasan.push(bahas);
-      return h("fieldset", { class: "kartu" },
-        h("legend", null, `Soal ${i + 1}`),
-        s.ucapan ? tombolDengar(s.ucapan) : h("p", { class: "tanya" }, s.pertanyaan),
-        s.pilihan.map((teks, j) =>
-          h("label", { class: "pilihan" },
-            h("input", { type: "radio", name: `${paket.id}-${i}`, onchange: () => (jawabanUser[i] = HURUF[j]) }),
-            h("span", null, `${HURUF[j]}. ${teks}`))),
+      return h("fieldset", { class: "kartu soal-kartu" },
+        h("legend", null, `Question ${i + 1} of ${paket.soal.length}`),
+        s.ucapan ? tombolDengar(s.ucapan, s.audioUrl || s.audio) : h("p", { class: "tanya" }, s.pertanyaan),
+        h("div", { class: "pilihan-list" },
+          s.pilihan.map((teks, j) =>
+            h("label", { class: "pilihan" },
+              h("input", { type: "radio", name: `${paket.id}-${i}`, onchange: () => (jawabanUser[i] = HURUF[j]) }),
+              h("span", { class: "pilihan-huruf" }, HURUF[j]),
+              h("span", { class: "pilihan-teks" }, teks)))),
         bahas);
     });
 
@@ -61,6 +89,6 @@
       T.store.simpanHasil(section, paket.id, { benar, total: paket.soal.length });
     }
 
-    return h("form", { onsubmit: periksa }, daftar, h("div", { class: "baris" }, kirim, ulang), ringkasan);
+    return h("form", { onsubmit: periksa, class: "kuis-form" }, daftar, h("div", { class: "baris kuis-aksi" }, kirim, ulang), ringkasan);
   };
 })(window.TOEFL);

@@ -81,7 +81,7 @@
   }
 
   /** Editor dengan timer dan penghitung kata (Email & Discussion). */
-  function tulisBebas(q, saatKeluar) {
+  function tulisBebas(q, saatKeluar, kontrolTimer) {
     let stop = () => {};
     let berjalan = false;
     const angka = h("strong", { class: "angka-kecil", role: "timer" }, T.formatWaktu(q.waktuMenit * 60));
@@ -109,7 +109,10 @@
       selesai.hidden = false;
       status.textContent = "Waktu berjalan.";
       stop = T.hitungMundur(q.waktuMenit * 60,
-        (s) => (angka.textContent = T.formatWaktu(s)),
+        (s) => {
+          angka.textContent = T.formatWaktu(s);
+          if (kontrolTimer) kontrolTimer.setDetik(s);
+        },
         () => { T.beep(); akhiri("Waktu habis. Jawaban disimpan."); });
     }
 
@@ -150,8 +153,8 @@
     nama: "Writing",
     deskripsi: "Build a Sentence, Write an Email, dan Academic Discussion.",
 
-    render(wadah, q, saatKeluar) {
-      wadah.append(q.tipe === "build-sentence" ? susunKalimat(q) : tulisBebas(q, saatKeluar));
+    render(wadah, q, saatKeluar, kontrolTimer) {
+      wadah.append(q.tipe === "build-sentence" ? susunKalimat(q) : tulisBebas(q, saatKeluar, kontrolTimer));
     }
   });
 })(window.TOEFL);

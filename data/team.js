@@ -3,9 +3,7 @@
 window.TOEFL = window.TOEFL || {};
 
 window.TOEFL.tim = [
-  { nama: "Nama Anggota 1", peran: "Koordinator" },
-  { nama: "Nama Anggota 2", peran: "Penulis soal" },
-  { nama: "Nama Anggota 3", peran: "Developer" },
+  { nama: "Rasyid Taqiyuddin", peran: "Koordinator & Developer" },
 
   // TAMBAHKAN NAMA ANGGOTA DI SINI
 ];

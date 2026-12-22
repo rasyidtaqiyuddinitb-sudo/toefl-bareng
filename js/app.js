@@ -7,31 +7,148 @@
 
   let pembersih = []; // fungsi yang dijalankan saat pindah halaman
 
+  function durasiDefault(sectionKey, q) {
+    if (sectionKey === "writing" && q.waktuMenit) return q.waktuMenit * 60;
+    const peta = {
+      "complete-words": 180,
+      "daily-life": 180,
+      "academic-passage": 480,
+      "choose-response": 180,
+      "conversation": 300,
+      "announcement": 240,
+      "academic-talk": 360,
+      "build-sentence": 360,
+      "listen-repeat": 240,
+      "interview": 240
+    };
+    return peta[q.tipe] || 300;
+  }
+
+  function buatToolbarTes(section, daftar, idx, q, daftarBersih) {
+    const prev = idx > 0 ? daftar[idx - 1] : null;
+    const next = idx < daftar.length - 1 ? daftar[idx + 1] : null;
+    const tipeLabel = T.TIPE[q.tipe] ? T.TIPE[q.tipe].nama : section.nama;
+
+    const timerText = h("span", { class: "ets-timer-value", role: "timer", "aria-live": "off" }, "00:00");
+    const timerBox = h("div", { class: "ets-timer" },
+      h("span", { class: "ets-timer-icon", "aria-hidden": "true" }, "⏱"),
+      timerText);
+
+    let disembunyikan = false;
+    const btnHideTime = h("button", {
+      type: "button",
+      class: "ets-hide-time",
+      "aria-pressed": "false",
+      onclick: () => {
+        disembunyikan = !disembunyikan;
+        timerBox.classList.toggle("is-hidden", disembunyikan);
+        btnHideTime.setAttribute("aria-pressed", String(disembunyikan));
+        btnHideTime.textContent = disembunyikan ? "Show Time" : "Hide Time";
+      }
+    }, "Hide Time");
+
+    const perbaruiTampilanWaktu = (detik) => {
+      const sisa = Math.max(0, Math.round(detik));
+      timerText.textContent = T.formatWaktu(sisa);
+      timerBox.classList.toggle("is-warning", sisa > 0 && sisa <= 60 && sisa > 30);
+      timerBox.classList.toggle("is-danger", sisa <= 30);
+    };
+
+    let stopTimer = () => {};
+    const kontrolTimer = {
+      setDetik: perbaruiTampilanWaktu,
+      hentikan() { stopTimer(); },
+      mulai(detik, onSelesai) {
+        stopTimer();
+        stopTimer = T.hitungMundur(detik, perbaruiTampilanWaktu, onSelesai || (() => {}));
+      }
+    };
+
+    const awalDetik = durasiDefault(section.key, q);
+    // Pada tugas menulis bebas (email/discussion), timer disinkronkan oleh tombol Mulai
+    if (q.tipe === "email" || q.tipe === "discussion") {
+      perbaruiTampilanWaktu(awalDetik);
+    } else {
+      kontrolTimer.mulai(awalDetik, () => {
+        timerBox.classList.add("is-danger");
+      });
+    }
+    daftarBersih(() => stopTimer());
+
+    const pergiKe = (target) => {
+      if (!target) return;
+      location.hash = `#/${section.key}/${encodeURIComponent(target.id)}`;
+    };
+
+    const el = h("div", { class: "ets-toolbar", role: "region", "aria-label": "Kontrol tes" },
+      h("div", { class: "ets-toolbar-left" },
+        h("a", { class: "ets-back-list", href: `#/${section.key}`, title: `Kembali ke daftar ${section.nama}` }, "‹ Daftar"),
+        h("div", { class: "ets-section-info" },
+          h("strong", { class: "ets-section-name" }, section.nama),
+          h("span", { class: "ets-task-badge" }, tipeLabel))),
+      h("div", { class: "ets-toolbar-center" },
+        h("span", { class: "ets-question-indicator" }, `Question ${idx + 1} of ${daftar.length}`)),
+      h("div", { class: "ets-toolbar-right" },
+        h("div", { class: "ets-timer-group" }, timerBox, btnHideTime),
+        h("div", { class: "ets-nav-buttons" },
+          h("button", {
+            type: "button",
+            class: "ets-nav-btn ets-nav-back",
+            disabled: !prev,
+            onclick: () => pergiKe(prev)
+          }, "‹ Back"),
+          h("button", {
+            type: "button",
+            class: "ets-nav-btn ets-nav-next",
+            disabled: !next,
+            onclick: () => pergiKe(next)
+          }, "Next ›"))));
+
+    return { el, kontrolTimer };
+  }
+
   function daftarSoal(wadah, section) {
     const soal = T.bank[section.key];
     wadah.append(
-      h("h1", null, section.nama),
-      h("p", { class: "redup" }, section.deskripsi),
+      h("div", { class: "page-heading" },
+        h("h1", null, section.nama),
+        h("p", { class: "redup" }, section.deskripsi)),
       soal.length === 0 ? h("p", null, "Belum ada soal. Tambahkan lewat menu Tambah Soal.") : "",
       h("div", { class: "grid" },
-        soal.map((q) => h("a", { class: "kartu section", href: `#/${section.key}/${encodeURIComponent(q.id)}` },
-          h("span", { class: "lencana" }, T.TIPE[q.tipe].nama),
-          h("h2", null, q.judul),
-          h("p", { class: "redup" }, `oleh ${q.penulis || "Anonim"}${T.store.hasil(section.key)[q.id] ? " · ✓ dikerjakan" : ""}`)))));
+        soal.map((q, idx) => {
+          const sudah = Boolean(T.store.hasil(section.key)[q.id]);
+          return h("a", { class: `kartu section ${sudah ? "is-done" : ""}`, href: `#/${section.key}/${encodeURIComponent(q.id)}` },
+            h("div", { class: "baris antara card-top-row" },
+              h("span", { class: "lencana" }, T.TIPE[q.tipe].nama),
+              h("span", { class: "redup card-num" }, `#${idx + 1}`)),
+            h("h2", null, q.judul),
+            h("p", { class: "redup card-meta" }, `oleh ${q.penulis || "Anonim"}${sudah ? " · ✓ Selesai" : ""}`));
+        })));
   }
 
   function detailSoal(wadah, section, id) {
-    const q = T.bank[section.key].find((x) => x.id === id);
-    if (!q) return daftarSoal(wadah, section);
+    const daftar = T.bank[section.key];
+    const idx = daftar.findIndex((x) => x.id === id);
+    if (idx === -1) return daftarSoal(wadah, section);
+    const q = daftar[idx];
+
+    document.body.classList.add("mode-tes");
+    const daftarBersih = (fn) => pembersih.push(fn);
+    const toolbar = buatToolbarTes(section, daftar, idx, q, daftarBersih);
+
     wadah.append(
-      h("p", null, h("a", { href: `#/${section.key}` }, `← Daftar ${section.nama}`)),
-      h("h1", null, q.judul));
-    section.render(wadah, q, (fn) => pembersih.push(fn));
+      toolbar.el,
+      h("div", { class: "tes-header" },
+        h("h1", null, q.judul),
+        h("span", { class: "redup tes-meta" }, `oleh ${q.penulis || "Anonim"}`)));
+
+    section.render(wadah, q, daftarBersih, toolbar.kontrolTimer);
   }
 
   function render() {
     pembersih.forEach((fn) => fn());
     pembersih = [];
+    document.body.classList.remove("mode-tes");
 
     const [nama = "", id] = location.hash.replace(/^#\/?/, "").split("/").map(decodeURIComponent);
     const wadah = document.getElementById("konten");

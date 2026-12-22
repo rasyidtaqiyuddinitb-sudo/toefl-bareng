@@ -32,7 +32,7 @@
       function batalkan() {
         sesi += 1;
         stop();
-        T.audio.berhenti();
+        T.audio.stopAudio();
       }
 
       function pindah(n) {
@@ -57,7 +57,10 @@
         teks.hidden = true;
         kotak.className = "kartu timer persiapan";
         fase.textContent = "Dengarkan…";
-        T.audio.ucapkan(daftar[nomor], (s) => (status.textContent = s), () => {
+        T.audio.playAudio(daftar[nomor], {
+          rate: 0.94,
+          onStatus: (s) => (status.textContent = s),
+          onEnded: () => {
           if (milikku !== sesi) return;
           T.beep();
           kotak.className = "kartu timer bicara";
@@ -69,6 +72,7 @@
             mulai.textContent = "Ulangi";
             lihat.hidden = false;
           });
+        }
         });
       }
 
