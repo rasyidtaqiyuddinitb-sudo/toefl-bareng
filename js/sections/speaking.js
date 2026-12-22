@@ -58,7 +58,8 @@
         kotak.className = "kartu timer persiapan";
         fase.textContent = "Dengarkan…";
         T.audio.playAudio(daftar[nomor], {
-          rate: 0.94,
+          mode: "speaking",
+          rate: 1.0,
           onStatus: (s) => (status.textContent = s),
           onEnded: () => {
           if (milikku !== sesi) return;

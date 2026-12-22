@@ -763,9 +763,39 @@ textarea[readonly] {
   border-top: 3px solid var(--utama);
 }
 
+.listening-header {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: .4rem .75rem;
+  margin-bottom: .75rem;
+}
+
 .listening-instruksi {
-  margin-top: 0;
+  margin: 0;
   color: var(--teks);
+}
+
+.card-accent-row {
+  margin: .35rem 0 0;
+}
+
+.aksen-badge {
+  display: inline-block;
+  font-size: .74rem;
+  font-weight: 600;
+  color: var(--utama);
+  background: #EEF4F7;
+  border: 1px solid #C2D4DD;
+  border-radius: 4px;
+  padding: .12rem .48rem;
+  letter-spacing: .01em;
+}
+
+.aksen-badge-kecil {
+  font-size: .7rem;
+  padding: .08rem .4rem;
 }
 
 .audio-player {
@@ -811,8 +841,10 @@ textarea[readonly] {
 
 .audio-meta {
   display: flex;
+  flex-wrap: wrap;
   justify-content: space-between;
   align-items: center;
+  gap: .35rem .75rem;
   font-size: .78rem;
 }
 

@@ -122,6 +122,7 @@
               h("span", { class: "lencana" }, T.TIPE[q.tipe].nama),
               h("span", { class: "redup card-num" }, `#${idx + 1}`)),
             h("h2", null, q.judul),
+            q.aksen ? h("div", { class: "card-accent-row" }, h("span", { class: "aksen-badge" }, `Aksen: ${q.aksen}`)) : "",
             h("p", { class: "redup card-meta" }, `oleh ${q.penulis || "Anonim"}${sudah ? " · ✓ Selesai" : ""}`));
         })));
   }

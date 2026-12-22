@@ -4,7 +4,7 @@
   const HURUF = "ABCDEF";
 
   /** Untuk Listen and Choose a Response: ucapan diputar lewat playAudio/stopAudio. */
-  function tombolDengar(ucapan, audioUrl) {
+  function tombolDengar(ucapan, audioUrl, aksen) {
     const status = h("span", { class: "audio-status", role: "status" });
     const btnStop = h("button", {
       class: "btn sekunder btn-kecil",
@@ -23,7 +23,9 @@
       onclick: () => {
         btnStop.disabled = false;
         T.audio.playAudio({ audioUrl: audioUrl || "", transkrip: ucapan }, {
-          rate: 0.94,
+          mode: "choose-response",
+          aksen: aksen || "",
+          rate: 1.0,
           onStatus: (t) => (status.textContent = t),
           onStop: () => {
             btnStop.disabled = true;
@@ -34,7 +36,11 @@
       }
     }, "▶ Dengarkan");
 
-    return h("div", { class: "baris" }, btnPlay, btnStop, status);
+    return h("div", { class: "baris" },
+      btnPlay,
+      btnStop,
+      aksen ? h("span", { class: "aksen-badge aksen-badge-kecil" }, aksen) : "",
+      status);
   }
 
   T.kuis = function (section, paket) {
@@ -48,7 +54,7 @@
       pembahasan.push(bahas);
       return h("fieldset", { class: "kartu soal-kartu" },
         h("legend", null, `Question ${i + 1} of ${paket.soal.length}`),
-        s.ucapan ? tombolDengar(s.ucapan, s.audioUrl || s.audio) : h("p", { class: "tanya" }, s.pertanyaan),
+        s.ucapan ? tombolDengar(s.ucapan, s.audioUrl || s.audio, s.aksen || paket.aksen || "") : h("p", { class: "tanya" }, s.pertanyaan),
         h("div", { class: "pilihan-list" },
           s.pilihan.map((teks, j) =>
             h("label", { class: "pilihan" },

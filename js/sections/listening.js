@@ -9,12 +9,15 @@
 
     render(wadah, q, saatKeluar) {
       const audioUrl = q.audioUrl || q.audio || "";
+      const aksen = q.aksen || "";
       wadah.append(
         h("div", { class: "kartu listening-panel" },
-          h("p", { class: "listening-instruksi" }, q.tipe === "choose-response"
-            ? "Dengarkan setiap ucapan, lalu pilih respons yang paling tepat."
-            : "Dengarkan rekaman terlebih dahulu, lalu jawab pertanyaan di bawah. Coba tanpa membuka transkrip."),
-          (q.transkrip || audioUrl) ? T.audio.pemutar(q.transkrip, { audioUrl }) : ""),
+          h("div", { class: "listening-header" },
+            h("p", { class: "listening-instruksi" }, q.tipe === "choose-response"
+              ? "Dengarkan setiap ucapan, lalu pilih respons yang paling tepat."
+              : "Dengarkan rekaman terlebih dahulu, lalu jawab pertanyaan di bawah. Coba tanpa membuka transkrip."),
+            aksen ? h("span", { class: "aksen-badge" }, `Aksen: ${aksen}`) : ""),
+          (q.transkrip || audioUrl) ? T.audio.pemutar(q.transkrip, { audioUrl, mode: q.tipe, aksen }) : ""),
         T.kuis("listening", q));
       saatKeluar(() => T.audio.stopAudio());
     }
