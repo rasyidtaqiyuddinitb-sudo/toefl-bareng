@@ -364,6 +364,13 @@ footer {
   margin: 0;
 }
 
+.tes-header-meta {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: .45rem .65rem;
+}
+
 .tes-meta {
   font-size: .85rem;
 }
@@ -890,6 +897,39 @@ summary {
 .angka { font-size: 3.4rem; line-height: 1.2; margin: 0; font-variant-numeric: tabular-nums; color: var(--utama); }
 .angka-kecil { font-size: 1.55rem; font-variant-numeric: tabular-nums; color: var(--utama); }
 .hitung-kata.tercapai { color: var(--hijau); font-weight: 700; }
+
+.speaking-prompt-head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: .4rem .75rem;
+  margin-bottom: .45rem;
+  color: var(--utama);
+}
+
+.speaking-meta {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: .35rem .65rem;
+  margin-bottom: .5rem;
+}
+
+.speaking-rule {
+  font-size: .82rem;
+}
+
+.speaking-status {
+  margin: .45rem 0 .15rem;
+  font-size: .9rem;
+}
+
+.speaking-voice {
+  margin: 0;
+  font-size: .78rem;
+}
 
 /* ---------- Tabel & Peringatan ---------- */
 table { width: 100%; border-collapse: collapse; }

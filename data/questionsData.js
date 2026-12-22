@@ -34,14 +34,14 @@ The resume workshop on Thursday has moved from Room 204 to the Career Center on 
       soal: [
         {
           pertanyaan: "Why was the workshop moved?",
-          pilihan: ["The original room is being repaired", "More students signed up than expected", "The start time was changed", "The instructor requested it"],
-          jawaban: "B",
+          pilihan: ["More students signed up than expected", "The original room is being repaired", "The start time was changed", "The instructor requested it"],
+          jawaban: "A",
           pembahasan: "Email menyebut pendaftar lebih banyak dari perkiraan."
         },
         {
           pertanyaan: "What should a student who cannot attend do?",
-          pilihan: ["Cancel by Wednesday", "Send a resume by email", "Go to Room 204", "Join the waiting list"],
-          jawaban: "A",
+          pilihan: ["Go to Room 204", "Send a resume by email", "Cancel by Wednesday", "Join the waiting list"],
+          jawaban: "C",
           pembahasan: "Pembatalan paling lambat Rabu agar orang di daftar tunggu bisa masuk."
         }
       ]
@@ -59,32 +59,32 @@ The benefits, however, are not automatic. Transpiration slows sharply when soil 
       soal: [
         {
           pertanyaan: "What is the passage mainly about?",
-          pilihan: ["How trees can reduce city heat, and the limits of this", "Why rural areas are becoming warmer", "How asphalt is manufactured", "Which tree species grow fastest"],
-          jawaban: "A",
+          pilihan: ["Why rural areas are becoming warmer", "How trees can reduce city heat, and the limits of this", "How asphalt is manufactured", "Which tree species grow fastest"],
+          jawaban: "B",
           pembahasan: "Bacaan menjelaskan cara pohon mendinginkan kota dan syarat agar berhasil."
         },
         {
           pertanyaan: "Why is the urban-rural temperature difference often greatest after sunset?",
-          pilihan: ["Rural areas get more sunlight", "City surfaces release stored heat", "Trees stop giving shade", "Winds are weaker at night"],
-          jawaban: "B",
+          pilihan: ["Rural areas get more sunlight", "Winds are weaker at night", "Trees stop giving shade", "City surfaces release stored heat"],
+          jawaban: "D",
           pembahasan: "Permukaan gelap melepaskan panas yang disimpan pada siang hari."
         },
         {
           pertanyaan: "The word \"intercepts\" in paragraph 2 is closest in meaning to",
-          pilihan: ["reflects", "produces", "blocks", "measures"],
-          jawaban: "C",
+          pilihan: ["blocks", "produces", "reflects", "measures"],
+          jawaban: "A",
           pembahasan: "Kanopi menghalangi (blocks) sinar matahari sebelum mencapai jalan."
         },
         {
           pertanyaan: "What can be inferred about a tree in dry, compacted soil?",
-          pilihan: ["It cannot provide shade", "It absorbs more heat than asphalt", "It transpires mainly at night", "It cools less than a well-watered tree"],
-          jawaban: "D",
+          pilihan: ["It cannot provide shade", "It absorbs more heat than asphalt", "It cools less than a well-watered tree", "It transpires mainly at night"],
+          jawaban: "C",
           pembahasan: "Tanah kering memperlambat transpirasi, sehingga pendinginannya berkurang."
         },
         {
           pertanyaan: "Why does the author mention \"the number of saplings planted\"?",
-          pilihan: ["To praise recent programs", "To show saplings cool better", "To contrast it with a better measure of success", "To explain how transpiration is measured"],
-          jawaban: "C",
+          pilihan: ["To praise recent programs", "To contrast it with a better measure of success", "To show saplings cool better", "To explain how transpiration is measured"],
+          jawaban: "B",
           pembahasan: "Ukuran yang lebih tepat adalah jumlah pohon yang bertahan sampai berkanopi lebar."
         }
       ]
@@ -114,14 +114,14 @@ From May 5 to May 16, the library will stay open until 2 a.m. to support student
       soal: [
         {
           pertanyaan: "What must students do to enter the library after 10 p.m.?",
-          pilihan: ["Reserve a study room", "Show their student ID", "Use the side entrance", "Pay a small fee"],
-          jawaban: "B",
+          pilihan: ["Reserve a study room", "Pay a small fee", "Use the side entrance", "Show their student ID"],
+          jawaban: "D",
           pembahasan: "Setelah pukul 10 malam, mahasiswa harus menunjukkan kartu mahasiswa."
         },
         {
           pertanyaan: "What can be inferred about the café?",
-          pilihan: ["It will be closed during exams", "It will move to the ground floor", "Its hours will not be extended", "It will stay open until 2 a.m."],
-          jawaban: "C",
+          pilihan: ["Its hours will not be extended", "It will move to the ground floor", "It will be closed during exams", "It will stay open until 2 a.m."],
+          jawaban: "A",
           pembahasan: "Kafe tutup pada jam biasanya, pukul 8 malam, jadi jamnya tidak diperpanjang."
         }
       ]
@@ -145,8 +145,8 @@ If temperatures return to normal quickly enough, the coral can regain algae and 
         },
         {
           pertanyaan: "What do the algae provide to the coral?",
-          pilihan: ["Food", "Shelter", "A skeleton", "Cooler water"],
-          jawaban: "A",
+          pilihan: ["Shelter", "Food", "A skeleton", "Cooler water"],
+          jawaban: "B",
           pembahasan: "Alga memberikan sebagian besar makanan hasil fotosintesisnya kepada karang."
         },
         {
@@ -157,14 +157,14 @@ If temperatures return to normal quickly enough, the coral can regain algae and 
         },
         {
           pertanyaan: "What is true of a bleached coral?",
-          pilihan: ["It has already died", "It is still alive but weakened", "It grows faster than before", "It produces its own color again at once"],
-          jawaban: "B",
+          pilihan: ["It is still alive but weakened", "It has already died", "It grows faster than before", "It produces its own color again at once"],
+          jawaban: "A",
           pembahasan: "Karang yang memutih belum mati, tetapi kehilangan sumber makanan utama dan rentan penyakit."
         },
         {
           pertanyaan: "Why do scientists care about how often heat waves occur?",
-          pilihan: ["Frequent heat waves leave reefs too little time to recover", "Algae only grow after heat waves", "Heat waves make water less clear", "Corals prefer long warm periods"],
-          jawaban: "A",
+          pilihan: ["Heat waves make water less clear", "Algae only grow after heat waves", "Frequent heat waves leave reefs too little time to recover", "Corals prefer long warm periods"],
+          jawaban: "C",
           pembahasan: "Gelombang panas yang berulang sebelum karang pulih memperkecil peluang pemulihan."
         }
       ]
@@ -188,8 +188,8 @@ Spacing does not require complicated planning. A student might review new vocabu
         },
         {
           pertanyaan: "What does the passage say about cramming?",
-          pilihan: ["It never works", "It takes more time than spacing", "It may work briefly, but much is soon forgotten", "It is recommended by psychologists"],
-          jawaban: "C",
+          pilihan: ["It never works", "It takes more time than spacing", "It is recommended by psychologists", "It may work briefly, but much is soon forgotten"],
+          jawaban: "D",
           pembahasan: "Cramming bisa memberi hasil esok harinya, tetapi materinya cepat terlupa."
         },
         {
@@ -200,8 +200,8 @@ Spacing does not require complicated planning. A student might review new vocabu
         },
         {
           pertanyaan: "Why does the author mention that immediate review \"feels easy\"?",
-          pilihan: ["To recommend it to busy students", "To show that it saves time", "To describe how tests are designed", "To explain why it can mislead learners about what they know"],
-          jawaban: "D",
+          pilihan: ["To recommend it to busy students", "To show that it saves time", "To explain why it can mislead learners about what they know", "To describe how tests are designed"],
+          jawaban: "C",
           pembahasan: "Rasa mudah itu bisa membuat pelajar merasa sudah menguasai padahal belum."
         },
         {
@@ -251,20 +251,20 @@ In addition, students who need to enter the laboratory after 7:00 p.m. or on wee
       soal: [
         {
           pertanyaan: "Why must flammable solvents no longer be kept inside fume hoods overnight?",
-          pilihan: ["They evaporate more quickly inside the hoods", "They interfere with proper airflow inside the hoods", "The cabinets are kept at a colder temperature", "The department ran out of shelf space in the lab"],
-          jawaban: "B",
+          pilihan: ["They evaporate more quickly inside the hoods", "The department ran out of shelf space in the lab", "The cabinets are kept at a colder temperature", "They interfere with proper airflow inside the hoods"],
+          jawaban: "D",
           pembahasan: "Memo menyatakan botol pelarut di dalam fume hood menghambat aliran udara (obstructs airflow) dan mengurangi efektivitasnya."
         },
         {
           pertanyaan: "What condition applies to working with hazardous reagents on a weekend?",
-          pilihan: ["A faculty supervisor must perform the experiment", "Permission must be requested one week in advance", "Another trained member must be in the same wing", "Only keycard holders from Dr. Navarro's group may enter"],
-          jawaban: "C",
+          pilihan: ["Another trained member must be in the same wing", "Permission must be requested one week in advance", "A faculty supervisor must perform the experiment", "Only keycard holders from Dr. Navarro's group may enter"],
+          jawaban: "A",
           pembahasan: "Kerja sendirian dilarang keras; anggota terlatih kedua harus berada secara fisik di sayap gedung yang sama."
         },
         {
           pertanyaan: "What will likely happen to a student who ignores the portal confirmation past September 28?",
-          pilihan: ["The student will have to retake the chemistry course", "The student's lab access card may be temporarily deactivated", "The student will be reassigned to weekend shifts only", "The student must purchase a new safety handbook"],
-          jawaban: "B",
+          pilihan: ["The student will have to retake the chemistry course", "The student will be reassigned to weekend shifts only", "The student's lab access card may be temporarily deactivated", "The student must purchase a new safety handbook"],
+          jawaban: "C",
           pembahasan: "Konfirmasi sebelum 28 September wajib dilakukan untuk mencegah penangguhan sementara akses keycard."
         }
       ]
@@ -290,14 +290,14 @@ To qualify for reimbursement, you must submit itemized receipts—not simply cre
         },
         {
           pertanyaan: "Which of the following would NOT be accepted for reimbursement?",
-          pilihan: ["An itemized hotel receipt submitted ten days after returning", "A regional train receipt within the $650 cap", "A credit card summary showing a hostel charge", "Bus fare between two research locations"],
-          jawaban: "C",
+          pilihan: ["An itemized hotel receipt submitted ten days after returning", "A regional train receipt within the $650 cap", "Bus fare between two research locations", "A credit card summary showing a hostel charge"],
+          jawaban: "D",
           pembahasan: "Email menegaskan bukti harus berupa struk rinci (itemized receipts), bukan sekadar mutasi kartu kredit."
         },
         {
           pertanyaan: "What can be inferred about a fellow conducting research domestically?",
-          pilihan: ["The fellow receives a smaller baseline stipend", "The fellow has 30 days to file travel receipts", "The fellow may not need the May 10 Risk Management meeting", "The fellow is allowed to claim flight upgrades"],
-          jawaban: "C",
+          pilihan: ["The fellow may not need the May 10 Risk Management meeting", "The fellow has 30 days to file travel receipts", "The fellow receives a smaller baseline stipend", "The fellow is allowed to claim flight upgrades"],
+          jawaban: "A",
           pembahasan: "Pertemuan sebelum 10 Mei secara khusus ditujukan bagi peserta riset internasional."
         }
       ]
@@ -321,26 +321,26 @@ Scholars have proposed two main explanations for why anchoring persists. The fir
         },
         {
           pertanyaan: "Why does the author describe the experiment involving a numbered wheel?",
-          pilihan: ["To illustrate that even clearly random numbers can skew estimates", "To demonstrate that participants misunderstood world geography", "To compare the reasoning skills of students and judges", "To show how probability is taught in economics courses"],
-          jawaban: "A",
+          pilihan: ["To demonstrate that participants misunderstood world geography", "To illustrate that even clearly random numbers can skew estimates", "To compare the reasoning skills of students and judges", "To show how probability is taught in economics courses"],
+          jawaban: "B",
           pembahasan: "Eksperimen roda angka membuktikan bahwa angka acak yang jelas tidak relevan pun tetap memengaruhi estimasi."
         },
         {
           pertanyaan: "The word \"susceptible\" in paragraph 2 is closest in meaning to",
-          pilihan: ["resistant", "vulnerable", "indifferent", "accustomed"],
-          jawaban: "B",
+          pilihan: ["resistant", "accustomed", "indifferent", "vulnerable"],
+          jawaban: "D",
           pembahasan: "\"Susceptible to\" berarti rentan atau mudah terpengaruh (vulnerable)."
         },
         {
           pertanyaan: "How does the \"selective accessibility\" explanation differ from the first explanation?",
-          pilihan: ["It assumes people actively reject extreme anchors", "It focuses on how an anchor triggers supporting memories", "It applies only to real estate pricing rather than legal rulings", "It claims anchoring disappears with professional experience"],
-          jawaban: "B",
+          pilihan: ["It focuses on how an anchor triggers supporting memories", "It assumes people actively reject extreme anchors", "It applies only to real estate pricing rather than legal rulings", "It claims anchoring disappears with professional experience"],
+          jawaban: "A",
           pembahasan: "Selective accessibility menyatakan angka jangkar memicu pikiran mengambil fakta yang mendukung angka tersebut."
         },
         {
           pertanyaan: "What can be inferred about a judge who reads a prosecutor's harsh sentencing request before deciding?",
-          pilihan: ["The judge's decision will be unaffected due to legal training", "The judge may unconsciously lean toward a longer sentence", "The judge will always impose the exact sentence requested", "The judge is more likely to rely on selective statistics only in civil cases"],
-          jawaban: "B",
+          pilihan: ["The judge's decision will be unaffected due to legal training", "The judge will always impose the exact sentence requested", "The judge may unconsciously lean toward a longer sentence", "The judge is more likely to rely on selective statistics only in civil cases"],
+          jawaban: "C",
           pembahasan: "Karena profesional berpengalaman termasuk hakim tetap rentan terhadap anchoring, angka tuntutan tinggi dapat menggeser putusan lebih tinggi."
         }
       ]
@@ -364,26 +364,26 @@ Still, many biologists caution against portraying forests as intentionally coope
         },
         {
           pertanyaan: "According to paragraph 1, what benefit do trees receive from mycorrhizal fungi?",
-          pilihan: ["Protection from leaf-eating insects", "Greater access to nutrients such as phosphorus and nitrogen", "Additional sunlight through the forest canopy", "Carbon-rich sugars created by fungal photosynthesis"],
-          jawaban: "B",
+          pilihan: ["Protection from leaf-eating insects", "Carbon-rich sugars created by fungal photosynthesis", "Additional sunlight through the forest canopy", "Greater access to nutrients such as phosphorus and nitrogen"],
+          jawaban: "D",
           pembahasan: "Filamen jamur memperluas area penyerapan air dan mineral seperti fosfor dan nitrogen bagi akar pohon."
         },
         {
           pertanyaan: "The word \"conduits\" in paragraph 2 is closest in meaning to",
-          pilihan: ["barriers", "predators", "channels", "shelters"],
-          jawaban: "C",
+          pilihan: ["channels", "predators", "barriers", "shelters"],
+          jawaban: "A",
           pembahasan: "\"Conduits\" berarti saluran atau jalur penghubung (channels) tempat gula berpindah antar pohon."
         },
         {
           pertanyaan: "Why does the author mention parasitic plants in paragraph 3?",
-          pilihan: ["To show that mycorrhizal networks can be exploited unevenly", "To argue that fungi prefer parasitic plants over trees", "To explain why droughts kill shaded saplings", "To prove that competition is absent in tropical forests"],
-          jawaban: "A",
+          pilihan: ["To explain why droughts kill shaded saplings", "To argue that fungi prefer parasitic plants over trees", "To show that mycorrhizal networks can be exploited unevenly", "To prove that competition is absent in tropical forests"],
+          jawaban: "C",
           pembahasan: "Tumbuhan parasit menunjukkan bahwa jaringan tersebut juga dapat dimanfaatkan sepihak, sehingga tidak murni altruistik."
         },
         {
           pertanyaan: "Which statement is supported by paragraph 2 and paragraph 3?",
-          pilihan: ["Fungi survive without receiving carbon from trees", "Nutrient transfer only occurs between trees of the exact same species", "Redistributing nutrients may benefit the fungi's own survival", "Shaded saplings supply most of the sugars to canopy trees"],
-          jawaban: "C",
+          pilihan: ["Fungi survive without receiving carbon from trees", "Redistributing nutrients may benefit the fungi's own survival", "Nutrient transfer only occurs between trees of the exact same species", "Shaded saplings supply most of the sugars to canopy trees"],
+          jawaban: "B",
           pembahasan: "Paragraf 3 menekankan jamur mendistribusikan nutrien demi menstabilkan inangnya sendiri agar pasokan karbon tetap aman."
         }
       ]
@@ -401,14 +401,14 @@ When maritime trade expanded in the sixteenth century, overland commerce did not
       soal: [
         {
           pertanyaan: "What misconception does the passage challenge in paragraph 1?",
-          pilihan: ["That oasis towns existed along Central Asian trade routes", "That the overland Silk Road was a unified route that suddenly disappeared", "That European sailors reached Africa in the late fifteenth century", "That merchants exchanged goods over short regional distances"],
-          jawaban: "B",
+          pilihan: ["That oasis towns existed along Central Asian trade routes", "That merchants exchanged goods over short regional distances", "That European sailors reached Africa in the late fifteenth century", "That the overland Silk Road was a unified route that suddenly disappeared"],
+          jawaban: "D",
           pembahasan: "Paragraf 1 meluruskan anggapan bahwa Jalur Sutra adalah satu jalan raya tunggal yang tiba-tiba lenyap."
         },
         {
           pertanyaan: "According to paragraph 2, why were ships preferred for items like ceramics and timber?",
-          pilihan: ["Ships were unaffected by seasonal winds", "Bulk goods could be moved more cheaply by sea", "Overland traders refused to handle non-luxury products", "Ceramics were prohibited in oasis towns"],
-          jawaban: "B",
+          pilihan: ["Bulk goods could be moved more cheaply by sea", "Ships were unaffected by seasonal winds", "Overland traders refused to handle non-luxury products", "Ceramics were prohibited in oasis towns"],
+          jawaban: "A",
           pembahasan: "Komoditas besar dan berat (bulk commodities) jauh lebih ekonomis diangkut melalui laut."
         },
         {
@@ -425,8 +425,8 @@ When maritime trade expanded in the sixteenth century, overland commerce did not
         },
         {
           pertanyaan: "Which of the following best describes the relationship between land and sea routes according to the passage?",
-          pilihan: ["They served overlapping yet distinct economic niches over centuries", "Land routes replaced sea routes after the sixteenth century", "Sea routes eliminated all inland commerce immediately", "Only spices were ever traded on both networks"],
-          jawaban: "A",
+          pilihan: ["Only spices were ever traded on both networks", "Land routes replaced sea routes after the sixteenth century", "Sea routes eliminated all inland commerce immediately", "They served overlapping yet distinct economic niches over centuries"],
+          jawaban: "D",
           pembahasan: "Keduanya beroperasi berdampingan selama lebih dari seribu tahun dengan ceruk komoditas dan jangkauan pasar yang berbeda."
         }
       ]
@@ -444,14 +444,14 @@ Modern researchers emphasize that efficiency gains rarely cause a total rebound 
       soal: [
         {
           pertanyaan: "What prompted William Stanley Jevons to identify the paradox in 1865?",
-          pilihan: ["Coal mines ran out of supply after steam engines appeared", "More efficient steam engines coincided with higher total coal use", "British factories refused to adopt James Watt's design", "Renewable energy replaced coal during the nineteenth century"],
-          jawaban: "B",
+          pilihan: ["More efficient steam engines coincided with higher total coal use", "Coal mines ran out of supply after steam engines appeared", "British factories refused to adopt James Watt's design", "Renewable energy replaced coal during the nineteenth century"],
+          jawaban: "A",
           pembahasan: "Setelah mesin uap Watt lebih efisien, konsumsi batu bara Inggris justru melonjak tajam."
         },
         {
           pertanyaan: "Why does the author mention illuminating streets and stadiums in paragraph 2?",
-          pilihan: ["To show how lower effective energy costs encourage expanded usage", "To prove that sports stadiums waste the most electricity globally", "To argue that modern LED bulbs are less efficient than old lamps", "To explain why electricity taxes were abolished in cities"],
-          jawaban: "A",
+          pilihan: ["To argue that modern LED bulbs are less efficient than old lamps", "To prove that sports stadiums waste the most electricity globally", "To show how lower effective energy costs encourage expanded usage", "To explain why electricity taxes were abolished in cities"],
+          jawaban: "C",
           pembahasan: "Contoh penerangan jalan dan stadion menggambarkan bagaimana biaya efektif yang lebih murah menciptakan konsumsi baru."
         },
         {
@@ -462,14 +462,14 @@ Modern researchers emphasize that efficiency gains rarely cause a total rebound 
         },
         {
           pertanyaan: "According to paragraph 3, what is true about modern energy-efficiency upgrades?",
-          pilihan: ["They always increase total energy use above original levels", "They frequently achieve real net savings in areas like home insulation", "They make emissions caps unnecessary for climate policy", "They raise the cost of running household appliances"],
-          jawaban: "B",
+          pilihan: ["They always increase total energy use above original levels", "They raise the cost of running household appliances", "They make emissions caps unnecessary for climate policy", "They frequently achieve real net savings in areas like home insulation"],
+          jawaban: "D",
           pembahasan: "Paragraf 3 menyebut banyak kasus seperti kulkas efisien dan insulasi rumah tetap menghasilkan penghematan energi bersih."
         },
         {
           pertanyaan: "What policy implication follows from the final sentence of the passage?",
-          pilihan: ["Efficiency research should be halted immediately", "Efficiency improvements should be paired with regulatory or market measures", "Governments should discourage households from buying insulated homes", "Coal remains the cheapest source of long-term power"],
-          jawaban: "B",
+          pilihan: ["Efficiency improvements should be paired with regulatory or market measures", "Efficiency research should be halted immediately", "Governments should discourage households from buying insulated homes", "Coal remains the cheapest source of long-term power"],
+          jawaban: "A",
           pembahasan: "Efisiensi teknologi perlu dikombinasikan dengan kebijakan pendukung seperti pajak bahan bakar, batas emisi, atau energi terbarukan."
         }
       ]
@@ -487,32 +487,32 @@ Whether these vocal adjustments represent rapid genetic evolution or learned beh
       soal: [
         {
           pertanyaan: "What problem do urban environments create for songbirds?",
-          pilihan: ["City birds lose the ability to hear high-pitched calls", "Low-frequency background noise covers up their vocal signals", "Lack of nesting trees prevents morning singing", "Traffic forces birds to stop defending territories entirely"],
-          jawaban: "B",
+          pilihan: ["City birds lose the ability to hear high-pitched calls", "Lack of nesting trees prevents morning singing", "Low-frequency background noise covers up their vocal signals", "Traffic forces birds to stop defending territories entirely"],
+          jawaban: "C",
           pembahasan: "Bising berfrekuensi rendah dari lalu lintas menutupi (masks) sinyal suara burung."
         },
         {
           pertanyaan: "Which adaptation is NOT mentioned in paragraph 2?",
-          pilihan: ["Raising the minimum pitch of a song", "Singing at higher volume during busy traffic", "Starting morning songs earlier in the day", "Switching from vocal signals to visual wing displays"],
-          jawaban: "D",
+          pilihan: ["Raising the minimum pitch of a song", "Switching from vocal signals to visual wing displays", "Starting morning songs earlier in the day", "Singing at higher volume during busy traffic"],
+          jawaban: "B",
           pembahasan: "Paragraf 2 tidak pernah menyebut burung beralih ke sinyal visual kepakan sayap."
         },
         {
           pertanyaan: "The word \"masked\" in paragraph 1 is closest in meaning to",
-          pilihan: ["imitated", "amplified", "obscured", "recorded"],
-          jawaban: "C",
+          pilihan: ["imitated", "amplified", "recorded", "obscured"],
+          jawaban: "D",
           pembahasan: "\"Masked\" dalam konteks akustik berarti tertutup atau tersamarkan (obscured)."
         },
         {
           pertanyaan: "What do the controlled playback experiments indicate?",
-          pilihan: ["Birds require several generations to alter their song pitch", "Some pitch changes happen quickly as flexible behavior", "Artificial noise permanently damages birds' hearing", "Rural birds sing at higher pitches than city birds"],
-          jawaban: "B",
+          pilihan: ["Some pitch changes happen quickly as flexible behavior", "Birds require several generations to alter their song pitch", "Artificial noise permanently damages birds' hearing", "Rural birds sing at higher pitches than city birds"],
+          jawaban: "A",
           pembahasan: "Burung menaikkan nada dalam hitungan menit saat diberi kebisingan buatan, menandakan fleksibilitas perilaku langsung."
         },
         {
           pertanyaan: "How might \"local urban dialects\" develop across generations?",
-          pilihan: ["Juveniles imitate the higher-pitched songs of adults around them", "Birds migrate exclusively to quiet rural areas each spring", "Genetic mutations occur only during playback experiments", "Traffic noise causes adult birds to abandon their nests"],
-          jawaban: "A",
+          pilihan: ["Genetic mutations occur only during playback experiments", "Birds migrate exclusively to quiet rural areas each spring", "Juveniles imitate the higher-pitched songs of adults around them", "Traffic noise causes adult birds to abandon their nests"],
+          jawaban: "C",
           pembahasan: "Burung muda yang tumbuh di lingkungan bising meniru tutor bernada lebih tinggi sehingga membentuk dialek perkotaan."
         }
       ]
@@ -523,21 +523,21 @@ Whether these vocal adjustments represent rapid genetic evolution or learned beh
       tipe: "complete-words",
       judul: "Biases in Eyewitness Memory",
       penulis: "TOEFL Bareng",
-      teks: `Legal systems have traditionally treated confident eyewitness testimony as compelling evidence in courtrooms. Psychological research over the past several decades, how[ever], reveals th[at] human mem[ory] does n[ot] function li[ke] a video rec[order]. Instead, recollections are reconstructed ea[ch] time they are recalled, making them vulnerable to subtle sugges[tions] introduced dur[ing] questioning. Even leading phrasing from an interviewer can unintentionally alter specific details a witness later claims to have seen clearly.`
+      teks: `Legal systems have traditionally treated confident eyewitness testimony as compelling evidence in courtrooms. Psychological research over the past several decades, how[ever], reveals th[at] human mem[ory] does n[ot] function li[ke] a video rec[order]. Instead, recollections are reconstructed ea[ch] time they are recalled, making them vulnerable to subtle sugges[tions] introduced dur[ing] questioning. Even lead[ing] phrasing from an interviewer can unintentionally alter specific details a witness later claims to have seen clearly.`
     },
     {
       id: "r-020",
       tipe: "complete-words",
       judul: "How Estuaries Protect Coastlines",
       penulis: "TOEFL Bareng",
-      teks: `Estuaries form where freshwater rivers meet the ocean, creating sheltered zones of brackish water teeming with marine life. Beyond serving as nurs[eries] for commercially val[uable] fish, these coastal eco[systems] act as natu[ral] buffers aga[inst] severe storms. Dense vegetation and shallow mud[flats] absorb wave ener[gy] and trap excess sedi[ment] carried down[stream]. Preserving healthy estuaries therefore lowers flooding risks for nearby towns while filtering pollutants before they reach the open sea.`
+      teks: `Estuaries form where freshwater rivers meet the ocean, creating sheltered zones of brackish water teeming with marine life. Beyond serving as nurs[eries] for commercially val[uable] fish, these coastal eco[systems] act as natu[ral] buffers aga[inst] severe storms. Dense vegetation and shallow mud[flats] absorb wave ener[gy] and trap excess sedi[ment] carried down[stream]. Preserving healthy estuaries there[fore] lowers flooding risks for nearby towns while filtering pollutants before they reach the open sea.`
     },
     {
       id: "r-021",
       tipe: "complete-words",
       judul: "The Rise of Vernacular Print",
       penulis: "TOEFL Bareng",
-      teks: `Before movable metal type reached Europe in the mid-fifteenth century, scholarly manuscripts were copied by hand and written predominantly in Latin. As commercial print shops expan[ded], publishers discovered a much lar[ger] audience eager for books in everyday regional lan[guages]. Producing affordable editions of history, medi[cine], and poetry dra[matically] broadened lit[eracy] outside elite circles. Over time, this shift helped standardize regional spelling and grammar across entire nations.`
+      teks: `Before movable metal type reached Europe in the mid-fifteenth century, scholarly manuscripts were copied by hand and written predominantly in Latin. As commercial print shops expan[ded], publishers discovered a much lar[ger] audience eager for books in everyday regional lan[guages]. Producing affordable editions of history, medi[cine], and poetry dra[matically] broadened lit[eracy] outside elite circles. Over ti[me], this sh[ift] helped stand[ardize] regional spelling and gram[mar] across entire nations.`
     },
     {
       id: "r-022",
@@ -557,8 +557,8 @@ Please note that rough drafts submitted more than two hours late will not be inc
         },
         {
           pertanyaan: "What must a student do to obtain a 48-hour extension on the final paper?",
-          pilihan: ["Complete three peer reviews instead of two", "Meet the instructor in person before October 21", "Email a request at least one day ahead of the final deadline", "Upload a revised draft directly to the public folder"],
-          jawaban: "C",
+          pilihan: ["Complete three peer reviews instead of two", "Meet the instructor in person before October 21", "Upload a revised draft directly to the public folder", "Email a request at least one day ahead of the final deadline"],
+          jawaban: "D",
           pembahasan: "Perpanjangan satu kali selama 48 jam harus diminta lewat email setidaknya 24 jam sebelum tenggat akhir."
         },
         {
@@ -583,20 +583,20 @@ Lucas (10:21 AM): Sounds good. I'll export the high-resolution PDF now and doubl
       soal: [
         {
           pertanyaan: "Why can't the team print their poster at the campus print shop right away?",
-          pilihan: ["The shop ran out of matte vinyl paper", "The large-format printer is out of service until tomorrow afternoon", "The campus shop charges $28 more than Oak Street", "Dr. Okafor has not approved the poster design yet"],
-          jawaban: "B",
+          pilihan: ["The shop ran out of matte vinyl paper", "The campus shop charges $28 more than Oak Street", "The large-format printer is out of service until tomorrow afternoon", "Dr. Okafor has not approved the poster design yet"],
+          jawaban: "C",
           pembahasan: "Plotter format lebar di tempat cetak kampus sedang rusak (down) hingga besok sore."
         },
         {
           pertanyaan: "What deadline does the team face to get the poster printed on Oak Street by Wednesday afternoon?",
-          pilihan: ["Sending the PDF file before 2:00 PM today", "Picking up the grant receipt by 9:00 AM Thursday", "Revising all charts by 10:15 AM today", "Paying cash before noon tomorrow"],
-          jawaban: "A",
+          pilihan: ["Picking up the grant receipt by 9:00 AM Thursday", "Sending the PDF file before 2:00 PM today", "Revising all charts by 10:15 AM today", "Paying cash before noon tomorrow"],
+          jawaban: "B",
           pembahasan: "Toko di Oak Street sanggup selesai Rabu jam 4 sore jika PDF dikirim sebelum jam 2 siang hari ini."
         },
         {
           pertanyaan: "What can be inferred from Priya's message?",
-          pilihan: ["The team has already spent its entire department grant", "The extra printing cost may be covered by remaining grant funds", "Dr. Okafor owns the Oak Street copy center", "The presentation has been postponed to Friday"],
-          jawaban: "B",
+          pilihan: ["The team has already spent its entire department grant", "The presentation has been postponed to Friday", "Dr. Okafor owns the Oak Street copy center", "The extra printing cost may be covered by remaining grant funds"],
+          jawaban: "D",
           pembahasan: "Masih ada sisa $45 di anggaran mini-grant departemen sehingga selisih $28 berpeluang ditanggung anggaran tersebut."
         }
       ]
@@ -644,32 +644,32 @@ Interestingly, chronic heavy multitaskers often perform worse on attention-filte
       soal: [
         {
           pertanyaan: "According to paragraph 1, when can humans genuinely perform two activities at once?",
-          pilihan: ["When both tasks involve reading dense academic symbols", "When one activity is an automatic habit paired with a lighter mental task", "When students practice checking notifications every minute", "When audio lectures are played at double speed"],
-          jawaban: "B",
+          pilihan: ["When both tasks involve reading dense academic symbols", "When audio lectures are played at double speed", "When students practice checking notifications every minute", "When one activity is an automatic habit paired with a lighter mental task"],
+          jawaban: "D",
           pembahasan: "Paragraf 1 memberi pengecualian ketika kebiasaan motorik otomatis (seperti berjalan) digabung dengan aktivitas mental ringan (mendengarkan musik)."
         },
         {
           pertanyaan: "What is meant by a \"switch cost\" in paragraph 2?",
-          pilihan: ["The financial fee charged for multitasking software", "The mental delay and error increase caused by shifting attention between tasks", "The energy gained from rotating between difficult subjects", "The time required to silence mobile notifications permanently"],
-          jawaban: "B",
+          pilihan: ["The mental delay and error increase caused by shifting attention between tasks", "The financial fee charged for multitasking software", "The energy gained from rotating between difficult subjects", "The time required to silence mobile notifications permanently"],
+          jawaban: "A",
           pembahasan: "Switch cost merujuk pada jeda kognitif saat otak melepas konteks lama, memuat tugas baru, lalu membangun kembali konteks awal."
         },
         {
           pertanyaan: "The word \"reallocations\" in paragraph 2 is closest in meaning to",
-          pilihan: ["eliminations", "redistributions", "postponements", "recordings"],
-          jawaban: "B",
+          pilihan: ["eliminations", "postponements", "redistributions", "recordings"],
+          jawaban: "C",
           pembahasan: "\"Reallocations\" berarti pengalihan atau pembagian ulang (redistributions) kapasitas memori kerja."
         },
         {
           pertanyaan: "What unexpected finding about heavy multitaskers is reported in paragraph 3?",
-          pilihan: ["They read unfamiliar articles twice as fast as single-taskers", "They become better at filtering irrelevant distractions over time", "They struggle more than peers to ignore irrelevant signals", "They rarely experience switch costs during exams"],
-          jawaban: "C",
+          pilihan: ["They read unfamiliar articles twice as fast as single-taskers", "They struggle more than peers to ignore irrelevant signals", "They become better at filtering irrelevant distractions over time", "They rarely experience switch costs during exams"],
+          jawaban: "B",
           pembahasan: "Heavy multitaskers justru lebih buruk dalam tes penyaringan perhatian karena kesulitan memblokir sinyal yang tidak relevan."
         },
         {
           pertanyaan: "What is the author's primary purpose in this passage?",
-          pilihan: ["To encourage developers to build faster messaging apps", "To explain why task-switching impairs learning and favor focused study", "To prove that walking prevents students from remembering lectures", "To compare different models of short-term auditory memory"],
-          jawaban: "B",
+          pilihan: ["To encourage developers to build faster messaging apps", "To compare different models of short-term auditory memory", "To prove that walking prevents students from remembering lectures", "To explain why task-switching impairs learning and favor focused study"],
+          jawaban: "D",
           pembahasan: "Penulis menjelaskan konsep task-switching dan switch cost untuk menegaskan keunggulan belajar fokus satu tugas."
         }
       ]
@@ -687,14 +687,14 @@ Farmers in the Netherlands and England began rotating grain with nitrogen-fixing
       soal: [
         {
           pertanyaan: "How did the Little Ice Age differ from a full glacial epoch?",
-          pilihan: ["Temperatures increased slightly during winter months", "Massive ice sheets did not cover entire continents", "Weather patterns remained completely steady for centuries", "Only the Southern Hemisphere experienced cooling"],
-          jawaban: "B",
+          pilihan: ["Massive ice sheets did not cover entire continents", "Temperatures increased slightly during winter months", "Weather patterns remained completely steady for centuries", "Only the Southern Hemisphere experienced cooling"],
+          jawaban: "A",
           pembahasan: "Paragraf 1 menjelaskan lapisan es tidak menelan benua utuh; dampaknya berupa musim dingin lebih panjang dan cuaca tak menentu."
         },
         {
           pertanyaan: "According to paragraph 2, why was a one-degree drop in temperature so damaging to pre-industrial farmers?",
-          pilihan: ["Grain prices immediately fell below zero", "Delayed harvests exposed crops to autumn rain and spoilage", "Livestock could no longer graze indoors during winter", "Ocean levels rose and flooded coastal cities"],
-          jawaban: "B",
+          pilihan: ["Grain prices immediately fell below zero", "Livestock could no longer graze indoors during winter", "Delayed harvests exposed crops to autumn rain and spoilage", "Ocean levels rose and flooded coastal cities"],
+          jawaban: "C",
           pembahasan: "Musim tanam memendek sehingga panen mundur ke musim gugur yang basah, memicu kerusakan akibat jamur."
         },
         {
@@ -705,14 +705,14 @@ Farmers in the Netherlands and England began rotating grain with nitrogen-fixing
         },
         {
           pertanyaan: "Why does the author discuss farmers in the Netherlands and England?",
-          pilihan: ["To illustrate how some societies adapted innovatively to climate stress", "To show that northern Europe avoided the Little Ice Age completely", "To argue that draining marshes caused colder winters", "To explain why single-crop farming succeeded everywhere"],
-          jawaban: "A",
+          pilihan: ["To explain why single-crop farming succeeded everywhere", "To show that northern Europe avoided the Little Ice Age completely", "To argue that draining marshes caused colder winters", "To illustrate how some societies adapted innovatively to climate stress"],
+          jawaban: "D",
           pembahasan: "Contoh rotasi tanaman, drainase, dan lumbung menunjukkan adaptasi pertanian dan institusi dalam menghadapi tekanan iklim."
         },
         {
           pertanyaan: "What general conclusion do historians draw in the final sentence?",
-          pilihan: ["Ecological shocks always eliminate regional trade networks", "Agricultural outcomes reflected both climate stress and human adaptability", "Modern fertilizers were invented during the fourteenth century", "Granaries alone prevented every famine in Europe"],
-          jawaban: "B",
+          pilihan: ["Agricultural outcomes reflected both climate stress and human adaptability", "Ecological shocks always eliminate regional trade networks", "Modern fertilizers were invented during the fourteenth century", "Granaries alone prevented every famine in Europe"],
+          jawaban: "A",
           pembahasan: "Dampak akhirnya sangat ditentukan oleh fleksibilitas institusi dan jaringan perdagangan selain kondisi iklim."
         }
       ]
@@ -730,8 +730,8 @@ Perhaps the subtlest use is counter-illumination. Viewed from below against the 
       soal: [
         {
           pertanyaan: "What is true about the chemical reaction that produces bioluminescence?",
-          pilihan: ["It converts almost all energy into visible light with very little heat", "It requires direct sunlight to trigger luciferin", "It mainly produces red and yellow wavelengths", "It occurs only among predators living above 100 meters"],
-          jawaban: "A",
+          pilihan: ["It mainly produces red and yellow wavelengths", "It requires direct sunlight to trigger luciferin", "It converts almost all energy into visible light with very little heat", "It occurs only among predators living above 100 meters"],
+          jawaban: "C",
           pembahasan: "Paragraf 1 menyebut cahaya dingin (cold light) melepaskan energi hampir seluruhnya sebagai cahaya biru-hijau, bukan panas."
         },
         {
@@ -742,20 +742,20 @@ Perhaps the subtlest use is counter-illumination. Viewed from below against the 
         },
         {
           pertanyaan: "The word \"subtlest\" in paragraph 3 is closest in meaning to",
-          pilihan: ["brightest", "most delicate and ingenious", "loudest", "most aggressive"],
-          jawaban: "B",
+          pilihan: ["brightest", "most aggressive", "loudest", "most delicate and ingenious"],
+          jawaban: "D",
           pembahasan: "\"Subtlest\" merujuk pada fungsi paling halus dan cerdik (penyamaran cahaya / counter-illumination)."
         },
         {
           pertanyaan: "How does counter-illumination protect hatchetfish from predators below?",
-          pilihan: ["It blinds predators with a sudden bright flash", "It matches downward glow to ambient light, erasing their silhouette", "It releases sticky mucus clouds into the water", "It mimics the shape of an anglerfish lure"],
-          jawaban: "B",
+          pilihan: ["It matches downward glow to ambient light, erasing their silhouette", "It blinds predators with a sudden bright flash", "It releases sticky mucus clouds into the water", "It mimics the shape of an anglerfish lure"],
+          jawaban: "A",
           pembahasan: "Ikan hatchetfish memancarkan cahaya ke bawah yang cocok dengan cahaya sekitar sehingga bayangan gelap tubuhnya menghilang."
         },
         {
           pertanyaan: "Which function of bioluminescence is NOT discussed in the passage?",
-          pilihan: ["Distracting predators", "Attracting prey", "Camouflaging a silhouette", "Navigating long seasonal migrations"],
-          jawaban: "D",
+          pilihan: ["Distracting predators", "Attracting prey", "Navigating long seasonal migrations", "Camouflaging a silhouette"],
+          jawaban: "C",
           pembahasan: "Bacaan membahas pengecohan predator, pemancing mangsa, dan kamuflase siluet—tidak membahas navigasi migrasi."
         }
       ]
@@ -779,20 +779,20 @@ Beyond catching honest mistakes, the standardized format fostered institutional 
         },
         {
           pertanyaan: "What weakness of single-entry ledgers is highlighted in paragraph 2?",
-          pilihan: ["They required expensive printed ledger books", "They obscured true profitability and left errors undetected", "They could only record credit transactions, not cash", "They forced merchants to travel without investors"],
-          jawaban: "B",
+          pilihan: ["They required expensive printed ledger books", "They forced merchants to travel without investors", "They could only record credit transactions, not cash", "They obscured true profitability and left errors undetected"],
+          jawaban: "D",
           pembahasan: "Buku tunggal membuat kesalahan hitung mudah terlewat dan sulit membedakan laba nyata dari arus kas sementara."
         },
         {
           pertanyaan: "The word \"discrepancy\" in paragraph 2 is closest in meaning to",
-          pilihan: ["profit", "mismatch", "agreement", "deposit"],
-          jawaban: "B",
+          pilihan: ["mismatch", "profit", "agreement", "deposit"],
+          jawaban: "A",
           pembahasan: "\"Discrepancy\" berarti ketidaksesuaian atau selisih angka (mismatch)."
         },
         {
           pertanyaan: "How did double-entry bookkeeping affect relationships between merchants and investors?",
-          pilihan: ["Investors could assess distant businesses more confidently", "Merchants stopped needing capital from outside backers", "Investors had to inspect every ship personally", "Partnerships were restricted to single local cities"],
-          jawaban: "A",
+          pilihan: ["Investors had to inspect every ship personally", "Merchants stopped needing capital from outside backers", "Investors could assess distant businesses more confidently", "Partnerships were restricted to single local cities"],
+          jawaban: "C",
           pembahasan: "Format standar menumbuhkan kepercayaan sehingga investor bisa menilai kondisi keuangan tanpa ikut langsung di tiap kapal."
         },
         {
@@ -819,8 +819,8 @@ Beyond catching honest mistakes, the standardized format fostered institutional 
         {
           audio: "audio/l-001-0.mp3",
           ucapan: "Haven't you handed in your lab report yet?",
-          pilihan: ["The lab is on the third floor.", "I'm going to submit it this afternoon.", "Yes, it was a very long report card.", "No, I haven't met him."],
-          jawaban: "B",
+          pilihan: ["The lab is on the third floor.", "No, I haven't met him.", "Yes, it was a very long report card.", "I'm going to submit it this afternoon."],
+          jawaban: "D",
           pembahasan: "Pertanyaan tentang laporan yang belum dikumpulkan; jawabannya rencana mengumpulkan."
         },
         {
@@ -859,8 +859,8 @@ Man: Perfect. I'll bring the survey results so we can make the charts.`,
         },
         {
           pertanyaan: "What will the man bring?",
-          pilihan: ["A laptop charger", "Coffee", "Survey results", "A textbook"],
-          jawaban: "C",
+          pilihan: ["A laptop charger", "Coffee", "A textbook", "Survey results"],
+          jawaban: "D",
           pembahasan: "Ia akan membawa hasil survei untuk dibuat grafik."
         }
       ]
@@ -876,14 +876,14 @@ Man: Perfect. I'll bring the survey results so we can make the charts.`,
       soal: [
         {
           pertanyaan: "Where will fitness classes take place?",
-          pilihan: ["In the main gym", "Beside the pool", "In the student center ballroom", "Online"],
-          jawaban: "C",
+          pilihan: ["In the student center ballroom", "Beside the pool", "In the main gym", "Online"],
+          jawaban: "A",
           pembahasan: "Kelas dipindahkan ke ballroom student center."
         },
         {
           pertanyaan: "What are students asked to do?",
-          pilihan: ["Check the website for the schedule", "Register again", "Avoid the pool", "Help repair the floor"],
-          jawaban: "A",
+          pilihan: ["Avoid the pool", "Register again", "Check the website for the schedule", "Help repair the floor"],
+          jawaban: "C",
           pembahasan: "Mahasiswa diminta mengecek jadwal terbaru di website rekreasi."
         }
       ]
@@ -905,20 +905,20 @@ Man: Perfect. I'll bring the survey results so we can make the charts.`,
         },
         {
           pertanyaan: "What happens when the muscles around a sac contract?",
-          pilihan: ["The color becomes visible", "The sac disappears", "The sac shrinks to a dot", "The octopus stops moving"],
-          jawaban: "A",
+          pilihan: ["The octopus stops moving", "The sac disappears", "The sac shrinks to a dot", "The color becomes visible"],
+          jawaban: "D",
           pembahasan: "Kantong pigmen meregang sehingga warnanya terlihat."
         },
         {
           pertanyaan: "Why can the change happen so quickly?",
-          pilihan: ["Hormones move fast", "Light activates the pigment", "The sacs are very large", "Nerves control the muscles directly"],
-          jawaban: "D",
+          pilihan: ["Nerves control the muscles directly", "Light activates the pigment", "The sacs are very large", "Hormones move fast"],
+          jawaban: "A",
           pembahasan: "Otot dikendalikan langsung oleh saraf."
         },
         {
           pertanyaan: "What does the speaker find puzzling?",
-          pilihan: ["Octopuses avoid each other", "Most octopuses appear color blind", "The change is slow", "Only some have pigment"],
-          jawaban: "B",
+          pilihan: ["Octopuses avoid each other", "The change is slow", "Most octopuses appear color blind", "Only some have pigment"],
+          jawaban: "C",
           pembahasan: "Gurita tampaknya buta warna, padahal mahir menyamar."
         }
       ]
@@ -941,22 +941,22 @@ Man: Perfect. I'll bring the survey results so we can make the charts.`,
         {
           audio: "audio/l-005-1.mp3",
           ucapan: "Do you know when the registration deadline is?",
-          pilihan: ["I think it's this Friday.", "I registered my bicycle.", "The line was very long.", "No, I don't know him."],
-          jawaban: "A",
+          pilihan: ["No, I don't know him.", "I registered my bicycle.", "The line was very long.", "I think it's this Friday."],
+          jawaban: "D",
           pembahasan: "Pertanyaan \"when\" dijawab dengan waktu."
         },
         {
           audio: "audio/l-005-2.mp3",
           ucapan: "I can't get the printer on the second floor to work.",
-          pilihan: ["I work on the second floor.", "The print is too small to read.", "Have you tried the one near the front desk?", "Yes, it's a great job."],
-          jawaban: "C",
+          pilihan: ["Have you tried the one near the front desk?", "The print is too small to read.", "I work on the second floor.", "Yes, it's a great job."],
+          jawaban: "A",
           pembahasan: "Keluhan tentang printer; menawarkan alternatif."
         },
         {
           audio: "audio/l-005-3.mp3",
           ucapan: "You've finished the reading already, haven't you?",
-          pilihan: ["I'm reading the map.", "The book is red.", "She finished first in the race.", "Actually, I'm only halfway through."],
-          jawaban: "D",
+          pilihan: ["I'm reading the map.", "The book is red.", "Actually, I'm only halfway through.", "She finished first in the race."],
+          jawaban: "C",
           pembahasan: "Jawaban meluruskan dugaan: baru setengah jalan."
         },
         {
@@ -982,14 +982,14 @@ Woman: Not this week. You can switch online yourself, but do it today, before so
       soal: [
         {
           pertanyaan: "Why does the man want to change his lab section?",
-          pilihan: ["He failed the course", "He got a job at the same time", "He dislikes the professor", "The lab was canceled"],
-          jawaban: "B",
+          pilihan: ["He failed the course", "The lab was canceled", "He dislikes the professor", "He got a job at the same time"],
+          jawaban: "D",
           pembahasan: "Ia mendapat pekerjaan tutor pada jam lab hari Selasa."
         },
         {
           pertanyaan: "What does the woman advise the man to do?",
-          pilihan: ["Get a signature first", "Wait until next week", "Attend the Thursday section", "Switch online today"],
-          jawaban: "D",
+          pilihan: ["Switch online today", "Wait until next week", "Attend the Thursday section", "Get a signature first"],
+          jawaban: "A",
           pembahasan: "Ia disarankan pindah secara online hari ini sebelum kursinya diambil orang."
         }
       ]
@@ -1005,14 +1005,14 @@ Woman: Not this week. You can switch online yourself, but do it today, before so
       soal: [
         {
           pertanyaan: "Why is the shuttle stop changing?",
-          pilihan: ["Road work", "A shortage of drivers", "A new building opening", "Low ridership"],
-          jawaban: "A",
+          pilihan: ["A new building opening", "A shortage of drivers", "Road work", "Low ridership"],
+          jawaban: "C",
           pembahasan: "Halte dipindahkan karena ada pekerjaan jalan."
         },
         {
           pertanyaan: "What are riders advised to do?",
-          pilihan: ["Walk to the science building", "Buy a new pass", "Allow extra time", "Park in the garage"],
-          jawaban: "C",
+          pilihan: ["Walk to the science building", "Allow extra time", "Buy a new pass", "Park in the garage"],
+          jawaban: "B",
           pembahasan: "Bus datang lebih jarang, jadi penumpang diminta menyediakan waktu tambahan."
         }
       ]
@@ -1028,8 +1028,8 @@ Woman: Not this week. You can switch online yourself, but do it today, before so
       soal: [
         {
           pertanyaan: "What is the talk mainly about?",
-          pilihan: ["How bees build a comb", "How bees tell others where food is", "Why flowers depend on the sun", "How queen bees are chosen"],
-          jawaban: "B",
+          pilihan: ["How bees build a comb", "How queen bees are chosen", "Why flowers depend on the sun", "How bees tell others where food is"],
+          jawaban: "D",
           pembahasan: "Pembicara menjelaskan cara lebah menyampaikan lokasi makanan."
         },
         {
@@ -1040,14 +1040,14 @@ Woman: Not this week. You can switch online yourself, but do it today, before so
         },
         {
           pertanyaan: "What does a longer waggle mean?",
-          pilihan: ["The food is sweeter", "More bees are needed", "The hive is in danger", "The food is farther away"],
-          jawaban: "D",
+          pilihan: ["The food is sweeter", "More bees are needed", "The food is farther away", "The hive is in danger"],
+          jawaban: "C",
           pembahasan: "Makin lama goyangannya, makin jauh makanannya."
         },
         {
           pertanyaan: "What impresses the speaker?",
-          pilihan: ["Bees can fly at night", "The dance is silent", "The dancer corrects for the sun's movement", "Every bee finds the same flower"],
-          jawaban: "C",
+          pilihan: ["Bees can fly at night", "The dancer corrects for the sun's movement", "The dance is silent", "Every bee finds the same flower"],
+          jawaban: "B",
           pembahasan: "Penari menyesuaikan sudut seiring pergerakan matahari."
         }
       ]
@@ -1063,26 +1063,26 @@ Woman: Not this week. You can switch online yourself, but do it today, before so
       soal: [
         {
           pertanyaan: "What is the main purpose of the talk?",
-          pilihan: ["To explain why ice floats and why that matters", "To compare kinds of fish", "To describe how lakes are formed", "To show how to freeze water quickly"],
-          jawaban: "A",
+          pilihan: ["To show how to freeze water quickly", "To compare kinds of fish", "To describe how lakes are formed", "To explain why ice floats and why that matters"],
+          jawaban: "D",
           pembahasan: "Pembicara menjelaskan penyebab es mengapung dan dampaknya bagi makhluk hidup."
         },
         {
           pertanyaan: "How do most substances behave when they become solid?",
-          pilihan: ["They become less dense", "They float on their liquid", "They become denser and sink", "They keep the same density"],
-          jawaban: "C",
+          pilihan: ["They become denser and sink", "They float on their liquid", "They become less dense", "They keep the same density"],
+          jawaban: "A",
           pembahasan: "Umumnya bentuk padat lebih rapat daripada cairnya sehingga tenggelam."
         },
         {
           pertanyaan: "Why is ice less dense than liquid water?",
-          pilihan: ["It contains a lot of salt", "Its molecules are held farther apart", "Its molecules lose mass", "It is always full of air bubbles"],
-          jawaban: "B",
+          pilihan: ["It contains a lot of salt", "Its molecules lose mass", "Its molecules are held farther apart", "It is always full of air bubbles"],
+          jawaban: "C",
           pembahasan: "Susunan segi enam yang terbuka membuat jarak antarmolekul lebih besar."
         },
         {
           pertanyaan: "How does a layer of ice help fish?",
-          pilihan: ["It provides them with food", "It lets more sunlight in", "It adds oxygen to the water", "It slows the loss of heat from the water below"],
-          jawaban: "D",
+          pilihan: ["It provides them with food", "It slows the loss of heat from the water below", "It adds oxygen to the water", "It lets more sunlight in"],
+          jawaban: "B",
           pembahasan: "Lapisan es memperlambat hilangnya panas dari air di bawahnya."
         }
       ]
@@ -1098,8 +1098,8 @@ Woman: Not this week. You can switch online yourself, but do it today, before so
         {
           audio: "audio/l-010-0.mp3",
           ucapan: "I didn't think Professor Patel's midterm was going to focus so heavily on the assigned readings.",
-          pilihan: ["The midterm is scheduled for next Tuesday.", "I haven't returned her textbook to the bookstore yet.", "She mentioned last week that the textbook would be fair game.", "She teaches in the building across from the lawn."],
-          jawaban: "C",
+          pilihan: ["The midterm is scheduled for next Tuesday.", "I haven't returned her textbook to the bookstore yet.", "She teaches in the building across from the lawn.", "She mentioned last week that the textbook would be fair game."],
+          jawaban: "D",
           pembahasan: "Respons C menanggapi keluhan soal ujian secara relevan dengan menyebut pernyataan dosen tentang materi buku teks."
         },
         {
@@ -1112,8 +1112,8 @@ Woman: Not this week. You can switch online yourself, but do it today, before so
         {
           audio: "audio/l-010-2.mp3",
           ucapan: "I'm thinking of dropping my statistics elective so I can pick up extra hours at the clinic.",
-          pilihan: ["The clinic closes at six on Fridays.", "Statistics is usually held on the fourth floor.", "I dropped my notebook in the hallway.", "Isn't that course a prerequisite for your research seminar?"],
-          jawaban: "D",
+          pilihan: ["The clinic closes at six on Fridays.", "Statistics is usually held on the fourth floor.", "Isn't that course a prerequisite for your research seminar?", "I dropped my notebook in the hallway."],
+          jawaban: "C",
           pembahasan: "Respons mengingatkan konsekuensi akademik yang relevan sebelum mahasiswa membatalkan mata kuliah."
         },
         {
@@ -1126,8 +1126,8 @@ Woman: Not this week. You can switch online yourself, but do it today, before so
         {
           audio: "audio/l-010-4.mp3",
           ucapan: "You're not planning to pull an all-nighter for tomorrow's presentation, are you?",
-          pilihan: ["The night sky looked unusually clear.", "I parked my bicycle under the awning.", "I'll probably wrap up around eleven and get some decent rest.", "No, I haven't planned my summer trip yet."],
-          jawaban: "C",
+          pilihan: ["The night sky looked unusually clear.", "I parked my bicycle under the awning.", "No, I haven't planned my summer trip yet.", "I'll probably wrap up around eleven and get some decent rest."],
+          jawaban: "D",
           pembahasan: "Pertanyaan tag tentang begadang semalaman; respons menjelaskan rencana selesai jam 11 dan tidur cukup."
         }
       ]
@@ -1142,36 +1142,36 @@ Woman: Not this week. You can switch online yourself, but do it today, before so
         {
           audio: "audio/l-011-0.mp3",
           ucapan: "I'm afraid the reserve copy of that journal is checked out until five o'clock.",
-          pilihan: ["Wait, I thought the journal was printed in blue ink.", "Could I put my name on the hold list and grab it after dinner?", "I checked my email right before leaving the dorm.", "The reserve bank is located downtown."],
-          jawaban: "B",
+          pilihan: ["Could I put my name on the hold list and grab it after dinner?", "Wait, I thought the journal was printed in blue ink.", "I checked my email right before leaving the dorm.", "The reserve bank is located downtown."],
+          jawaban: "A",
           pembahasan: "Tindak lanjut yang logis saat buku sedang dipinjam adalah meminta masuk daftar tunggu (hold list)."
         },
         {
           audio: "audio/l-011-1.mp3",
           ucapan: "Our team still hasn't heard back from the catering company about Friday's symposium.",
-          pilihan: ["The symposium is about renewable battery design.", "I heard the music from the courtyard.", "Yes, our team won the debate last month.", "You should probably give them a call this afternoon to confirm."],
-          jawaban: "D",
+          pilihan: ["The symposium is about renewable battery design.", "I heard the music from the courtyard.", "You should probably give them a call this afternoon to confirm.", "Yes, our team won the debate last month."],
+          jawaban: "C",
           pembahasan: "Menawarkan langkah praktis untuk menindaklanjuti konfirmasi katering."
         },
         {
           audio: "audio/l-011-2.mp3",
           ucapan: "Should we reserve the larger auditorium, or will Seminar Room B be enough?",
-          pilihan: ["Wait—over seventy students have already RSVP'd, so we'll need the auditorium.", "B is the second letter of the alphabet.", "The seminar begins promptly at ten.", "Yes, I reserved two seats on the train."],
-          jawaban: "A",
+          pilihan: ["B is the second letter of the alphabet.", "Wait—over seventy students have already RSVP'd, so we'll need the auditorium.", "The seminar begins promptly at ten.", "Yes, I reserved two seats on the train."],
+          jawaban: "B",
           pembahasan: "Menjawab pilihan ruang berdasarkan jumlah peserta yang sudah konfirmasi hadir."
         },
         {
           audio: "audio/l-011-3.mp3",
           ucapan: "Thanks for covering my front-desk shift on such short notice.",
-          pilihan: ["The front desk is near the elevators.", "I didn't notice the poster on the door.", "No problem—just let me know if you can trade next Thursday.", "You should cover your textbook before it rains."],
-          jawaban: "C",
+          pilihan: ["The front desk is near the elevators.", "I didn't notice the poster on the door.", "You should cover your textbook before it rains.", "No problem—just let me know if you can trade next Thursday."],
+          jawaban: "D",
           pembahasan: "Tanggapan alami terhadap ucapan terima kasih karena menggantikan shift."
         },
         {
           audio: "audio/l-011-4.mp3",
           ucapan: "Are we still supposed to print hard copies of our lab reports?",
-          pilihan: ["I printed twenty pages for my aunt.", "The lab coat is hanging behind the door.", "Yes, hard work usually pays off.", "No, the instructor switched to digital uploads on the portal this term."],
-          jawaban: "D",
+          pilihan: ["No, the instructor switched to digital uploads on the portal this term.", "The lab coat is hanging behind the door.", "Yes, hard work usually pays off.", "I printed twenty pages for my aunt."],
+          jawaban: "A",
           pembahasan: "Mengklarifikasi aturan terbaru pengumpulan laporan praktikum."
         }
       ]
@@ -1193,8 +1193,8 @@ Woman: Letters from residents would make the analysis way richer! Thanks, I'll h
       soal: [
         {
           pertanyaan: "Why did the student visit Professor Miller?",
-          pilihan: ["To ask for an extension on the final exam", "To get help narrowing the scope of her research paper", "To report that the archive website was broken", "To request permission to skip the peer review"],
-          jawaban: "B",
+          pilihan: ["To ask for an extension on the final exam", "To report that the archive website was broken", "To get help narrowing the scope of her research paper", "To request permission to skip the peer review"],
+          jawaban: "C",
           pembahasan: "Mahasiswi merasa topiknya terlalu luas (too broad) dan meminta arahan untuk mempersempit fokus."
         },
         {
@@ -1205,8 +1205,8 @@ Woman: Letters from residents would make the analysis way richer! Thanks, I'll h
         },
         {
           pertanyaan: "What will the student probably do next?",
-          pilihan: ["Switch her topic to modern housing policy", "Search the third-floor archive for historical resident letters", "Interview city planners about current parks", "Submit her rough outline without primary sources"],
-          jawaban: "B",
+          pilihan: ["Switch her topic to modern housing policy", "Submit her rough outline without primary sources", "Interview city planners about current parks", "Search the third-floor archive for historical resident letters"],
+          jawaban: "D",
           pembahasan: "Di akhir dialog, ia mengatakan akan langsung menuju arsip lantai tiga sore itu."
         }
       ]
@@ -1227,14 +1227,14 @@ Woman: Yes, and once she replies with approval, forward that email to our office
       soal: [
         {
           pertanyaan: "Why didn't the environmental policy course count toward the man's major?",
-          pilihan: ["He earned a grade below the major threshold", "He transferred it from an unaccredited school", "He enrolled under a different department's course code", "He dropped the lab component halfway through spring"],
-          jawaban: "C",
+          pilihan: ["He enrolled under a different department's course code", "He transferred it from an unaccredited school", "He earned a grade below the major threshold", "He dropped the lab component halfway through spring"],
+          jawaban: "A",
           pembahasan: "Kelas itu terdaftar lintas-jurusan (cross-listed), dan sistem otomatis hanya mengenali kode studi lingkungan."
         },
         {
           pertanyaan: "What is required before the registrar's office updates the degree audit?",
-          pilihan: ["Approval from the student's academic advisor", "A signature from the university president", "Retaking the final examination in political science", "Paying a manual registration fee"],
-          jawaban: "A",
+          pilihan: ["Retaking the final examination in political science", "A signature from the university president", "Approval from the student's academic advisor", "Paying a manual registration fee"],
+          jawaban: "C",
           pembahasan: "Petugas dapat memproses catatan substitusi secara manual asalkan advisor menyetujui silabus."
         },
         {
@@ -1261,14 +1261,14 @@ Man: Definitely. Let's meet outside the studio door at nine forty-five.`,
       soal: [
         {
           pertanyaan: "What concern does Ben raise about the interview?",
-          pilihan: ["He did not help build the club's robot", "His explanation might sound overly technical for non-engineers", "He has a class conflict at ten o'clock", "He prefers speaking about fundraising rather than sensors"],
-          jawaban: "B",
+          pilihan: ["He did not help build the club's robot", "He prefers speaking about fundraising rather than sensors", "He has a class conflict at ten o'clock", "His explanation might sound overly technical for non-engineers"],
+          jawaban: "D",
           pembahasan: "Ben khawatir penjelasannya terlalu teknis untuk pendengar umum."
         },
         {
           pertanyaan: "Why does the woman mention another club's interview?",
-          pilihan: ["To praise their creative analogies", "To explain why arriving early for a mic check matters", "To warn that the studio will be double-booked", "To suggest inviting that club to collaborate"],
-          jawaban: "B",
+          pilihan: ["To explain why arriving early for a mic check matters", "To praise their creative analogies", "To warn that the studio will be double-booked", "To suggest inviting that club to collaborate"],
+          jawaban: "A",
           pembahasan: "Klub lain terlambat dan mengalami feedback mikrofon di awal siaran, sehingga penting datang lebih awal."
         },
         {
@@ -1290,20 +1290,20 @@ Man: Definitely. Let's meet outside the studio door at nine forty-five.`,
       soal: [
         {
           pertanyaan: "What must presenters bring themselves?",
-          pilihan: ["Easels and display stands", "Binder clips for mounting", "Printed copies of their posters", "Lunch vouchers from their departments"],
-          jawaban: "C",
+          pilihan: ["Easels and display stands", "Printed copies of their posters", "Binder clips for mounting", "Lunch vouchers from their departments"],
+          jawaban: "B",
           pembahasan: "Panitia menyediakan easel dan klip, tetapi peserta harus mencetak dan membawa poster sendiri."
         },
         {
           pertanyaan: "Who should contact the event coordinator by Tuesday at five p.m.?",
-          pilihan: ["Anyone needing to skip the opening remarks", "Presenters whose demonstrations require electricity", "Students who have not registered for lunch", "Audience members arriving after nine forty-five"],
-          jawaban: "B",
+          pilihan: ["Anyone needing to skip the opening remarks", "Audience members arriving after nine forty-five", "Students who have not registered for lunch", "Presenters whose demonstrations require electricity"],
+          jawaban: "D",
           pembahasan: "Peserta yang membutuhkan stopkontak untuk laptop harus mengonfirmasi agar mendapat meja di pinggir ruangan."
         },
         {
           pertanyaan: "When will lunch vouchers be handed out?",
-          pilihan: ["During morning poster setup", "Before the opening remarks", "After the morning poster session ends", "At the end of Friday evening"],
-          jawaban: "C",
+          pilihan: ["After the morning poster session ends", "Before the opening remarks", "During morning poster setup", "At the end of Friday evening"],
+          jawaban: "A",
           pembahasan: "Voucher makan siang dibagikan hanya setelah sesi poster pagi berakhir."
         }
       ]
@@ -1319,8 +1319,8 @@ Man: Definitely. Let's meet outside the studio door at nine forty-five.`,
       soal: [
         {
           pertanyaan: "Why is the Writing Center moving temporarily?",
-          pilihan: ["Morrison Hall is being permanently demolished", "The building's cooling system is being replaced", "More tutoring staff were hired this semester", "Student Union rooms have larger whiteboards"],
-          jawaban: "B",
+          pilihan: ["Morrison Hall is being permanently demolished", "More tutoring staff were hired this semester", "The building's cooling system is being replaced", "Student Union rooms have larger whiteboards"],
+          jawaban: "C",
           pembahasan: "Pemindahan terjadi karena sistem pendingin udara (air conditioning) di Morrison Hall sedang diganti."
         },
         {
@@ -1331,8 +1331,8 @@ Man: Definitely. Let's meet outside the studio door at nine forty-five.`,
         },
         {
           pertanyaan: "Why are students asked not to arrive more than five minutes early?",
-          pilihan: ["Tutors leave the building before sessions start", "The elevator closes during the noon rush", "Waiting space on the third floor is limited", "Security checks take place right at session start"],
-          jawaban: "C",
+          pilihan: ["Tutors leave the building before sessions start", "The elevator closes during the noon rush", "Security checks take place right at session start", "Waiting space on the third floor is limited"],
+          jawaban: "D",
           pembahasan: "Lantai tiga Student Union tidak memiliki area tunggu khusus pada jam sibuk siang hari."
         }
       ]
@@ -1358,20 +1358,20 @@ Interestingly, the effect weakens sharply when a situation is unmistakably dange
         },
         {
           pertanyaan: "According to the lecture, what causes \"pluralistic ignorance\"?",
-          pilihan: ["Witnesses deliberately ignore requests from victims", "Bystanders interpret others' calm behavior as a sign there is no emergency", "People in cities do not know how to reach security services", "Loud environments prevent people from hearing calls for help"],
-          jawaban: "B",
+          pilihan: ["Witnesses deliberately ignore requests from victims", "People in cities do not know how to reach security services", "Bystanders interpret others' calm behavior as a sign there is no emergency", "Loud environments prevent people from hearing calls for help"],
+          jawaban: "C",
           pembahasan: "Setiap orang meniru ketenangan orang lain sehingga kelompok salah mengira tidak ada situasi darurat."
         },
         {
           pertanyaan: "Why does the speaker quote a victim saying 'You in the blue jacket, please call campus security'?",
-          pilihan: ["To show how to reduce diffusion of responsibility", "To criticize bystanders who wear bright clothing", "To prove that campus security responds slowly", "To suggest that medical emergencies are usually ambiguous"],
-          jawaban: "A",
+          pilihan: ["To criticize bystanders who wear bright clothing", "To show how to reduce diffusion of responsibility", "To prove that campus security responds slowly", "To suggest that medical emergencies are usually ambiguous"],
+          jawaban: "B",
           pembahasan: "Menunjuk satu orang tertentu menghilangkan ambiguitas dan mengembalikan tanggung jawab langsung ke individu tersebut."
         },
         {
           pertanyaan: "Which factor would most likely encourage a bystander to intervene quickly?",
-          pilihan: ["Being surrounded by thirty quiet pedestrians", "Seeing everyone else keep walking briskly", "Being the sole witness to a clearly serious injury", "Assuming the victim has already spoken to someone else"],
-          jawaban: "C",
+          pilihan: ["Being surrounded by thirty quiet pedestrians", "Seeing everyone else keep walking briskly", "Assuming the victim has already spoken to someone else", "Being the sole witness to a clearly serious injury"],
+          jawaban: "D",
           pembahasan: "Menjadi satu-satunya saksi pada situasi yang jelas berbahaya menghilangkan efek kerumunan dan ambiguitas."
         }
       ]
@@ -1391,14 +1391,14 @@ By the time that air mass crests the mountain peaks and descends the opposite, o
       soal: [
         {
           pertanyaan: "What is the main topic of the lecture?",
-          pilihan: ["Why oceans produce stronger winds in summer", "How mountain ranges create wet and dry zones on opposite sides", "Why pine forests fail to grow at high elevations", "How global climate maps measure rainfall"],
-          jawaban: "B",
+          pilihan: ["How mountain ranges create wet and dry zones on opposite sides", "Why oceans produce stronger winds in summer", "Why pine forests fail to grow at high elevations", "How global climate maps measure rainfall"],
+          jawaban: "A",
           pembahasan: "Pembicara menjelaskan mekanisme efek bayangan hujan (rain shadow) yang memicu sisi basah dan sisi kering di sekitar pegunungan."
         },
         {
           pertanyaan: "What happens to moist air as it rises up the windward slope?",
-          pilihan: ["It compresses and warms rapidly", "It expands, cools, and releases precipitation", "It loses pressure without forming clouds", "It reverses direction back toward the ocean"],
-          jawaban: "B",
+          pilihan: ["It compresses and warms rapidly", "It loses pressure without forming clouds", "It expands, cools, and releases precipitation", "It reverses direction back toward the ocean"],
+          jawaban: "C",
           pembahasan: "Saat naik, tekanan turun, udara mengembang lalu mendingin sehingga uap air mengembun menjadi hujan/salju."
         },
         {
@@ -1409,8 +1409,8 @@ By the time that air mass crests the mountain peaks and descends the opposite, o
         },
         {
           pertanyaan: "Why does the speaker mention the Sierra Nevada and the Great Basin?",
-          pilihan: ["To disprove the theory of rain shadows", "To provide a concrete geographic example of the effect", "To compare two regions that receive equal annual snowfall", "To show how forests gradually migrate across mountains"],
-          jawaban: "B",
+          pilihan: ["To disprove the theory of rain shadows", "To show how forests gradually migrate across mountains", "To compare two regions that receive equal annual snowfall", "To provide a concrete geographic example of the effect"],
+          jawaban: "D",
           pembahasan: "Keduanya menjadi contoh nyata di alam antara lereng barat yang hijau dan cekungan timur yang kering."
         }
       ]
@@ -1430,26 +1430,26 @@ Collective efficacy combines two elements—mutual trust among neighbors and the
       soal: [
         {
           pertanyaan: "According to broken windows theory, what effect do minor signs of disorder have?",
-          pilihan: ["They motivate residents to move to suburban towns immediately", "They signal neglect and may encourage more serious offenses", "They reliably reduce property values without affecting crime", "They occur only in newly constructed neighborhoods"],
-          jawaban: "B",
+          pilihan: ["They signal neglect and may encourage more serious offenses", "They motivate residents to move to suburban towns immediately", "They reliably reduce property values without affecting crime", "They occur only in newly constructed neighborhoods"],
+          jawaban: "A",
           pembahasan: "Teori broken windows berargumen tanda ketidakteraturan kecil memberi sinyal tidak ada pengawasan sehingga mengundang pelanggaran lebih besar."
         },
         {
           pertanyaan: "What did later empirical studies discover after accounting for poverty and stability?",
-          pilihan: ["Physical disorder alone strongly caused violent crime", "Collective efficacy predicted crime patterns better than disorder alone", "Graffiti had no visibility in older neighborhoods", "Policing strategies fully eliminated social networks"],
-          jawaban: "B",
+          pilihan: ["Physical disorder alone strongly caused violent crime", "Graffiti had no visibility in older neighborhoods", "Collective efficacy predicted crime patterns better than disorder alone", "Policing strategies fully eliminated social networks"],
+          jawaban: "C",
           pembahasan: "Studi lanjutan menemukan ketidakteraturan fisik saja lemah sebagai prediktor dibanding collective efficacy."
         },
         {
           pertanyaan: "Which two elements make up \"collective efficacy\"?",
-          pilihan: ["Strict curfews and modern street lighting", "High income levels and low population density", "Mutual trust and willingness to act for the common good", "Frequent patrols and newly repaired sidewalks"],
-          jawaban: "C",
+          pilihan: ["Strict curfews and modern street lighting", "Mutual trust and willingness to act for the common good", "High income levels and low population density", "Frequent patrols and newly repaired sidewalks"],
+          jawaban: "B",
           pembahasan: "Pembicara mendefinisikannya sebagai kepercayaan timbal balik antarwarga dan kesediaan bertindak demi kepentingan bersama."
         },
         {
           pertanyaan: "What does the speaker imply about older neighborhoods with strong social ties?",
-          pilihan: ["They can still maintain low serious crime despite minor wear", "They always eliminate poverty within a decade", "They require complete physical renovation to stay safe", "They rarely produce civic organizations"],
-          jawaban: "A",
+          pilihan: ["They rarely produce civic organizations", "They always eliminate poverty within a decade", "They require complete physical renovation to stay safe", "They can still maintain low serious crime despite minor wear"],
+          jawaban: "D",
           pembahasan: "Meskipun trotoar retak atau bangunan tua, rasa memiliki dan ikatan warga menjaga angka kejahatan tetap rendah."
         }
       ]
@@ -2374,6 +2374,8 @@ On isolated oceanic islands that historically lacked native ground predators, ho
       tipe: "listen-repeat",
       judul: "A Tour of the Library",
       penulis: "Template",
+      aksen: "North American (en-US)",
+      audio: ["audio/s-001-0.mp3", "audio/s-001-1.mp3", "audio/s-001-2.mp3", "audio/s-001-3.mp3", "audio/s-001-4.mp3", "audio/s-001-5.mp3", "audio/s-001-6.mp3"],
       situasi: "You are learning to guide new students around the library. Listen to your supervisor and repeat each sentence exactly.",
       kalimat: [
         "Welcome to the main library.",
@@ -2390,6 +2392,8 @@ On isolated oceanic islands that historically lacked native ground predators, ho
       tipe: "interview",
       judul: "Study Habits",
       penulis: "Template",
+      aksen: "North American (en-US)",
+      audio: ["audio/s-002-0.mp3", "audio/s-002-1.mp3", "audio/s-002-2.mp3", "audio/s-002-3.mp3"],
       situasi: "You have agreed to take part in a research study about how students learn. A researcher will ask you a few questions.",
       pertanyaan: [
         "Thanks for joining. Where do you usually study?",
@@ -2405,6 +2409,8 @@ On isolated oceanic islands that historically lacked native ground predators, ho
       tipe: "listen-repeat",
       judul: "Orientation at the Gym",
       penulis: "Claude",
+      aksen: "Canadian (en-CA)",
+      audio: ["audio/s-003-0.mp3", "audio/s-003-1.mp3", "audio/s-003-2.mp3", "audio/s-003-3.mp3", "audio/s-003-4.mp3", "audio/s-003-5.mp3", "audio/s-003-6.mp3"],
       situasi: "You are training to work at the campus gym. Listen to your manager and repeat each sentence exactly.",
       kalimat: ["Welcome to the campus gym.", "Lockers are next to the entrance.", "Please bring a towel to every class.", "The swimming pool closes at nine in the evening.", "Return all equipment to the racks after you finish.", "If a machine is not working, tell a staff member right away.", "New members are required to attend a short safety session before using the weight room."]
     },
@@ -2413,6 +2419,8 @@ On isolated oceanic islands that historically lacked native ground predators, ho
       tipe: "listen-repeat",
       judul: "Working at a Campus Cafe",
       penulis: "Claude",
+      aksen: "British (en-GB)",
+      audio: ["audio/s-004-0.mp3", "audio/s-004-1.mp3", "audio/s-004-2.mp3", "audio/s-004-3.mp3", "audio/s-004-4.mp3", "audio/s-004-5.mp3", "audio/s-004-6.mp3"],
       situasi: "You are learning to serve customers at a campus cafe. Listen to your coworker and repeat each sentence exactly.",
       kalimat: ["Good morning, how are you?", "What can I get for you?", "Would you like that hot or iced?", "The sandwiches are in the case on your right.", "We offer a small discount if you bring your own cup.", "Your order will be ready at the counter in a few minutes.", "Please keep your receipt in case there is a problem with your order."]
     },
@@ -2421,6 +2429,8 @@ On isolated oceanic islands that historically lacked native ground predators, ho
       tipe: "listen-repeat",
       judul: "A Visit to the Science Museum",
       penulis: "Claude",
+      aksen: "Australian (en-AU)",
+      audio: ["audio/s-005-0.mp3", "audio/s-005-1.mp3", "audio/s-005-2.mp3", "audio/s-005-3.mp3", "audio/s-005-4.mp3", "audio/s-005-5.mp3", "audio/s-005-6.mp3"],
       situasi: "You are preparing to lead visitors through a science museum. Listen to the guide and repeat each sentence exactly.",
       kalimat: ["The tour starts here.", "Please stay with your group.", "You may take photos without a flash.", "The planetarium show begins at half past two.", "Food and drinks are not allowed inside the exhibit halls.", "Children under ten should be accompanied by an adult at all times.", "Before we go upstairs, let me point out the model of the first steam engine."]
     },
@@ -2429,6 +2439,8 @@ On isolated oceanic islands that historically lacked native ground predators, ho
       tipe: "interview",
       judul: "Using Technology",
       penulis: "Claude",
+      aksen: "British (en-GB)",
+      audio: ["audio/s-006-0.mp3", "audio/s-006-1.mp3", "audio/s-006-2.mp3", "audio/s-006-3.mp3"],
       situasi: "You have agreed to take part in a study about technology in daily life. A researcher will ask you a few questions.",
       pertanyaan: ["Thanks for joining. Which device do you use most often?", "Can you tell me about a time technology helped you solve a problem?", "Some people say smartphones make it harder to concentrate. Do you agree? Why or why not?", "Do you think schools should limit phone use during class? Why?"],
       bicara: 45
@@ -2438,6 +2450,8 @@ On isolated oceanic islands that historically lacked native ground predators, ho
       tipe: "interview",
       judul: "Life in Your City",
       penulis: "Claude",
+      aksen: "Australian (en-AU)",
+      audio: ["audio/s-007-0.mp3", "audio/s-007-1.mp3", "audio/s-007-2.mp3", "audio/s-007-3.mp3"],
       situasi: "You are speaking with a researcher who is studying city life. The researcher will ask you a few questions.",
       pertanyaan: ["Thank you for your time. How do you usually get around your city?", "Can you describe a place in your city that you enjoy visiting?", "Some people prefer living in a big city to living in a small town. Which do you prefer, and why?", "Should city governments spend more money on parks? Why or why not?"],
       bicara: 45
@@ -2448,6 +2462,8 @@ On isolated oceanic islands that historically lacked native ground predators, ho
       tipe: "listen-repeat",
       judul: "Campus Career Center Briefing",
       penulis: "TOEFL Bareng",
+      aksen: "North American (en-US)",
+      audio: ["audio/s-008-0.mp3", "audio/s-008-1.mp3", "audio/s-008-2.mp3", "audio/s-008-3.mp3", "audio/s-008-4.mp3", "audio/s-008-5.mp3", "audio/s-008-6.mp3"],
       situasi: "You are training to be a peer advisor at the university career center. Listen to your coordinator and repeat each sentence accurately.",
       kalimat: [
         "Sign in at the reception desk.",
@@ -2464,6 +2480,8 @@ On isolated oceanic islands that historically lacked native ground predators, ho
       tipe: "listen-repeat",
       judul: "Volunteering at the Botanical Garden",
       penulis: "TOEFL Bareng",
+      aksen: "New Zealand (en-NZ)",
+      audio: ["audio/s-009-0.mp3", "audio/s-009-1.mp3", "audio/s-009-2.mp3", "audio/s-009-3.mp3", "audio/s-009-4.mp3", "audio/s-009-5.mp3", "audio/s-009-6.mp3"],
       situasi: "You are joining the volunteer guide team at a city botanical garden. Listen to the head horticulturist and repeat each sentence exactly.",
       kalimat: [
         "Follow the paved pathway carefully.",
@@ -2480,6 +2498,8 @@ On isolated oceanic islands that historically lacked native ground predators, ho
       tipe: "listen-repeat",
       judul: "University Lab Orientation",
       penulis: "TOEFL Bareng",
+      aksen: "British (en-GB)",
+      audio: ["audio/s-010-0.mp3", "audio/s-010-1.mp3", "audio/s-010-2.mp3", "audio/s-010-3.mp3", "audio/s-010-4.mp3", "audio/s-010-5.mp3", "audio/s-010-6.mp3"],
       situasi: "You are orienting incoming biology students to the teaching laboratory. Listen to the lab manager and repeat each sentence carefully.",
       kalimat: [
         "Store backpacks inside the hallway lockers.",
@@ -2496,6 +2516,8 @@ On isolated oceanic islands that historically lacked native ground predators, ho
       tipe: "listen-repeat",
       judul: "Airport Shuttle & Transit Desk",
       penulis: "TOEFL Bareng",
+      aksen: "Canadian (en-CA)",
+      audio: ["audio/s-011-0.mp3", "audio/s-011-1.mp3", "audio/s-011-2.mp3", "audio/s-011-3.mp3", "audio/s-011-4.mp3", "audio/s-011-5.mp3", "audio/s-011-6.mp3"],
       situasi: "You are training to assist international students at the campus transit desk. Listen to the supervisor and repeat each sentence accurately.",
       kalimat: [
         "The express bus departs from Platform B.",
@@ -2512,6 +2534,8 @@ On isolated oceanic islands that historically lacked native ground predators, ho
       tipe: "listen-repeat",
       judul: "Campus Radio Station Training",
       penulis: "TOEFL Bareng",
+      aksen: "North American (en-US)",
+      audio: ["audio/s-012-0.mp3", "audio/s-012-1.mp3", "audio/s-012-2.mp3", "audio/s-012-3.mp3", "audio/s-012-4.mp3", "audio/s-012-5.mp3", "audio/s-012-6.mp3"],
       situasi: "You are preparing to host your first show at the student radio station. Listen to the station producer and repeat each sentence clearly.",
       kalimat: [
         "Check the volume slider before speaking.",
@@ -2528,6 +2552,8 @@ On isolated oceanic islands that historically lacked native ground predators, ho
       tipe: "interview",
       judul: "Work-Life Balance & Productivity",
       penulis: "TOEFL Bareng",
+      aksen: "Canadian (en-CA)",
+      audio: ["audio/s-013-0.mp3", "audio/s-013-1.mp3", "audio/s-013-2.mp3", "audio/s-013-3.mp3"],
       situasi: "You are participating in a university survey on how students and young professionals balance deadlines with personal well-being.",
       pertanyaan: [
         "Thanks for joining us. How do you usually organize your tasks during a busy week?",
@@ -2542,6 +2568,8 @@ On isolated oceanic islands that historically lacked native ground predators, ho
       tipe: "interview",
       judul: "Public Spaces & Urban Living",
       penulis: "TOEFL Bareng",
+      aksen: "New Zealand (en-NZ)",
+      audio: ["audio/s-014-0.mp3", "audio/s-014-1.mp3", "audio/s-014-2.mp3", "audio/s-014-3.mp3"],
       situasi: "An urban planning researcher is interviewing residents about how cities design shared spaces for everyday life.",
       pertanyaan: [
         "Thank you for speaking with me. What kind of public place in your neighborhood do you visit most often?",
@@ -2556,6 +2584,8 @@ On isolated oceanic islands that historically lacked native ground predators, ho
       tipe: "interview",
       judul: "Language Learning & Global Communication",
       penulis: "TOEFL Bareng",
+      aksen: "British (en-GB)",
+      audio: ["audio/s-015-0.mp3", "audio/s-015-1.mp3", "audio/s-015-2.mp3", "audio/s-015-3.mp3"],
       situasi: "You are speaking with an education researcher investigating effective strategies for learning a second language.",
       pertanyaan: [
         "Welcome! What motivates you most to improve your English skills right now?",
@@ -2570,6 +2600,8 @@ On isolated oceanic islands that historically lacked native ground predators, ho
       tipe: "interview",
       judul: "News Consumption & Digital Media",
       penulis: "TOEFL Bareng",
+      aksen: "North American (en-US)",
+      audio: ["audio/s-016-0.mp3", "audio/s-016-1.mp3", "audio/s-016-2.mp3", "audio/s-016-3.mp3"],
       situasi: "A media studies researcher is asking young adults how they stay informed about current events.",
       pertanyaan: [
         "Thanks for taking part. Where do you usually get your daily news about local or world events?",
@@ -2584,6 +2616,8 @@ On isolated oceanic islands that historically lacked native ground predators, ho
       tipe: "interview",
       judul: "Environmental Habits & Sustainability",
       penulis: "TOEFL Bareng",
+      aksen: "Australian (en-AU)",
+      audio: ["audio/s-017-0.mp3", "audio/s-017-1.mp3", "audio/s-017-2.mp3", "audio/s-017-3.mp3"],
       situasi: "A sustainability committee member is interviewing students about practical ways communities can reduce waste.",
       pertanyaan: [
         "Thank you for your time. What is one small habit you practice to reduce waste in your daily routine?",
@@ -2599,6 +2633,8 @@ On isolated oceanic islands that historically lacked native ground predators, ho
       tipe: "listen-repeat",
       judul: "University Health Clinic Desk",
       penulis: "TOEFL Bareng",
+      aksen: "Australian (en-AU)",
+      audio: ["audio/s-018-0.mp3", "audio/s-018-1.mp3", "audio/s-018-2.mp3", "audio/s-018-3.mp3", "audio/s-018-4.mp3", "audio/s-018-5.mp3", "audio/s-018-6.mp3"],
       situasi: "You are training to greet patients at the student health clinic. Listen to the head nurse and repeat each sentence accurately.",
       kalimat: [
         "Please fill out this intake form.",
@@ -2615,6 +2651,8 @@ On isolated oceanic islands that historically lacked native ground predators, ho
       tipe: "listen-repeat",
       judul: "Art Gallery Docent Training",
       penulis: "TOEFL Bareng",
+      aksen: "British (en-GB)",
+      audio: ["audio/s-019-0.mp3", "audio/s-019-1.mp3", "audio/s-019-2.mp3", "audio/s-019-3.mp3", "audio/s-019-4.mp3", "audio/s-019-5.mp3", "audio/s-019-6.mp3"],
       situasi: "You are preparing to guide weekend tours at a contemporary art gallery. Listen to the curator and repeat each sentence clearly.",
       kalimat: [
         "Please stay behind the floor line.",
@@ -2631,6 +2669,8 @@ On isolated oceanic islands that historically lacked native ground predators, ho
       tipe: "listen-repeat",
       judul: "Community Food Co-op Orientation",
       penulis: "TOEFL Bareng",
+      aksen: "New Zealand (en-NZ)",
+      audio: ["audio/s-020-0.mp3", "audio/s-020-1.mp3", "audio/s-020-2.mp3", "audio/s-020-3.mp3", "audio/s-020-4.mp3", "audio/s-020-5.mp3", "audio/s-020-6.mp3"],
       situasi: "You are volunteering at a neighborhood food cooperative. Listen to the floor supervisor and repeat each sentence carefully.",
       kalimat: [
         "Fresh produce arrives every Tuesday morning.",
@@ -2647,6 +2687,8 @@ On isolated oceanic islands that historically lacked native ground predators, ho
       tipe: "listen-repeat",
       judul: "Marine Aquarium Visitor Guide",
       penulis: "TOEFL Bareng",
+      aksen: "Canadian (en-CA)",
+      audio: ["audio/s-021-0.mp3", "audio/s-021-1.mp3", "audio/s-021-2.mp3", "audio/s-021-3.mp3", "audio/s-021-4.mp3", "audio/s-021-5.mp3", "audio/s-021-6.mp3"],
       situasi: "You are joining the visitor education team at a coastal marine aquarium. Listen to the senior guide and repeat each sentence exactly.",
       kalimat: [
         "The tidal pool closes at five o'clock.",
@@ -2663,6 +2705,8 @@ On isolated oceanic islands that historically lacked native ground predators, ho
       tipe: "listen-repeat",
       judul: "Campus Bookstore & Textbook Buyback",
       penulis: "TOEFL Bareng",
+      aksen: "North American (en-US)",
+      audio: ["audio/s-022-0.mp3", "audio/s-022-1.mp3", "audio/s-022-2.mp3", "audio/s-022-3.mp3", "audio/s-022-4.mp3", "audio/s-022-5.mp3", "audio/s-022-6.mp3"],
       situasi: "You are working at the university bookstore during finals week. Listen to your manager and repeat each sentence accurately.",
       kalimat: [
         "Bring your textbook and receipt together.",
@@ -2679,6 +2723,8 @@ On isolated oceanic islands that historically lacked native ground predators, ho
       tipe: "interview",
       judul: "Preventive Health & Everyday Habits",
       penulis: "TOEFL Bareng",
+      aksen: "Canadian (en-CA)",
+      audio: ["audio/s-023-0.mp3", "audio/s-023-1.mp3", "audio/s-023-2.mp3", "audio/s-023-3.mp3"],
       situasi: "A public health researcher is interviewing students about daily habits that influence long-term well-being.",
       pertanyaan: [
         "Thanks for joining us. What daily routine helps you stay physically and mentally healthy?",
@@ -2693,6 +2739,8 @@ On isolated oceanic islands that historically lacked native ground predators, ho
       tipe: "interview",
       judul: "Tourism & Cultural Heritage",
       penulis: "TOEFL Bareng",
+      aksen: "British (en-GB)",
+      audio: ["audio/s-024-0.mp3", "audio/s-024-1.mp3", "audio/s-024-2.mp3", "audio/s-024-3.mp3"],
       situasi: "You are participating in a study on how tourism affects historic cities and local communities.",
       pertanyaan: [
         "Welcome! What kind of destination do you prefer when traveling for a holiday?",
@@ -2707,6 +2755,8 @@ On isolated oceanic islands that historically lacked native ground predators, ho
       tipe: "interview",
       judul: "Lifelong Learning & Career Shifts",
       penulis: "TOEFL Bareng",
+      aksen: "New Zealand (en-NZ)",
+      audio: ["audio/s-025-0.mp3", "audio/s-025-1.mp3", "audio/s-025-2.mp3", "audio/s-025-3.mp3"],
       situasi: "A career-development researcher is asking young adults how they plan to keep learning beyond university.",
       pertanyaan: [
         "Thanks for your time. What new skill outside your main field would you most like to learn?",
@@ -2721,6 +2771,8 @@ On isolated oceanic islands that historically lacked native ground predators, ho
       tipe: "interview",
       judul: "Financial Literacy for Young Adults",
       penulis: "TOEFL Bareng",
+      aksen: "North American (en-US)",
+      audio: ["audio/s-026-0.mp3", "audio/s-026-1.mp3", "audio/s-026-2.mp3", "audio/s-026-3.mp3"],
       situasi: "An economics researcher is interviewing students about managing budgets and saving money early in life.",
       pertanyaan: [
         "Thanks for speaking with me. How do you usually keep track of your weekly or monthly expenses?",
@@ -2735,6 +2787,8 @@ On isolated oceanic islands that historically lacked native ground predators, ho
       tipe: "interview",
       judul: "Prioritizing Scientific Research Funding",
       penulis: "TOEFL Bareng",
+      aksen: "British (en-GB)",
+      audio: ["audio/s-027-0.mp3", "audio/s-027-1.mp3", "audio/s-027-2.mp3", "audio/s-027-3.mp3"],
       situasi: "A science policy researcher is gathering public perspectives on how governments allocate limited research budgets.",
       pertanyaan: [
         "Thank you for taking part. Which area of science or technology excites you the most today?",

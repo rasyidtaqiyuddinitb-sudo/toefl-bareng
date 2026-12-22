@@ -3,6 +3,18 @@
   const { h } = T;
   const jumlah = (arr) => arr.reduce((a, b) => a + b, 0);
 
+  function estimasiBand(persen) {
+    if (persen >= 92) return "6.0 (C2)";
+    if (persen >= 83) return "5.5 (C1)";
+    if (persen >= 74) return "5.0 (C1)";
+    if (persen >= 64) return "4.5 (B2)";
+    if (persen >= 54) return "4.0 (B2)";
+    if (persen >= 44) return "3.5 (B1)";
+    if (persen >= 34) return "3.0 (B1)";
+    if (persen >= 24) return "2.5 (A2)";
+    return "2.0 (A2)";
+  }
+
   /** Satu baris ringkasan untuk tiap section. */
   function ringkas(section) {
     const soal = T.bank[section.key];
@@ -21,7 +33,8 @@
     if (objektif.length) {
       const benar = jumlah(objektif.map((r) => r.benar));
       const total = jumlah(objektif.map((r) => r.total));
-      bagian.push(`${benar}/${total} benar (${Math.round((benar / total) * 100)}%)`);
+      const persen = Math.round((benar / total) * 100);
+      bagian.push(`${benar}/${total} benar (${persen}% · est. Band ${estimasiBand(persen)})`);
     }
     const tulisan = hasil.filter((r) => r.kata !== undefined);
     if (tulisan.length) bagian.push(`total ${jumlah(tulisan.map((r) => r.kata))} kata`);
@@ -39,7 +52,7 @@
       "",
       ...baris.map((b) => `• ${b.nama}: ${b.teks}`),
       "",
-      "(Skor latihan kelompok, bukan skor resmi TOEFL)"
+      "(Estimasi skala band 1–6 hanya untuk latihan kelompok, bukan skor resmi ETS TOEFL)"
     ].join("\n");
 
     const status = h("p", { role: "status" });

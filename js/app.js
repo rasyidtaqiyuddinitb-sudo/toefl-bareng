@@ -65,8 +65,8 @@
     };
 
     const awalDetik = durasiDefault(section.key, q);
-    // Pada tugas menulis bebas (email/discussion), timer disinkronkan oleh tombol Mulai
-    if (q.tipe === "email" || q.tipe === "discussion") {
+    // Pada tugas menulis bebas (email/discussion) & Speaking, timer disinkronkan oleh modul masing-masing
+    if (q.tipe === "email" || q.tipe === "discussion" || section.key === "speaking") {
       perbaruiTampilanWaktu(awalDetik);
     } else {
       kontrolTimer.mulai(awalDetik, () => {
@@ -141,7 +141,9 @@
       toolbar.el,
       h("div", { class: "tes-header" },
         h("h1", null, q.judul),
-        h("span", { class: "redup tes-meta" }, `oleh ${q.penulis || "Anonim"}`)));
+        h("div", { class: "tes-header-meta" },
+          q.aksen ? h("span", { class: "aksen-badge" }, `Aksen: ${q.aksen}`) : "",
+          h("span", { class: "redup tes-meta" }, `oleh ${q.penulis || "Anonim"}`))));
 
     section.render(wadah, q, daftarBersih, toolbar.kontrolTimer);
   }

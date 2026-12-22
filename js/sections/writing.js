@@ -97,8 +97,16 @@
 
     function perbaruiJumlah() {
       const n = T.hitungKata(area.value);
-      jumlah.textContent = q.minKata ? `${n} kata (target minimal ${q.minKata})` : `${n} kata`;
-      jumlah.classList.toggle("tercapai", Boolean(q.minKata) && n >= q.minKata);
+      if (q.minKata) {
+        jumlah.textContent = `${n} kata (target minimal ${q.minKata})`;
+        jumlah.classList.toggle("tercapai", n >= q.minKata);
+      } else if (q.tipe === "email") {
+        jumlah.textContent = `${n} kata (disarankan 80–120+ kata)`;
+        jumlah.classList.toggle("tercapai", n >= 80);
+      } else {
+        jumlah.textContent = `${n} kata`;
+        jumlah.classList.remove("tercapai");
+      }
     }
 
     function jalankan() {
