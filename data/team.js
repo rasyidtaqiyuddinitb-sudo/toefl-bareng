@@ -3,13 +3,13 @@
 window.TOEFL = window.TOEFL || {};
 
 window.TOEFL.pemilik = {
-  nama: "Rasyid Taqiyuddin",
+  nama: "Muhammad Rasyid Taqiyuddin",
   peran: "Pembuat & Developer Utama",
   instansi: "", // contoh: "Program Studi ..., Universitas ..."
   github: "https://github.com/rasyidtaqiyuddinitb-sudo",
-  linkedin: "", // alamat lengkap, diawali https://
-  instagram: "", // alamat lengkap, diawali https://
-  email: ""
+  linkedin: "https://www.linkedin.com/in/mrasyidtaqiyuddin", // alamat lengkap, diawali https://
+  instagram: "https://www.instagram.com/mrasyidtaqiyuddin", // alamat lengkap, diawali https://
+  email: "mrasyidtaqiyuddin@gmail.com"
 };
 
 /* Anggota tim lain (selain pemilik). */
