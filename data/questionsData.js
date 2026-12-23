@@ -803,6 +803,773 @@ Beyond catching honest mistakes, the standardized format fostered institutional 
         }
       ]
     },
+    {
+      "id": "r-029",
+      "tipe": "complete-words",
+      "judul": "Why Bread Dough Rises",
+      "penulis": "Claude (AI)",
+      "teks": "Bread becomes soft and light because of a tiny living organism called yeast. When ye[ast] is mi[xed] into do[ugh], it beg[ins] to fe[ed] on sug[ars] in t[he] flour. A[s] it ea[ts], it prod[uces] a gas called carbon dioxide. The stretchy dough traps the bubbles, so the loaf slowly grows larger. Warm temperatures speed up this process, while cold ones slow it down. In the hot oven, the yeast dies, but the holes made by the gas remain in the finished bread."
+    },
+    {
+      "id": "r-030",
+      "tipe": "complete-words",
+      "judul": "The Pull Behind the Tides",
+      "penulis": "Claude (AI)",
+      "teks": "Anyone who spends a day at the beach may notice that the sea slowly moves up and down. These cha[nges] are cal[led] tides, a[nd] they a[re] caused mai[nly] by t[he] Moon. I[ts] gravity pu[lls] on Ea[rth] and i[ts] oceans, creating bulges of water. As the planet turns, coastlines pass through these bulges. Many places therefore have two high tides each day. The Sun also plays a smaller role, making tides stronger when it lines up with the Moon."
+    },
+    {
+      "id": "r-031",
+      "tipe": "complete-words",
+      "judul": "A Second Life for Glass",
+      "penulis": "Claude (AI)",
+      "teks": "Glass is one of the few common materials that can be recycled again and again without losing quality. Used bot[tles] are fi[rst] sorted b[y] color a[nd] then bro[ken] into sm[all] pieces kn[own] as cullet. Mach[ines] remove lab[els], metal ca[ps], and other unwanted items. The clean cullet is then melted with fresh raw materials and shaped into new containers. Because cullet melts at a lower temperature than those materials, factories that use more of it can save a considerable amount of energy."
+    },
+    {
+      "id": "r-032",
+      "tipe": "complete-words",
+      "judul": "How Camels Cope with Heat",
+      "penulis": "Claude (AI)",
+      "teks": "Camels are well suited to life in deserts, where water is scarce and temperatures change sharply. Contrary t[o] popular bel[ief], their hu[mps] do n[ot] store wa[ter] but f[at], which c[an] supply ene[rgy] when fo[od] is ha[rd] to find. A camel can also let its body temperature rise considerably during the day. This reduces the need to sweat. At night, the stored heat escapes into the cool air. Thick fur on the back provides further protection by blocking sunlight before it reaches the skin."
+    },
+    {
+      "id": "r-033",
+      "tipe": "complete-words",
+      "judul": "Why Honey Lasts So Long",
+      "penulis": "Claude (AI)",
+      "teks": "Unlike most foods, honey can remain safe to eat for many years if it is stored in a sealed container. Its sec[ret] lies par[tly] in i[ts] very l[ow] water con[tent]. Because ho[ney] is s[o] rich i[n] sugar, i[t] draws moisture out o[f] most bacteria that land in it. It is also fairly acidic, which further discourages their growth. Bees create these conditions by fanning nectar with their wings until much of the water evaporates. If honey absorbs moisture from the air, however, it may begin to ferment."
+    },
+    {
+      "id": "r-034",
+      "tipe": "complete-words",
+      "judul": "Records Written in Wood",
+      "penulis": "Claude (AI)",
+      "teks": "The trunk of a tree holds a detailed record of the conditions in which it grew. In ma[ny] climates, a tr[ee] adds o[ne] ring ea[ch] year. Wi[de] rings usu[ally] indicate favo[rable] seasons, whe[reas] narrow on[es] often sug[gest] drought or cold. By matching overlapping patterns from living trees and old timber, researchers can build timelines stretching back thousands of years. These sequences help archaeologists estimate when the wood in ancient buildings was cut, and they also offer climate scientists evidence about periods before weather instruments existed."
+    },
+    {
+      "id": "r-035",
+      "tipe": "complete-words",
+      "judul": "Archives Frozen in Ice",
+      "penulis": "Claude (AI)",
+      "teks": "Deep within the ice sheets of Greenland and Antarctica lies a remarkably detailed archive of Earth's past. Each ye[ar], falling sn[ow] buries ear[lier] layers, grad[ually] compressing th[em] into i[ce]. Tiny bub[bles] trapped dur[ing] this pro[cess] preserve sam[ples] of ancient air. By extracting long cylinders, known as cores, scientists can measure how concentrations of gases such as carbon dioxide have varied. Volcanic ash found in particular layers serves as a time marker, allowing records from distant sites to be compared with considerable precision."
+    },
+    {
+      "id": "r-036",
+      "tipe": "daily-life",
+      "judul": "Email: Parking Permit Renewal",
+      "penulis": "Claude (AI)",
+      "bacaan": "From: Campus Parking Office\nSubject: Your permit expires soon\n\nYour student parking permit expires on January 31. You can renew it online starting January 5. The price is the same as last year. New permits will not be mailed. Instead, our cameras will read your license plate, so please check that the plate number in your account is correct, especially if you have changed cars.",
+      "soal": [
+        {
+          "pertanyaan": "What is the main purpose of the email?",
+          "pilihan": [
+            "To invite students to sell their old cars",
+            "To remind students to renew a permit",
+            "To report a problem with parking cameras",
+            "To announce a higher price for parking"
+          ],
+          "jawaban": "B",
+          "pembahasan": "Email mengingatkan bahwa izin parkir segera habis dan bisa diperpanjang daring."
+        },
+        {
+          "pertanyaan": "What should a student with a different car do?",
+          "pilihan": [
+            "Pay an additional fee for the second car",
+            "Wait for a new permit to arrive by mail",
+            "Visit the parking office before January 5",
+            "Update the plate number in the account"
+          ],
+          "jawaban": "D",
+          "pembahasan": "Kamera membaca pelat nomor, jadi nomor pelat di akun harus diperbarui."
+        }
+      ]
+    },
+    {
+      "id": "r-037",
+      "tipe": "daily-life",
+      "judul": "Notice: Dining Hall Changes",
+      "penulis": "Claude (AI)",
+      "bacaan": "NORTH DINING HALL\n\nStarting Monday, hot breakfast will be served from 7:00 to 10:30 on weekdays, thirty minutes later than before. A new soup and salad counter will open near the windows at lunchtime. Because the counter needs space, the coffee machines are moving next to the main entrance. Weekend hours will not change.",
+      "soal": [
+        {
+          "pertanyaan": "How will weekday breakfast change?",
+          "pilihan": [
+            "It will begin earlier than it did before",
+            "It will move to a spot near the windows",
+            "It will include a new soup and salad menu",
+            "It will end later than it did before"
+          ],
+          "jawaban": "D",
+          "pembahasan": "Sarapan kini sampai 10.30, tiga puluh menit lebih lambat dari sebelumnya."
+        },
+        {
+          "pertanyaan": "Why are the coffee machines being moved?",
+          "pilihan": [
+            "To let people buy coffee after closing",
+            "To replace machines that are now broken",
+            "To make room for a new food counter",
+            "To shorten the lines on weekend mornings"
+          ],
+          "jawaban": "C",
+          "pembahasan": "Konter sup dan salad membutuhkan tempat."
+        }
+      ]
+    },
+    {
+      "id": "r-038",
+      "tipe": "daily-life",
+      "judul": "Text Messages: Borrowing a Camera",
+      "penulis": "Claude (AI)",
+      "bacaan": "Dina (2:14 p.m.): Are you still using the department camera? I need one for my interview project on Friday.\nMarco (2:20 p.m.): I have it until tomorrow. I can't hand it to you directly, though. It has to go back to the media desk first.\nDina (2:21 p.m.): No problem. I'll reserve it now so nobody else gets it.\nMarco (2:23 p.m.): Good idea. Ask for an extra battery too. This one runs out fast.",
+      "soal": [
+        {
+          "pertanyaan": "Why can't Marco give the camera straight to Dina?",
+          "pilihan": [
+            "Its battery has to be replaced by a technician",
+            "It must be returned to the media desk first",
+            "Another student has already reserved it",
+            "He needs it for an interview of his own on Friday"
+          ],
+          "jawaban": "B",
+          "pembahasan": "Marco menyebut kamera harus dikembalikan dulu ke meja media."
+        },
+        {
+          "pertanyaan": "What does Marco suggest Dina do?",
+          "pilihan": [
+            "Choose a different camera",
+            "Request a second battery",
+            "Meet him at the media desk",
+            "Move the interview to Thursday"
+          ],
+          "jawaban": "B",
+          "pembahasan": "Marco menyarankan meminta baterai tambahan karena baterainya cepat habis."
+        }
+      ]
+    },
+    {
+      "id": "r-039",
+      "tipe": "daily-life",
+      "judul": "Flyer: Intramural Volleyball",
+      "penulis": "Claude (AI)",
+      "bacaan": "SPRING INTRAMURAL VOLLEYBALL\n\nTeams of six to ten players may register from February 2 to February 13. No team yet? Sign up as an individual, and we will place you on one. Games are played on Tuesday and Thursday evenings in the East Gym. Each team captain must attend a short rules meeting on February 17. A team that misses two games without notice will be removed from the schedule. There is no registration fee, but every player must complete an online health form before the first game.",
+      "soal": [
+        {
+          "pertanyaan": "What can a student without a team do?",
+          "pilihan": [
+            "Play on Tuesdays as a substitute player",
+            "Wait until a team drops out of the league",
+            "Register alone and be assigned to one",
+            "Attend the captains' meeting to find one"
+          ],
+          "jawaban": "C",
+          "pembahasan": "Pendaftar perorangan akan ditempatkan di sebuah tim."
+        },
+        {
+          "pertanyaan": "What is required of every player?",
+          "pilihan": [
+            "Filling out a health form online",
+            "Playing on both evenings each week",
+            "Attending the rules meeting in person",
+            "Paying a small fee when registering"
+          ],
+          "jawaban": "A",
+          "pembahasan": "Setiap pemain wajib mengisi formulir kesehatan daring sebelum pertandingan pertama."
+        },
+        {
+          "pertanyaan": "Under what condition would a team be removed?",
+          "pilihan": [
+            "It registers fewer than ten players in total",
+            "It skips two games without telling anyone",
+            "Its captain arrives late to the rules meeting",
+            "It asks to change its game night twice"
+          ],
+          "jawaban": "B",
+          "pembahasan": "Tim yang absen dua kali tanpa pemberitahuan dikeluarkan dari jadwal."
+        }
+      ]
+    },
+    {
+      "id": "r-040",
+      "tipe": "daily-life",
+      "judul": "Notice: New Laundry Payment System",
+      "penulis": "Claude (AI)",
+      "bacaan": "To all residents of Maple Hall:\n\nOn March 3, the coin slots on our washers and dryers will be removed. Machines will then accept payment only through the CampusWash app. Any money remaining on old laundry cards cannot be transferred automatically. To get a refund, bring your card to the front desk by March 20. The app will also send an alert when your cycle ends. Please collect your clothes promptly, since others may be waiting.",
+      "soal": [
+        {
+          "pertanyaan": "What will happen to the washers on March 3?",
+          "pilihan": [
+            "They will be replaced by newer ones",
+            "They will be moved to the front desk",
+            "They will stop taking coins",
+            "They will be free to use for a week"
+          ],
+          "jawaban": "C",
+          "pembahasan": "Slot koin akan dilepas, jadi mesin tidak lagi menerima koin."
+        },
+        {
+          "pertanyaan": "What should residents do about money left on an old card?",
+          "pilihan": [
+            "Use it on the dryers until the end of March",
+            "Take the card to the desk for a refund",
+            "Add the balance to the app before March 3",
+            "Wait for it to appear in the app by itself"
+          ],
+          "jawaban": "B",
+          "pembahasan": "Saldo tidak dipindahkan otomatis; kartu dibawa ke meja depan untuk pengembalian dana."
+        },
+        {
+          "pertanyaan": "What is suggested about the app's alert?",
+          "pilihan": [
+            "It will charge users who arrive too late",
+            "It shows which resident used a machine last",
+            "It can help people free machines sooner",
+            "It replaces the need to pay for drying"
+          ],
+          "jawaban": "C",
+          "pembahasan": "Notifikasi muncul saat cucian selesai, dan penghuni diminta segera mengambil pakaian karena orang lain menunggu."
+        }
+      ]
+    },
+    {
+      "id": "r-041",
+      "tipe": "daily-life",
+      "judul": "Ticket Confirmation: Student Theater",
+      "penulis": "Claude (AI)",
+      "bacaan": "Thank you for your order!\n\nShow: The Lantern Keeper (student production)\nDate: Saturday, April 11, 7:30 p.m.\nSeats: 2, balcony\n\nDoors open at 7:00. Latecomers will be seated only during the intermission. Tickets cannot be refunded, but you may exchange them for another performance up to 24 hours before the show. The balcony is reached by stairs only; if you need step-free seating, contact the box office and we will move you to the ground floor at no charge.",
+      "soal": [
+        {
+          "pertanyaan": "What happens to a person who arrives after the show has started?",
+          "pilihan": [
+            "They are moved to a seat on the ground floor",
+            "They must exchange the ticket for another night",
+            "They are offered a refund at the box office",
+            "They must wait until the break to be seated"
+          ],
+          "jawaban": "D",
+          "pembahasan": "Yang terlambat baru diantar ke kursi saat jeda (intermission)."
+        },
+        {
+          "pertanyaan": "What can the buyer do if unable to attend on April 11?",
+          "pilihan": [
+            "Collect free tickets at the door later",
+            "Switch to another performance in advance",
+            "Sell the tickets back during intermission",
+            "Get the money back up to a day before"
+          ],
+          "jawaban": "B",
+          "pembahasan": "Tiket tidak bisa di-refund, tetapi bisa ditukar paling lambat 24 jam sebelumnya."
+        },
+        {
+          "pertanyaan": "Why might the buyer contact the box office?",
+          "pilihan": [
+            "To request seats that do not require stairs",
+            "To ask how long the performance will last",
+            "To add a third ticket at a student price",
+            "To find out what time the doors will open"
+          ],
+          "jawaban": "A",
+          "pembahasan": "Balkon hanya bisa dicapai lewat tangga; kursi tanpa anak tangga bisa diminta ke loket."
+        }
+      ]
+    },
+    {
+      "id": "r-042",
+      "tipe": "daily-life",
+      "judul": "Community Garden Plots Available",
+      "penulis": "Claude (AI)",
+      "bacaan": "Hillside Community Garden has eight plots open for the coming season. Each costs $30, which covers water and shared tools; seeds are not included. Gardeners are expected to keep their plots weeded and to join at least two group workdays. A plot left untended for more than three weeks may be offered to someone on the waiting list. Beginners are welcome: experienced members hold a free planting lesson on the first Saturday in April.",
+      "soal": [
+        {
+          "pertanyaan": "What is NOT covered by the $30 payment?",
+          "pilihan": [
+            "Water",
+            "Use of a plot",
+            "Seeds",
+            "Shared tools"
+          ],
+          "jawaban": "C",
+          "pembahasan": "Disebutkan bahwa benih tidak termasuk."
+        },
+        {
+          "pertanyaan": "What may happen if a gardener neglects a plot for a month?",
+          "pilihan": [
+            "The plot may be given to another person",
+            "The gardener is assigned two extra workdays",
+            "The plot is used for the April planting lesson",
+            "The gardener must pay the fee a second time"
+          ],
+          "jawaban": "A",
+          "pembahasan": "Petak yang terbengkalai lebih dari tiga minggu dapat ditawarkan ke daftar tunggu."
+        }
+      ]
+    },
+    {
+      "id": "r-043",
+      "tipe": "daily-life",
+      "judul": "Call for Study Participants",
+      "penulis": "Claude (AI)",
+      "bacaan": "PARTICIPANTS NEEDED: Attention and Background Sound\n\nOur psychology lab is looking for adults aged 18 to 30 with normal hearing. You will complete short memory tasks while listening to different sounds through headphones. The single visit lasts about 45 minutes, and you will receive a $12 gift card. You may stop at any time and will still be paid. People who took part in last fall's pilot version are not eligible, because familiarity with the tasks could affect the results.",
+      "soal": [
+        {
+          "pertanyaan": "Who would be unable to join the study?",
+          "pilihan": [
+            "A person who has never done memory tasks",
+            "A person who is twenty-five years old",
+            "A person who can only visit a single time",
+            "A person who was in the earlier pilot"
+          ],
+          "jawaban": "D",
+          "pembahasan": "Peserta uji coba musim gugur lalu tidak memenuhi syarat."
+        },
+        {
+          "pertanyaan": "What is indicated about a participant who quits partway?",
+          "pilihan": [
+            "The person will still receive the gift card",
+            "The person will be asked to return later",
+            "The person will receive half of the payment",
+            "The person will join a future pilot study"
+          ],
+          "jawaban": "A",
+          "pembahasan": "Peserta boleh berhenti kapan saja dan tetap dibayar."
+        },
+        {
+          "pertanyaan": "Why does the notice mention familiarity with the tasks?",
+          "pilihan": [
+            "To encourage people to practice at home",
+            "To show that the tasks are easy to learn",
+            "To justify excluding certain volunteers",
+            "To explain why the visit is fairly short"
+          ],
+          "jawaban": "C",
+          "pembahasan": "Kalimat itu menjadi alasan peserta uji coba dikecualikan."
+        }
+      ]
+    },
+    {
+      "id": "r-044",
+      "tipe": "daily-life",
+      "judul": "Email: Tuition Installment Plan",
+      "penulis": "Claude (AI)",
+      "bacaan": "From: Office of Student Accounts\nSubject: Spring installment plan\n\nStudents who prefer not to pay spring tuition in one sum may divide it into four monthly payments. Enrollment closes January 15 and requires a $40 setup fee. The plan carries no interest; however, a late installment incurs a $25 charge, and two late installments cancel the arrangement, making the full balance due immediately. Scholarships already posted to your account are subtracted before the installments are calculated. Those still pending are not, although later installments will be adjusted once the funds arrive.",
+      "soal": [
+        {
+          "pertanyaan": "What would cause the plan to be cancelled?",
+          "pilihan": [
+            "Paying the setup fee in January",
+            "Declining to pay any interest",
+            "Receiving a scholarship in March",
+            "Paying late on two occasions"
+          ],
+          "jawaban": "D",
+          "pembahasan": "Dua cicilan terlambat membatalkan rencana dan seluruh saldo langsung jatuh tempo."
+        },
+        {
+          "pertanyaan": "What can be inferred about a scholarship that has not yet arrived?",
+          "pilihan": [
+            "It will delay the enrollment deadline until funds arrive",
+            "It will not lower the first calculation of payments",
+            "It will be lost if the student joins the payment plan",
+            "It will be used to cover any late charges on the account"
+          ],
+          "jawaban": "B",
+          "pembahasan": "Beasiswa tertunda tidak dikurangkan di awal; cicilan baru disesuaikan setelah dananya masuk."
+        },
+        {
+          "pertanyaan": "The word \"incurs\" in the email is closest in meaning to",
+          "pilihan": [
+            "removes",
+            "divides",
+            "delays",
+            "results in"
+          ],
+          "jawaban": "D",
+          "pembahasan": "'Incurs a charge' berarti menimbulkan atau mengakibatkan biaya."
+        }
+      ]
+    },
+    {
+      "id": "r-045",
+      "tipe": "academic-passage",
+      "judul": "Sea Otters and the Kelp Forest",
+      "penulis": "Claude (AI)",
+      "bacaan": "Along the northern Pacific coast, underwater forests of giant seaweed called kelp provide food and shelter for fish, snails, and many other animals. The health of these forests often depends on a much smaller creature than one might expect: the sea otter.\n\nSea urchins, small spiny animals that live on the seafloor, feed on kelp. When their numbers grow unchecked, they can chew through the base of the plants and leave behind bare rock. Otters eat large quantities of urchins. Because an otter has no thick layer of fat to keep it warm, it must consume about a quarter of its body weight in food every day. Where otters are plentiful, urchins tend to be few and hide in cracks, and kelp flourishes.\n\nHistory shows what happens when the predator disappears. Hunting for the fur trade had nearly wiped out sea otters by the early twentieth century, and in many areas urchins multiplied and kelp declined. After otters received legal protection and returned to some coasts, the forests often recovered.\n\nEcologists call such an animal a keystone species. The term refers to a species whose effect on its environment is far greater than its numbers alone would suggest.",
+      "soal": [
+        {
+          "pertanyaan": "What is the passage mainly about?",
+          "pilihan": [
+            "Which animals use kelp as their main food source",
+            "How one predator helps maintain kelp forests",
+            "Why the fur trade came to an end in the Pacific",
+            "How sea urchins protect themselves from enemies"
+          ],
+          "jawaban": "B",
+          "pembahasan": "Bacaan menjelaskan peran berang-berang laut dalam menjaga hutan kelp."
+        },
+        {
+          "pertanyaan": "Why does an otter need to eat so much?",
+          "pilihan": [
+            "It must store food for the winter months",
+            "It spends most of the day escaping hunters",
+            "Urchins provide it with almost no energy",
+            "It lacks a thick layer of fat for warmth"
+          ],
+          "jawaban": "D",
+          "pembahasan": "Tanpa lapisan lemak tebal, berang-berang harus makan banyak agar tetap hangat."
+        },
+        {
+          "pertanyaan": "The word \"unchecked\" in paragraph 2 is closest in meaning to",
+          "pilihan": [
+            "unprotected",
+            "uncontrolled",
+            "untested",
+            "unnoticed"
+          ],
+          "jawaban": "B",
+          "pembahasan": "'Grow unchecked' berarti bertambah tanpa kendali."
+        },
+        {
+          "pertanyaan": "What happened in many areas after otters were nearly wiped out?",
+          "pilihan": [
+            "Kelp spread onto areas of previously bare rock",
+            "Fish moved in and began eating the urchins",
+            "Urchins increased and kelp became scarcer",
+            "Urchins hid in cracks and stopped feeding"
+          ],
+          "jawaban": "C",
+          "pembahasan": "Paragraf 3: bulu babi berlipat ganda dan kelp berkurang."
+        },
+        {
+          "pertanyaan": "According to the passage, what makes a species a keystone species?",
+          "pilihan": [
+            "Its population is greater than that of its prey",
+            "It was once hunted and is now legally protected",
+            "Its influence is large relative to its numbers",
+            "It is the largest animal living in its habitat"
+          ],
+          "jawaban": "C",
+          "pembahasan": "Paragraf terakhir: dampaknya jauh lebih besar daripada jumlahnya."
+        }
+      ]
+    },
+    {
+      "id": "r-046",
+      "tipe": "academic-passage",
+      "judul": "Washing Hands in a Vienna Hospital",
+      "penulis": "Claude (AI)",
+      "bacaan": "In the 1840s, a large hospital in Vienna had two maternity clinics. In one, medical students and doctors delivered babies; in the other, midwives did. Far more mothers died of a disease called childbed fever in the first clinic than in the second. The difference was so well known that some women begged to be admitted to the midwives' side.\n\nA young doctor named Ignaz Semmelweis set out to explain the gap. He considered crowding and even the position in which women gave birth, but none of these accounted for it. Then a colleague died after being cut with a knife during an autopsy, and his illness resembled childbed fever. Semmelweis realized that doctors often went directly from examining dead bodies to examining mothers. Midwives performed no autopsies.\n\nIn 1847 he required staff to wash their hands in a chlorine solution. Deaths in the first clinic fell dramatically. Nevertheless, many physicians rejected his conclusion. The germ theory of disease had not yet been established, so he could not say exactly what was being carried on the doctors' hands. Some also disliked the suggestion that they themselves were harming patients. His ideas gained wide acceptance only after his death.",
+      "soal": [
+        {
+          "pertanyaan": "Why did some women ask to be placed in the second clinic?",
+          "pilihan": [
+            "Fewer mothers there were dying of fever",
+            "Its doctors had more years of training",
+            "Its rooms allowed a preferred birth position",
+            "It was less expensive than the first one"
+          ],
+          "jawaban": "A",
+          "pembahasan": "Klinik bidan diketahui memiliki angka kematian jauh lebih rendah."
+        },
+        {
+          "pertanyaan": "What led Semmelweis to his explanation?",
+          "pilihan": [
+            "A colleague's illness after an autopsy injury",
+            "An experiment on several different soaps",
+            "A report written by the midwives themselves",
+            "A study of how crowded the two clinics were"
+          ],
+          "jawaban": "A",
+          "pembahasan": "Penyakit rekannya setelah terluka saat autopsi mirip demam nifas."
+        },
+        {
+          "pertanyaan": "The phrase \"accounted for\" in paragraph 2 is closest in meaning to",
+          "pilihan": [
+            "caused by",
+            "counted",
+            "reduced",
+            "explained"
+          ],
+          "jawaban": "D",
+          "pembahasan": "'Accounted for it' berarti menjelaskan perbedaan tersebut."
+        },
+        {
+          "pertanyaan": "Which is mentioned as a reason doctors rejected the idea?",
+          "pilihan": [
+            "They disliked being seen as a source of harm",
+            "They believed chlorine was poisonous to mothers",
+            "They had found that death rates did not change",
+            "They thought midwives washed even less often"
+          ],
+          "jawaban": "A",
+          "pembahasan": "Sebagian dokter tidak suka dianggap membahayakan pasien sendiri."
+        },
+        {
+          "pertanyaan": "What can be inferred about germ theory?",
+          "pilihan": [
+            "It was developed by Semmelweis in that hospital",
+            "It was the reason autopsies were first performed",
+            "It had been disproved shortly before 1847",
+            "It could have helped support Semmelweis's claim"
+          ],
+          "jawaban": "D",
+          "pembahasan": "Karena teori kuman belum mapan, ia tak bisa menjelaskan apa yang terbawa di tangan."
+        }
+      ]
+    },
+    {
+      "id": "r-047",
+      "tipe": "academic-passage",
+      "judul": "When Towns Kept Their Own Time",
+      "penulis": "Claude (AI)",
+      "bacaan": "For most of history, people set their clocks by the Sun. Noon was the moment when the Sun stood highest, and because Earth rotates from west to east, that moment arrives earlier in eastern places than in western ones. Two towns separated by a hundred kilometers could therefore differ by several minutes. As long as travel was slow, the discrepancy hardly mattered. A traveler on horseback would never notice it.\n\nRailways changed the situation. Trains covered such distances quickly, and a timetable was confusing if every station followed its own clock. Passengers missed connections, and on lines with a single track, disagreement about the time raised the risk of collisions. British railway companies began adopting London time in the 1840s. The electric telegraph made this practical, since a time signal could be sent along the line almost instantly.\n\nNorth American railroads faced a harder problem because their territory stretched across a vast range of longitude. A single time would have put clocks badly out of step with daylight in many places. In 1883, the railroads instead introduced a system of zones, within which all clocks agreed and between which they differed by one hour. Governments later wrote similar arrangements into law.",
+      "soal": [
+        {
+          "pertanyaan": "What is the passage mainly about?",
+          "pilihan": [
+            "Why Earth's rotation makes days unequal",
+            "Why shared time systems replaced local time",
+            "How the telegraph was invented for railways",
+            "How train travel became safer and cheaper"
+          ],
+          "jawaban": "B",
+          "pembahasan": "Bacaan menjelaskan peralihan dari waktu lokal ke waktu bersama karena kereta api."
+        },
+        {
+          "pertanyaan": "According to paragraph 1, why did local time differences rarely cause trouble?",
+          "pilihan": [
+            "People traveled too slowly to be affected",
+            "Few people lived more than a town apart",
+            "Clocks of that period could not show minutes",
+            "Most towns agreed to follow a capital city"
+          ],
+          "jawaban": "A",
+          "pembahasan": "Selama perjalanan lambat, selisih beberapa menit tidak terasa."
+        },
+        {
+          "pertanyaan": "The word \"discrepancy\" in paragraph 1 is closest in meaning to",
+          "pilihan": [
+            "difference",
+            "direction",
+            "distance",
+            "delay"
+          ],
+          "jawaban": "A",
+          "pembahasan": "'Discrepancy' merujuk pada selisih waktu yang baru disebutkan."
+        },
+        {
+          "pertanyaan": "Why does the author mention the electric telegraph?",
+          "pilihan": [
+            "To give an example of a cause of train collisions",
+            "To contrast British trains with American ones",
+            "To explain how passengers bought their tickets",
+            "To show what allowed stations to share a time"
+          ],
+          "jawaban": "D",
+          "pembahasan": "Telegraf memungkinkan sinyal waktu dikirim hampir seketika ke sepanjang jalur."
+        },
+        {
+          "pertanyaan": "Why did North American railroads not adopt a single time?",
+          "pilihan": [
+            "It would have clashed with daylight in many areas",
+            "Telegraph lines did not reach across the continent",
+            "Their trains were too slow to require one",
+            "Governments had already passed laws forbidding it"
+          ],
+          "jawaban": "A",
+          "pembahasan": "Satu waktu akan membuat jam sangat tidak sesuai dengan siang hari di banyak tempat."
+        }
+      ]
+    },
+    {
+      "id": "r-048",
+      "tipe": "academic-passage",
+      "judul": "The Puzzle of Moving Continents",
+      "penulis": "Claude (AI)",
+      "bacaan": "Looking at a world map, one may notice that the eastern coast of South America seems to fit against the western coast of Africa. In 1912 the German scientist Alfred Wegener argued that this was no accident. He proposed that the continents had once been joined in a single landmass and had since drifted apart.\n\nWegener gathered several kinds of evidence. Fossils of the same land reptiles appeared on continents now separated by wide oceans. Rock formations on one side of the Atlantic matched those on the other. In addition, some regions that are now tropical bore scratches left by ancient glaciers.\n\nMost geologists were nevertheless unconvinced. The main weakness was that Wegener could not identify a force capable of moving entire continents. The mechanisms he suggested were shown to be far too weak, and critics proposed that vanished land bridges could explain the fossils.\n\nOpinion shifted in the 1950s and 1960s, when surveys of the ocean floor revealed long underwater mountain ridges. New crust forms at these ridges and spreads outward, carrying older crust away from them. This discovery became central to the theory of plate tectonics, in which the continents ride on large moving plates. Wegener, who died in 1930, was right that continents move, although not about how.",
+      "soal": [
+        {
+          "pertanyaan": "Which of the following is NOT mentioned as Wegener's evidence?",
+          "pilihan": [
+            "Similar rocks on two sides of an ocean",
+            "Ridges found on the ocean floor",
+            "Matching fossils on separate continents",
+            "Marks of glaciers in warm regions"
+          ],
+          "jawaban": "B",
+          "pembahasan": "Punggung samudra ditemukan kemudian, pada 1950-an dan 1960-an."
+        },
+        {
+          "pertanyaan": "Why were most geologists unconvinced at first?",
+          "pilihan": [
+            "Wegener had collected only one kind of evidence",
+            "No adequate cause of the movement was known",
+            "The two coastlines did not appear to fit at all",
+            "The fossils were later found to be fakes"
+          ],
+          "jawaban": "B",
+          "pembahasan": "Kelemahan utamanya: tidak ada gaya yang cukup kuat untuk menggerakkan benua."
+        },
+        {
+          "pertanyaan": "Why does the author mention land bridges?",
+          "pilihan": [
+            "To describe how reptiles reach islands today",
+            "To explain how underwater ridges first formed",
+            "To present a rival explanation for the fossils",
+            "To support the idea that continents have drifted"
+          ],
+          "jawaban": "C",
+          "pembahasan": "Para pengkritik memakai jembatan darat untuk menjelaskan fosil tanpa pergeseran benua."
+        },
+        {
+          "pertanyaan": "What happens at underwater mountain ridges, according to the passage?",
+          "pilihan": [
+            "Old crust is pushed up to form continents",
+            "Plates stop moving and join into one mass",
+            "New crust is created and moves outward",
+            "Glaciers scratch the surface of the rocks"
+          ],
+          "jawaban": "C",
+          "pembahasan": "Kerak baru terbentuk di punggung samudra lalu menyebar ke luar."
+        },
+        {
+          "pertanyaan": "What does the last sentence suggest about Wegener?",
+          "pilihan": [
+            "His main claim was sound but his mechanism was not",
+            "He changed his theory after the ocean surveys",
+            "He rejected the idea that plates could be moving",
+            "His work was accepted widely during his lifetime"
+          ],
+          "jawaban": "A",
+          "pembahasan": "Ia benar bahwa benua bergerak, tetapi salah soal caranya."
+        }
+      ]
+    },
+    {
+      "id": "r-049",
+      "tipe": "academic-passage",
+      "judul": "Seeds That Wait",
+      "penulis": "Claude (AI)",
+      "bacaan": "A seed that sprouts as soon as it leaves its parent may seem successful, but in many environments it would be doomed. A plant that germinates in late autumn, for instance, might be killed by frost within weeks. Many species therefore produce dormant seeds, which do not germinate even when given water and suitable warmth until certain conditions have been met.\n\nThe requirements vary with habitat. Seeds of numerous temperate plants must experience a long period of cold and moisture, which in nature signals that winter has passed. Some seeds have coats so hard that water cannot enter until the surface is scratched, weathered, or passed through an animal's digestive system. In certain fire-prone regions, heat cracks the coat, or chemicals in smoke trigger growth, so that seedlings appear when competing vegetation has been cleared.\n\nDormancy also spreads risk. Among some desert annuals, only a portion of the seeds germinates in any given year, even a rainy one. The rest remain in the soil. If a drought kills the young plants before they reproduce, the population is not lost, because a reserve survives. This strategy has a cost, since seeds left in the ground may be eaten or decay, but in unpredictable climates the insurance is evidently worth the price.",
+      "soal": [
+        {
+          "pertanyaan": "What is the main idea of the passage?",
+          "pilihan": [
+            "Animals are essential for every seed to grow",
+            "Dormancy helps seeds sprout at favorable times",
+            "Seeds need more water than adult plants do",
+            "Fire is the chief threat to seeds in dry regions"
+          ],
+          "jawaban": "B",
+          "pembahasan": "Seluruh bacaan menjelaskan manfaat dormansi agar tunas muncul pada waktu yang tepat."
+        },
+        {
+          "pertanyaan": "Why do some seeds require a long cold, moist period?",
+          "pilihan": [
+            "It indicates that winter is already over",
+            "It softens the soil so roots can spread",
+            "It removes chemicals left behind by smoke",
+            "It protects the seeds from being eaten"
+          ],
+          "jawaban": "A",
+          "pembahasan": "Di alam, periode dingin dan lembap menandakan musim dingin sudah lewat."
+        },
+        {
+          "pertanyaan": "Which is NOT mentioned as a way a hard seed coat is affected?",
+          "pilihan": [
+            "Being scratched on its surface",
+            "Being worn down by weathering",
+            "Being crushed under a falling tree",
+            "Being dissolved by heavy rainfall"
+          ],
+          "jawaban": "D",
+          "pembahasan": "Pelarutan oleh hujan lebat tidak disebut."
+        },
+        {
+          "pertanyaan": "Why does the author mention desert annuals?",
+          "pilihan": [
+            "To compare them with plants that resist fire",
+            "To argue that drought rarely harms seedlings",
+            "To illustrate how dormancy reduces risk",
+            "To show that rain always ends dormancy"
+          ],
+          "jawaban": "C",
+          "pembahasan": "Contoh itu menunjukkan bagaimana dormansi menyebarkan risiko."
+        },
+        {
+          "pertanyaan": "The word \"reserve\" in paragraph 3 is closest in meaning to",
+          "pilihan": [
+            "quiet manner",
+            "protected park",
+            "backup supply",
+            "advance booking"
+          ],
+          "jawaban": "C",
+          "pembahasan": "'Reserve' di sini berarti cadangan benih di tanah."
+        }
+      ]
+    },
+    {
+      "id": "r-050",
+      "tipe": "academic-passage",
+      "judul": "The Logic of Comparative Advantage",
+      "penulis": "Claude (AI)",
+      "bacaan": "It seems natural to suppose that a country that makes everything more efficiently than its neighbor gains nothing by trading. Early in the nineteenth century, the economist David Ricardo showed why this intuition is mistaken.\n\nSuppose that in a day a worker in the first country can make either six chairs or six lamps, while a worker in the second can make either one chair or three lamps. The first country is better at both tasks. The relevant question, however, is what each must give up. In the first country, producing one more lamp means sacrificing one chair. In the second, it means sacrificing only a third of a chair. The second country thus has a comparative advantage in lamps, despite being less productive overall.\n\nIf each country shifts toward the good it can produce at a lower sacrifice and then trades at a rate between the two costs, both can end up with more than they could have made alone.\n\nThe conclusion should not be overstated. It concerns gains to countries as a whole and does not imply that every person benefits. Workers in a shrinking industry may suffer lasting losses, especially if their skills do not transfer. Whether the winners compensate them is a matter of policy, not arithmetic.",
+      "soal": [
+        {
+          "pertanyaan": "What is the passage mainly concerned with?",
+          "pilihan": [
+            "Why some countries should stop making furniture",
+            "How governments set the prices of traded goods",
+            "How Ricardo measured the output of early factories",
+            "Why trade can benefit even a more efficient country"
+          ],
+          "jawaban": "D",
+          "pembahasan": "Bacaan menjelaskan keunggulan komparatif: negara yang unggul di segala hal tetap bisa untung dari dagang."
+        },
+        {
+          "pertanyaan": "In the example, what does the second country give up to make one lamp?",
+          "pilihan": [
+            "One whole chair",
+            "Three chairs",
+            "One third of a chair",
+            "Six chairs"
+          ],
+          "jawaban": "C",
+          "pembahasan": "Di negara kedua, satu lampu mengorbankan sepertiga kursi."
+        },
+        {
+          "pertanyaan": "The word \"intuition\" in paragraph 1 is closest in meaning to",
+          "pilihan": [
+            "instinctive belief",
+            "official policy",
+            "careful proof",
+            "hidden motive"
+          ],
+          "jawaban": "A",
+          "pembahasan": "'Intuition' merujuk pada anggapan spontan di kalimat pertama."
+        },
+        {
+          "pertanyaan": "What can be inferred about the first country in the example?",
+          "pilihan": [
+            "It would tend to shift toward making chairs",
+            "It would gain nothing by trading for lamps",
+            "It would stop producing goods of any kind",
+            "It has a comparative advantage in both goods"
+          ],
+          "jawaban": "A",
+          "pembahasan": "Biaya lampu lebih tinggi di negara pertama, jadi keunggulan komparatifnya ada pada kursi."
+        },
+        {
+          "pertanyaan": "Why does the author mention workers in a shrinking industry?",
+          "pilihan": [
+            "To prove that Ricardo's arithmetic contains an error",
+            "To explain why some skills are easy to transfer",
+            "To argue that countries should avoid trade entirely",
+            "To show that national gains may not reach everyone"
+          ],
+          "jawaban": "D",
+          "pembahasan": "Paragraf terakhir membatasi kesimpulan: keuntungan negara tidak berarti semua orang untung."
+        }
+      ]
+    },
 
     // TAMBAHKAN SOAL BARU DI SINI (READING)
   ],
@@ -1833,6 +2600,959 @@ On isolated oceanic islands that historically lacked native ground predators, ho
         }
       ]
     },
+    {
+      "id": "l-030",
+      "tipe": "choose-response",
+      "judul": "Around the Residence Hall",
+      "penulis": "Claude (AI)",
+      "soal": [
+        {
+          "ucapan": "Do you know when the laundry room closes tonight?",
+          "pilihan": [
+            "I washed all of my towels last Sunday.",
+            "I think it stays open until midnight.",
+            "It's the second door past the stairs.",
+            "No, my clothes are still a little damp."
+          ],
+          "jawaban": "B",
+          "pembahasan": "Pertanyaannya soal jam tutup ruang cuci, dan hanya respons ini yang memberi perkiraan waktu."
+        },
+        {
+          "ucapan": "Your music was pretty loud last night.",
+          "pilihan": [
+            "Thanks, I've been practicing that song.",
+            "Yes, I'd love to hear it sometime soon.",
+            "Sorry, I didn't realize you could hear it.",
+            "The concert starts at eight tonight, I believe."
+          ],
+          "jawaban": "C",
+          "pembahasan": "Ucapan itu keluhan halus, sehingga respons yang wajar adalah meminta maaf."
+        },
+        {
+          "ucapan": "Would you like a hand carrying those boxes upstairs?",
+          "pilihan": [
+            "The upstairs kitchen is usually very clean.",
+            "No, I haven't seen your boxes anywhere.",
+            "I handed them in at the front desk already.",
+            "That'd be great. This one's really heavy."
+          ],
+          "jawaban": "D",
+          "pembahasan": "Tawaran bantuan dijawab dengan menerimanya dan menjelaskan alasannya."
+        },
+        {
+          "ucapan": "Why is the elevator not working again?",
+          "pilihan": [
+            "Yes, I've been working there since May.",
+            "By taking the stairs next to the lobby.",
+            "I usually take it to the fourth floor.",
+            "Someone said they're replacing a part."
+          ],
+          "jawaban": "D",
+          "pembahasan": "\"Why\" menanyakan penyebab, yaitu ada komponen yang sedang diganti."
+        },
+        {
+          "ucapan": "I can't believe our rent is going up next term.",
+          "pilihan": [
+            "I know. I may need to pick up extra shifts.",
+            "The term paper is due in about two weeks.",
+            "You can rent a bike near the main gate.",
+            "I went up to the roof last night to see the view."
+          ],
+          "jawaban": "A",
+          "pembahasan": "Keluhan kenaikan sewa ditanggapi dengan setuju dan menyebut dampaknya."
+        }
+      ]
+    },
+    {
+      "id": "l-031",
+      "tipe": "choose-response",
+      "judul": "Lunch Line Small Talk",
+      "penulis": "Claude (AI)",
+      "soal": [
+        {
+          "ucapan": "Is this seat taken?",
+          "pilihan": [
+            "It's a very comfortable chair.",
+            "Yes, I took it home.",
+            "About twenty minutes ago.",
+            "No, go right ahead."
+          ],
+          "jawaban": "D",
+          "pembahasan": "Penanya ingin duduk; respons ini mempersilakannya."
+        },
+        {
+          "ucapan": "How's the soup today?",
+          "pilihan": [
+            "By adding some more water.",
+            "I had a sandwich yesterday.",
+            "It's served until two o'clock.",
+            "A bit salty, to be honest."
+          ],
+          "jawaban": "D",
+          "pembahasan": "\"How's the soup\" meminta penilaian rasa."
+        },
+        {
+          "ucapan": "I forgot my meal card back in my room.",
+          "pilihan": [
+            "Don't worry, I can cover you this time.",
+            "Your room is bigger than mine, I think.",
+            "The card game was a lot of fun, wasn't it?",
+            "I never forget a face, even after years."
+          ],
+          "jawaban": "A",
+          "pembahasan": "Teman lupa kartu makan, jadi respons yang wajar adalah menawarkan membayarkan."
+        },
+        {
+          "ucapan": "Aren't you usually in class at this hour?",
+          "pilihan": [
+            "It was canceled, so I've got a free afternoon.",
+            "I usually order the same thing every single time.",
+            "Yes, the clock in this hall runs a little fast.",
+            "The classroom is on the other side of campus."
+          ],
+          "jawaban": "A",
+          "pembahasan": "Penanya heran melihatnya; pembatalan kelas menjelaskan mengapa ia ada di sana."
+        },
+        {
+          "ucapan": "Should we grab a table outside or stay in?",
+          "pilihan": [
+            "The table was delivered last week.",
+            "I stayed in that city for over a month.",
+            "I grabbed an extra napkin for you.",
+            "It looks like it might rain any minute."
+          ],
+          "jawaban": "D",
+          "pembahasan": "Jawaban tidak langsung: kemungkinan hujan berarti sebaiknya tetap di dalam."
+        }
+      ]
+    },
+    {
+      "id": "l-032",
+      "tipe": "choose-response",
+      "judul": "Between Classes",
+      "penulis": "Claude (AI)",
+      "soal": [
+        {
+          "ucapan": "Did you catch what the professor said about the final?",
+          "pilihan": [
+            "I caught the early bus this morning.",
+            "Finally, I finished the last chapter.",
+            "Only that it won't include chapter nine.",
+            "She's been teaching here for years."
+          ],
+          "jawaban": "C",
+          "pembahasan": "Pertanyaannya tentang informasi ujian akhir, dan respons ini menyampaikan yang ia dengar."
+        },
+        {
+          "ucapan": "I'm not sure I understood today's lecture at all.",
+          "pilihan": [
+            "We could go over it together after lunch.",
+            "The lecture hall seats about three hundred.",
+            "I'm sure the meeting was moved to Friday.",
+            "You should stand closer to the microphone."
+          ],
+          "jawaban": "A",
+          "pembahasan": "Keluhan tidak paham ditanggapi dengan tawaran belajar bersama."
+        },
+        {
+          "ucapan": "When are you planning to start the research paper?",
+          "pilihan": [
+            "I planned the whole trip with my two cousins.",
+            "It should be at least ten pages, double-spaced.",
+            "The research center is across from the library.",
+            "Honestly, I've already written the introduction."
+          ],
+          "jawaban": "D",
+          "pembahasan": "\"When\" dijawab secara tidak langsung: ia sudah mulai karena pendahuluannya telah ditulis."
+        },
+        {
+          "ucapan": "Could you send me the slides from Tuesday?",
+          "pilihan": [
+            "Tuesday works much better for me than Monday.",
+            "I sent my application to two other programs.",
+            "Sure, I'll email them as soon as I get home.",
+            "The slide at the playground is being painted."
+          ],
+          "jawaban": "C",
+          "pembahasan": "Permintaan salindia disanggupi beserta waktu pengirimannya."
+        },
+        {
+          "ucapan": "You've been in the lab all day, haven't you?",
+          "pilihan": [
+            "The lab manual costs about thirty dollars.",
+            "Since seven. These samples take forever.",
+            "All of them have been there at least once.",
+            "No, the day shift pays a little less."
+          ],
+          "jawaban": "B",
+          "pembahasan": "Ia mengiyakan secara tersirat: sudah di sana sejak pukul tujuh."
+        }
+      ]
+    },
+    {
+      "id": "l-033",
+      "tipe": "choose-response",
+      "judul": "Study Group Check-ins",
+      "penulis": "Claude (AI)",
+      "soal": [
+        {
+          "ucapan": "Who's going to take notes for our group today?",
+          "pilihan": [
+            "I did it last time, so maybe Priya could.",
+            "Today is the warmest day we've had this month.",
+            "I took the notes back to the shop on Monday.",
+            "The group discount applies to five or more."
+          ],
+          "jawaban": "A",
+          "pembahasan": "Pertanyaan \"who\" dijawab dengan mengusulkan orang lain dan alasannya."
+        },
+        {
+          "ucapan": "Why don't we split the reading into three parts?",
+          "pilihan": [
+            "Good idea. I can take the first section.",
+            "Because the library was closed on Sunday.",
+            "The third floor is usually the quietest one.",
+            "I split my time between two part-time jobs."
+          ],
+          "jawaban": "A",
+          "pembahasan": "\"Why don't we\" adalah usulan, dan respons ini menyetujuinya."
+        },
+        {
+          "ucapan": "Has anyone heard from Daniel about the charts?",
+          "pilihan": [
+            "I heard that song on the radio earlier.",
+            "Not a word since Wednesday, I'm afraid.",
+            "Anyone can join if they sign up online.",
+            "The chart on the wall is out of date."
+          ],
+          "jawaban": "B",
+          "pembahasan": "Ditanya ada kabar atau tidak; jawabannya belum ada sejak Rabu."
+        },
+        {
+          "ucapan": "I thought we were meeting in Room 204.",
+          "pilihan": [
+            "There are about 204 pages in it.",
+            "Nice to meet you. I'm in biology.",
+            "We were, but it was double-booked.",
+            "I thought the movie was too long."
+          ],
+          "jawaban": "C",
+          "pembahasan": "Respons menjelaskan mengapa tempat pertemuan berubah."
+        },
+        {
+          "ucapan": "Do you think we'll finish the presentation by Friday?",
+          "pilihan": [
+            "Yes, I think the projector is in the closet.",
+            "Only if nobody else adds any new sections.",
+            "Friday's presenter spoke a little too quickly.",
+            "I finished second in the race last weekend."
+          ],
+          "jawaban": "B",
+          "pembahasan": "Jawaban bersyarat: selesai asalkan tidak ada tambahan bagian baru."
+        }
+      ]
+    },
+    {
+      "id": "l-034",
+      "tipe": "choose-response",
+      "judul": "Errands on Campus",
+      "penulis": "Claude (AI)",
+      "soal": [
+        {
+          "ucapan": "Where can I get my parking permit?",
+          "pilihan": [
+            "You can get there in ten minutes or so.",
+            "Permits are not my favorite subject.",
+            "Try the security office by the east gate.",
+            "I parked there for nearly three hours."
+          ],
+          "jawaban": "C",
+          "pembahasan": "\"Where\" dijawab dengan lokasi pengurusan izin parkir."
+        },
+        {
+          "ucapan": "The bookstore won't take this calculator back without a receipt.",
+          "pilihan": [
+            "Did you check your email? They may have sent one.",
+            "The bookstore has a nice display near its front window.",
+            "I calculated the total twice, and it came out the same.",
+            "You can take the back entrance after six in the evening."
+          ],
+          "jawaban": "A",
+          "pembahasan": "Masalahnya tidak ada struk; saran memeriksa struk di email adalah solusi yang relevan."
+        },
+        {
+          "ucapan": "How long does it take to get a transcript?",
+          "pilihan": [
+            "I took it during my second year, not my first.",
+            "The script was written by a drama student.",
+            "It's roughly two miles from the science building.",
+            "About a week, unless you pay for rush service."
+          ],
+          "jawaban": "D",
+          "pembahasan": "\"How long\" menanyakan lama proses."
+        },
+        {
+          "ucapan": "Can I renew these library books over the phone?",
+          "pilihan": [
+            "Those books have really lovely covers.",
+            "I phoned my parents over the weekend.",
+            "The library was renovated a while ago.",
+            "You can, or just do it on the website."
+          ],
+          "jawaban": "D",
+          "pembahasan": "Ditanya boleh atau tidak; respons mengiyakan dan memberi cara lain."
+        },
+        {
+          "ucapan": "I've been waiting in this line for half an hour.",
+          "pilihan": [
+            "The line on the graph goes up quite sharply.",
+            "You might have better luck first thing tomorrow.",
+            "Half of the class arrived late to the seminar.",
+            "I'll wait to hear what you decide about it."
+          ],
+          "jawaban": "B",
+          "pembahasan": "Keluhan antrean panjang ditanggapi dengan saran datang lebih pagi."
+        }
+      ]
+    },
+    {
+      "id": "l-035",
+      "tipe": "choose-response",
+      "judul": "Career Fair Chatter",
+      "penulis": "Claude (AI)",
+      "soal": [
+        {
+          "ucapan": "Are you going to the career fair this afternoon?",
+          "pilihan": [
+            "I would, but I have a lab until five.",
+            "I went home by bus this afternoon.",
+            "The fair was held in my hometown.",
+            "My career advisor is from Canada."
+          ],
+          "jawaban": "A",
+          "pembahasan": "Penolakan tidak langsung: ada praktikum sampai pukul lima."
+        },
+        {
+          "ucapan": "Your résumé looks much better than the last draft.",
+          "pilihan": [
+            "The last bus leaves at a quarter past ten.",
+            "It looks like the weather will improve soon.",
+            "Thanks. The writing tutor gave me some tips.",
+            "I'll resume the experiment after the break."
+          ],
+          "jawaban": "C",
+          "pembahasan": "Pujian dijawab dengan terima kasih dan penjelasan asal perbaikannya."
+        },
+        {
+          "ucapan": "Did the engineering firm ever get back to you?",
+          "pilihan": [
+            "They offered me an interview, actually.",
+            "I got back from the coast on Sunday.",
+            "Engineering is on the north side of campus.",
+            "No, I've never been very firm about it."
+          ],
+          "jawaban": "A",
+          "pembahasan": "\"Get back to you\" berarti memberi balasan; responsnya menyebut tawaran wawancara."
+        },
+        {
+          "ucapan": "I have no idea what to wear to the interview.",
+          "pilihan": [
+            "That idea came up in our last meeting.",
+            "I wear glasses mostly when I'm reading.",
+            "The interview lasted nearly forty minutes.",
+            "Something simple and neat should be fine."
+          ],
+          "jawaban": "D",
+          "pembahasan": "Kebingungan soal pakaian ditanggapi dengan saran."
+        },
+        {
+          "ucapan": "Wasn't the application deadline yesterday?",
+          "pilihan": [
+            "Yesterday's lunch was surprisingly good.",
+            "They pushed it back to next Monday.",
+            "The line was dead, so I hung up and left.",
+            "You can apply the paint with a small brush."
+          ],
+          "jawaban": "B",
+          "pembahasan": "Respons mengoreksi asumsi: tenggatnya diundur."
+        }
+      ]
+    },
+    {
+      "id": "l-036",
+      "tipe": "conversation",
+      "judul": "Replacing a Lost ID Card",
+      "penulis": "Claude (AI)",
+      "transkrip": "Woman: Hi, I think I lost my student ID somewhere on the bus yesterday.\nMan: Sorry to hear that. Have you blocked it yet? Someone could use your dining credit.\nWoman: Not yet. Can I do that here?\nMan: Yes, I'll do it right now. A new card costs fifteen dollars, and it takes about two days.\nWoman: Two days? I have an exam tomorrow, and they check IDs at the door.\nMan: In that case, I can print you a temporary paper pass with your photo on it.",
+      "soal": [
+        {
+          "pertanyaan": "Why does the man suggest blocking the card?",
+          "pilihan": [
+            "The exam office needs to be informed first",
+            "The bus company requires students to do so",
+            "Someone else might spend the money on it",
+            "A new card cannot be printed without a fee"
+          ],
+          "jawaban": "C",
+          "pembahasan": "Ia khawatir orang lain memakai saldo makan di kartu itu."
+        },
+        {
+          "pertanyaan": "What will the woman most likely use at her exam?",
+          "pilihan": [
+            "A note written by the exam supervisor",
+            "A temporary pass showing her photo",
+            "A receipt for the fifteen-dollar fee",
+            "A new card picked up this morning"
+          ],
+          "jawaban": "B",
+          "pembahasan": "Kartu baru butuh dua hari, sehingga ia akan memakai surat jalan sementara berfoto."
+        }
+      ]
+    },
+    {
+      "id": "l-037",
+      "tipe": "conversation",
+      "judul": "Choosing a Statistics Elective",
+      "penulis": "Claude (AI)",
+      "transkrip": "Man: I can't decide between the survey design course and the data visualization one.\nWoman: I took survey design last spring. The content was useful, but there's a group project every other week.\nMan: Every other week? I'm already working twenty hours a week.\nWoman: Then visualization might suit you better. It's mostly individual assignments you can do on your own schedule.\nMan: But doesn't it require programming? I've never written any code.\nWoman: There's a free workshop the first week that covers the basics. Lots of beginners manage fine.",
+      "soal": [
+        {
+          "pertanyaan": "What concerns the man about the survey design course?",
+          "pilihan": [
+            "Its content might not be useful for his major",
+            "The course requires experience with programming",
+            "Frequent group work may clash with his job",
+            "It is offered only during the spring term"
+          ],
+          "jawaban": "C",
+          "pembahasan": "Proyek kelompok dua minggu sekali sulit digabung dengan kerja 20 jam seminggu."
+        },
+        {
+          "pertanyaan": "What does the woman imply about the visualization course?",
+          "pilihan": [
+            "He should wait a year before signing up for it",
+            "Its assignments are completed in small teams",
+            "Most of its students already know how to program",
+            "Having no coding background need not stop him"
+          ],
+          "jawaban": "D",
+          "pembahasan": "Ada lokakarya dasar gratis dan banyak pemula berhasil."
+        }
+      ]
+    },
+    {
+      "id": "l-038",
+      "tipe": "conversation",
+      "judul": "Rehearsing a Class Talk",
+      "penulis": "Claude (AI)",
+      "transkrip": "Woman: Okay, that was my whole presentation. What did you think?\nMan: The examples were great, especially the one about the farmers' market. But you ran twelve minutes.\nWoman: Oh no. The limit's eight.\nMan: You spent almost five on the background. Most of the class already knows that from the reading.\nWoman: I guess I could cut it to a single slide.\nMan: That'd do it. And maybe end with a question, so people have something to discuss.",
+      "soal": [
+        {
+          "pertanyaan": "What problem does the man point out?",
+          "pilihan": [
+            "The slides contain factual errors",
+            "The ending raises too many questions",
+            "The examples are hard to follow",
+            "The talk is longer than allowed"
+          ],
+          "jawaban": "D",
+          "pembahasan": "Presentasinya 12 menit padahal batasnya 8."
+        },
+        {
+          "pertanyaan": "What will the woman probably do next?",
+          "pilihan": [
+            "Assign the class an additional reading",
+            "Shorten the background section",
+            "Ask the instructor for extra time",
+            "Remove the farmers' market example"
+          ],
+          "jawaban": "B",
+          "pembahasan": "Ia mengusulkan memangkas latar belakang menjadi satu salindia dan si pria setuju."
+        }
+      ]
+    },
+    {
+      "id": "l-039",
+      "tipe": "conversation",
+      "judul": "Joining the Choir Midsemester",
+      "penulis": "Claude (AI)",
+      "transkrip": "Man: Excuse me, is it too late to join the university choir? I just transferred here.\nWoman: Not at all. We take new singers until the end of October. Have you sung in a group before?\nMan: In high school, but I can't really read music.\nWoman: That's fine. We send out recordings of each part, so you can learn by ear.\nMan: Great. Do I need to audition?\nWoman: Just a short voice check, so we know which section to put you in. Come fifteen minutes early on Thursday.",
+      "soal": [
+        {
+          "pertanyaan": "How can the man learn the songs?",
+          "pilihan": [
+            "By taking a course in reading music",
+            "By practicing with a private voice teacher",
+            "By attending a summer rehearsal camp",
+            "By listening to recordings of his part"
+          ],
+          "jawaban": "D",
+          "pembahasan": "Paduan suara mengirim rekaman tiap bagian suara."
+        },
+        {
+          "pertanyaan": "What is the purpose of the voice check?",
+          "pilihan": [
+            "To decide which section he should sing in",
+            "To choose a soloist for the next concert",
+            "To determine whether he will be accepted",
+            "To test how well he can read written music"
+          ],
+          "jawaban": "A",
+          "pembahasan": "Cek suara hanya untuk menentukan bagian suaranya."
+        }
+      ]
+    },
+    {
+      "id": "l-040",
+      "tipe": "conversation",
+      "judul": "A Package Pickup Mix-up",
+      "penulis": "Claude (AI)",
+      "transkrip": "Woman: Hi, I got a message saying my package was here, but the locker is empty.\nMan: Let me check. What's the locker number?\nWoman: Thirty-two. The message came this morning.\nMan: Ah, I see. It was too big for that locker, so it's on the shelf behind me. The system sends the locker message automatically.\nWoman: That's a relief. It's my lab coat, and I need it at two.\nMan: Good timing, then. I just need to see your ID and have you sign here.",
+      "soal": [
+        {
+          "pertanyaan": "Why was the locker empty?",
+          "pilihan": [
+            "The woman had opened the wrong locker",
+            "The package had not yet been delivered",
+            "Another student had collected the item",
+            "The package would not fit inside it"
+          ],
+          "jawaban": "D",
+          "pembahasan": "Paketnya terlalu besar, jadi ditaruh di rak."
+        },
+        {
+          "pertanyaan": "What does the man ask the woman to do?",
+          "pilihan": [
+            "Choose a larger locker for future deliveries",
+            "Reply to the message she got this morning",
+            "Return after her two o'clock lab session",
+            "Show identification and sign for the item"
+          ],
+          "jawaban": "D",
+          "pembahasan": "Ia perlu melihat ID dan meminta tanda tangan."
+        }
+      ]
+    },
+    {
+      "id": "l-041",
+      "tipe": "announcement",
+      "judul": "Composting Comes to the Dining Hall",
+      "penulis": "Claude (AI)",
+      "transkrip": "Good afternoon, everyone. Starting Monday, the North Dining Hall will have three bins at each exit: compost, recycling, and landfill. Food scraps and paper napkins go in the green compost bin. Please note that plastic forks do not, even the ones labeled biodegradable, because our local facility can't process them. For the first two weeks, student volunteers will stand by the bins to answer questions. Thanks for helping us cut down on waste.",
+      "soal": [
+        {
+          "pertanyaan": "What should students NOT put in the compost bin?",
+          "pilihan": [
+            "Leftover vegetables from their plates",
+            "Forks made of biodegradable plastic",
+            "Scraps of bread from their sandwiches",
+            "Used napkins made of thin paper"
+          ],
+          "jawaban": "B",
+          "pembahasan": "Fasilitas lokal tidak bisa mengolah garpu plastik, meski berlabel biodegradable."
+        },
+        {
+          "pertanyaan": "What will happen during the first two weeks?",
+          "pilihan": [
+            "Volunteers will help people at the bins",
+            "The dining hall will close its side exits",
+            "Students will receive reusable utensils",
+            "A local facility will offer guided tours"
+          ],
+          "jawaban": "A",
+          "pembahasan": "Relawan mahasiswa berjaga di dekat tempat sampah untuk menjawab pertanyaan."
+        }
+      ]
+    },
+    {
+      "id": "l-042",
+      "tipe": "announcement",
+      "judul": "Planetarium Show Rescheduled",
+      "penulis": "Claude (AI)",
+      "transkrip": "Attention, visitors. Tonight's seven o'clock planetarium show has been moved to Saturday at the same time because our main projector needs a replacement part. Your ticket will be accepted on Saturday, so there's no need to exchange it. If you can't make it, the front desk will refund you until Friday. And since you're already here, the rooftop telescope will be open tonight at no charge, weather permitting.",
+      "soal": [
+        {
+          "pertanyaan": "Why has the show been postponed?",
+          "pilihan": [
+            "Too few tickets were sold in advance",
+            "A piece of equipment needs repair",
+            "Cloudy weather is expected tonight",
+            "The presenter is unable to attend"
+          ],
+          "jawaban": "B",
+          "pembahasan": "Proyektor utama butuh suku cadang pengganti."
+        },
+        {
+          "pertanyaan": "What should a ticket holder do to attend on Saturday?",
+          "pilihan": [
+            "Simply bring the ticket they already have",
+            "Exchange the ticket at the front desk tonight",
+            "Request a refund and then buy a new seat",
+            "Reserve a place online before Friday"
+          ],
+          "jawaban": "A",
+          "pembahasan": "Tiket lama tetap berlaku sehingga tidak perlu ditukar."
+        }
+      ]
+    },
+    {
+      "id": "l-043",
+      "tipe": "announcement",
+      "judul": "River Cleanup Volunteers",
+      "penulis": "Claude (AI)",
+      "transkrip": "Hi, all. Before we finish class, a quick word from the Environmental Club. We're cleaning up the banks of Alder Creek this Sunday from nine to noon. Gloves and bags are provided, but wear boots or old shoes, since it'll be muddy. A van leaves from the library at eight thirty. It only seats twelve, so sign up on the sheet by the door if you want a ride.",
+      "soal": [
+        {
+          "pertanyaan": "What are volunteers advised to do?",
+          "pilihan": [
+            "Bring their own gloves and bags",
+            "Arrive at the creek by eight thirty",
+            "Invite a friend from another class",
+            "Wear footwear that can get dirty"
+          ],
+          "jawaban": "D",
+          "pembahasan": "Disarankan memakai bot atau sepatu lama karena berlumpur."
+        },
+        {
+          "pertanyaan": "Why should some students sign the sheet?",
+          "pilihan": [
+            "To reserve one of the limited van seats",
+            "To order a pair of boots before Sunday",
+            "To become members of the Environmental Club",
+            "To receive extra credit for the course"
+          ],
+          "jawaban": "A",
+          "pembahasan": "Van hanya muat 12 orang, jadi yang ingin menumpang harus mendaftar."
+        }
+      ]
+    },
+    {
+      "id": "l-044",
+      "tipe": "announcement",
+      "judul": "Computer Lab Software Upgrade",
+      "penulis": "Claude (AI)",
+      "transkrip": "Your attention, please. The computer lab on the second floor will close early today, at four o'clock, so that staff can install new design software. Any files saved on the desktop computers will be erased during the upgrade, so move your work to your university cloud folder or a flash drive before you leave. The lab reopens tomorrow at ten, two hours later than usual. Printers in the lobby will not be affected.",
+      "soal": [
+        {
+          "pertanyaan": "What is the main purpose of the announcement?",
+          "pilihan": [
+            "To introduce new printers in the lobby",
+            "To report that some files have been lost",
+            "To prepare users for a temporary closure",
+            "To advertise a course in graphic design"
+          ],
+          "jawaban": "C",
+          "pembahasan": "Pengumuman memberi tahu penutupan sementara dan apa yang harus dilakukan sebelumnya."
+        },
+        {
+          "pertanyaan": "When will the lab open tomorrow?",
+          "pilihan": [
+            "At noon",
+            "At ten o'clock",
+            "At eight o'clock",
+            "At four o'clock"
+          ],
+          "jawaban": "B",
+          "pembahasan": "Lab buka pukul sepuluh, dua jam lebih lambat dari biasanya."
+        }
+      ]
+    },
+    {
+      "id": "l-045",
+      "tipe": "announcement",
+      "judul": "Museum Gallery Tour Changes",
+      "penulis": "Claude (AI)",
+      "transkrip": "Welcome, everyone. Before our tour begins, please note that the textile gallery on the third floor is closed this month while new lighting is installed. Old fabrics fade easily, so the new lamps are much dimmer and give off less heat. Instead of that gallery, we'll spend extra time in the map room. Photography is welcome there, but please switch off your flash. We'll meet back here in one hour.",
+      "soal": [
+        {
+          "pertanyaan": "Why are new lamps being installed?",
+          "pilihan": [
+            "To make the map room brighter than before",
+            "To protect delicate fabrics from damage",
+            "To help visitors take clearer photographs",
+            "To lower the cost of heating the building"
+          ],
+          "jawaban": "B",
+          "pembahasan": "Kain tua mudah pudar, sehingga dipakai lampu lebih redup dan tidak panas."
+        },
+        {
+          "pertanyaan": "What will the group do instead of visiting the textile gallery?",
+          "pilihan": [
+            "Attend a talk about old photographs",
+            "End the tour earlier than planned",
+            "Watch the workers install the lighting",
+            "Stay longer in the room with maps"
+          ],
+          "jawaban": "D",
+          "pembahasan": "Waktu tambahan dipakai di ruang peta."
+        }
+      ]
+    },
+    {
+      "id": "l-046",
+      "tipe": "academic-talk",
+      "judul": "Reading Climate in Tree Rings",
+      "penulis": "Claude (AI)",
+      "transkrip": "Today I want to show you how a tree can work like a weather diary. In places with distinct seasons, a tree usually adds one ring of wood each year. In spring, when water is plentiful, it produces large, thin-walled cells that look pale. Later in the season the cells are smaller and thicker, so they look darker. Together, the two bands make up one annual ring. Now, the width of that ring tells us something. In a dry region, a wide ring usually means a wet year, and a narrow ring means drought. Near the upper limit where trees can grow on mountains, temperature tends to matter more than rain. So researchers choose their sites carefully, depending on what they want to learn. But what about periods before the oldest living tree? Here's the clever part. The pattern of wide and narrow rings is distinctive, a bit like a barcode. We can match the inner rings of a living tree with the outer rings of an old wooden beam, and then keep going further back with even older wood. Some of these records stretch back thousands of years.",
+      "soal": [
+        {
+          "pertanyaan": "What is the talk mainly about?",
+          "pilihan": [
+            "How builders once selected suitable timber for large beams",
+            "Why some species of trees live longer than others",
+            "How tree rings provide evidence of past conditions",
+            "Why mountain forests are sensitive to drought"
+          ],
+          "jawaban": "C",
+          "pembahasan": "Seluruh penjelasan membahas cincin pohon sebagai catatan iklim masa lalu."
+        },
+        {
+          "pertanyaan": "According to the speaker, why does the early part of a ring look pale?",
+          "pilihan": [
+            "Its cells are large and have thin walls",
+            "Its cells are packed tightly together",
+            "It is exposed to more sunlight in spring",
+            "It contains much less water than later wood"
+          ],
+          "jawaban": "A",
+          "pembahasan": "Sel musim semi besar dan berdinding tipis sehingga tampak pucat."
+        },
+        {
+          "pertanyaan": "What would a narrow ring in a tree from a dry region most likely indicate?",
+          "pilihan": [
+            "A year with heavy spring flooding",
+            "A year with little rainfall",
+            "An unusually long growing season",
+            "A tree growing near a mountaintop"
+          ],
+          "jawaban": "B",
+          "pembahasan": "Di daerah kering, cincin sempit biasanya berarti kekeringan."
+        },
+        {
+          "pertanyaan": "Why does the speaker mention a barcode?",
+          "pilihan": [
+            "To suggest that the rings are counted by scanners",
+            "To explain how samples of wood can be matched",
+            "To show that every species has identical rings",
+            "To describe how museums label their old beams"
+          ],
+          "jawaban": "B",
+          "pembahasan": "Pola lebar-sempit yang khas memungkinkan pencocokan antar kayu."
+        }
+      ]
+    },
+    {
+      "id": "l-047",
+      "tipe": "academic-talk",
+      "judul": "Sea Otters and Kelp Forests",
+      "penulis": "Claude (AI)",
+      "transkrip": "Let's look at an animal that has an outsized effect on its surroundings. Along parts of the North Pacific coast, there are underwater forests of kelp, a large brown seaweed. These forests shelter fish and many other creatures. Sea urchins eat kelp. Left unchecked, they can chew through the base of the plants and turn a lush forest into what ecologists call an urchin barren, basically bare rock covered in urchins. This is where sea otters come in. Otters have no thick layer of blubber, so to stay warm they have to eat a lot, roughly a quarter of their body weight every day. And sea urchins are one of their favorite foods. Where otters are present, urchin numbers tend to stay low, and the kelp thrives. When the fur trade wiped out otters from many areas, barrens often spread. Where otters later returned, kelp frequently recovered. We call a species like this a keystone species. The term comes from architecture. A keystone is the stone at the top of an arch. It isn't the biggest stone, but if you remove it, the arch collapses.",
+      "soal": [
+        {
+          "pertanyaan": "What is the main topic of the talk?",
+          "pilihan": [
+            "The influence one predator has on its ecosystem",
+            "The methods used to harvest seaweed for trade",
+            "The design of stone arches in coastal buildings",
+            "The ways sea urchins defend themselves from attack"
+          ],
+          "jawaban": "A",
+          "pembahasan": "Pembahasan berpusat pada pengaruh berang-berang laut terhadap ekosistem kelp."
+        },
+        {
+          "pertanyaan": "Why do sea otters need to eat so much?",
+          "pilihan": [
+            "They must store food for the winter",
+            "Their usual prey contains little water",
+            "They lack blubber to keep them warm",
+            "They swim very long distances each day"
+          ],
+          "jawaban": "C",
+          "pembahasan": "Tanpa lapisan lemak tebal, mereka harus banyak makan agar tetap hangat."
+        },
+        {
+          "pertanyaan": "What is an urchin barren?",
+          "pilihan": [
+            "A sheltered spot where urchins lay their eggs",
+            "A rocky area where the kelp has been eaten away",
+            "A dense forest in which few urchins can survive",
+            "A stretch of coast where otters cannot hunt"
+          ],
+          "jawaban": "B",
+          "pembahasan": "Urchin barren adalah batuan gundul penuh bulu babi setelah kelp habis."
+        },
+        {
+          "pertanyaan": "Why does the speaker mention an arch?",
+          "pilihan": [
+            "To describe the rocks where sea otters often rest",
+            "To compare the shape of kelp with a stone structure",
+            "To show that the largest animals usually matter the most",
+            "To explain where the term keystone species comes from"
+          ],
+          "jawaban": "D",
+          "pembahasan": "Lengkungan dipakai untuk menjelaskan asal istilah keystone."
+        }
+      ]
+    },
+    {
+      "id": "l-048",
+      "tipe": "academic-talk",
+      "judul": "The Problem of Longitude",
+      "penulis": "Claude (AI)",
+      "transkrip": "Imagine you're a sailor in the early 1700s, somewhere in the middle of the ocean. Finding your latitude, how far north or south you are, is fairly easy. You can measure the height of the noon sun or of certain stars. Longitude, your east-west position, is much harder. Here's why. The Earth turns fifteen degrees every hour. So if you know the time at your home port, and you know the local time where you are, the difference tells you how far east or west you've traveled. Local time you can get from the sun. The trouble was keeping track of home time. Pendulum clocks, the most accurate of the day, were useless on a rolling ship, and changes in temperature made metal parts expand and contract. In 1714, the British government offered a large prize for a solution. Many experts expected the answer to come from astronomy, from tracking the Moon against the stars. But a self-taught clockmaker named John Harrison took another route. After decades of work, he built a timekeeper, not much bigger than a large pocket watch, that stayed remarkably accurate on a voyage to Jamaica.",
+      "soal": [
+        {
+          "pertanyaan": "What is the talk mainly about?",
+          "pilihan": [
+            "The history of astronomy in the British government",
+            "The reasons sailors stopped observing the stars",
+            "The effort to determine a ship's east-west position",
+            "The discovery of new sea routes to the Caribbean"
+          ],
+          "jawaban": "C",
+          "pembahasan": "Pembicara membahas masalah menentukan bujur di laut dan solusinya."
+        },
+        {
+          "pertanyaan": "What information is needed to calculate longitude by the method described?",
+          "pilihan": [
+            "The positions of two ports on the same latitude",
+            "The temperature at sea and the date of departure",
+            "The local time and the time at a known place",
+            "The height of the noon sun and the ship's speed"
+          ],
+          "jawaban": "C",
+          "pembahasan": "Selisih waktu lokal dan waktu pelabuhan asal menunjukkan bujur."
+        },
+        {
+          "pertanyaan": "Why were pendulum clocks unsuitable for ships?",
+          "pilihan": [
+            "The motion of the vessel disturbed them",
+            "Their faces were hard to read in the dark",
+            "They could not be set to local time at noon",
+            "They were too expensive for most captains"
+          ],
+          "jawaban": "A",
+          "pembahasan": "Jam pendulum tidak berfungsi di kapal yang bergoyang."
+        },
+        {
+          "pertanyaan": "What does the speaker suggest about Harrison's solution?",
+          "pilihan": [
+            "It differed from what many experts had anticipated",
+            "It copied a design already used by astronomers",
+            "It was completed shortly after the prize was announced",
+            "It relied mainly on careful observation of the Moon"
+          ],
+          "jawaban": "A",
+          "pembahasan": "Banyak ahli mengira jawabannya dari astronomi, tetapi Harrison memakai jam."
+        }
+      ]
+    },
+    {
+      "id": "l-049",
+      "tipe": "academic-talk",
+      "judul": "Why the Sky Looks Blue",
+      "penulis": "Claude (AI)",
+      "transkrip": "Here's a question that sounds childish but involves some nice physics: why is the sky blue? Sunlight looks white, but it's really a mixture of colors, each with its own wavelength. Red light has a relatively long wavelength, and blue light a shorter one. As sunlight passes through the atmosphere, it runs into gas molecules, mostly nitrogen and oxygen, that are far smaller than the wavelength of light. These molecules scatter the light in all directions, but they don't treat every color equally. Shorter wavelengths are scattered much more strongly. So when you look at a part of the sky away from the sun, what reaches your eyes is mostly scattered light, rich in blue. You might ask, violet has an even shorter wavelength, so why isn't the sky violet? Partly because sunlight contains less violet than blue, and partly because our eyes are less sensitive to it. Now think about sunset. The sun is low, so its light travels through much more air to reach you. Much of the blue gets scattered out of the direct path along the way, leaving the reds and oranges.",
+      "soal": [
+        {
+          "pertanyaan": "What does the speaker mainly explain?",
+          "pilihan": [
+            "Why human eyes cannot detect certain kinds of light",
+            "How the sun is able to produce light of different wavelengths",
+            "How the atmosphere affects the colors we see in the sky",
+            "Why the gases in the air have changed over time"
+          ],
+          "jawaban": "C",
+          "pembahasan": "Fokusnya hamburan cahaya oleh atmosfer yang menentukan warna langit."
+        },
+        {
+          "pertanyaan": "According to the talk, which light is scattered most strongly by air molecules?",
+          "pilihan": [
+            "Light with longer wavelengths",
+            "Light with shorter wavelengths",
+            "Light coming from a low sun",
+            "Light that appears white to us"
+          ],
+          "jawaban": "B",
+          "pembahasan": "Panjang gelombang pendek dihamburkan jauh lebih kuat."
+        },
+        {
+          "pertanyaan": "What is one reason the sky does not look violet?",
+          "pilihan": [
+            "Nitrogen absorbs all violet light from the sun",
+            "Violet light is not scattered by gas molecules",
+            "Our eyes respond weakly to that color",
+            "Violet has a longer wavelength than blue does"
+          ],
+          "jawaban": "C",
+          "pembahasan": "Mata kurang peka terhadap ungu dan sinar matahari mengandung lebih sedikit ungu."
+        },
+        {
+          "pertanyaan": "Why does the sun often appear red or orange at sunset?",
+          "pilihan": [
+            "Its light crosses more air, losing much of the blue",
+            "Cooler evening air contains fewer gas molecules",
+            "The sun itself gives off much more red light in the evening",
+            "The molecules stop scattering light when it is low"
+          ],
+          "jawaban": "A",
+          "pembahasan": "Jalur lebih panjang membuat biru terhambur keluar, menyisakan merah dan jingga."
+        }
+      ]
+    },
+    {
+      "id": "l-050",
+      "tipe": "academic-talk",
+      "judul": "From Mold to Medicine",
+      "penulis": "Claude (AI)",
+      "transkrip": "We often tell the story of penicillin as a lucky accident, and luck certainly played a part. In 1928, Alexander Fleming returned from a holiday to his laboratory in London and noticed something odd. One of his dishes of bacteria had been contaminated by a mold, and around the mold was a clear zone where the bacteria had not survived. Fleming concluded that the mold was releasing a substance that harmed them, and he named it penicillin. But here's the part people tend to skip. Noticing the effect was one thing; making a usable medicine was another. The substance was unstable and very hard to produce in any quantity, and Fleming didn't get far with purifying it. About ten years later, a team at Oxford led by Howard Florey and Ernst Chain took up the problem. They worked out how to extract and concentrate it, and showed that it could treat infections in mice and then in people. Even then, supply was tiny. It took large-scale fermentation methods, developed largely in the United States during the Second World War, to make enough for thousands of patients. So discovery was only the beginning.",
+      "soal": [
+        {
+          "pertanyaan": "What is the speaker's main point?",
+          "pilihan": [
+            "Wartime conditions usually slow down medical research",
+            "Most of our important medicines are found entirely by accident",
+            "Turning a discovery into a treatment took much further work",
+            "Fleming deserves no credit for the drug's development"
+          ],
+          "jawaban": "C",
+          "pembahasan": "Penekanannya: penemuan saja tidak cukup; butuh pemurnian dan produksi massal."
+        },
+        {
+          "pertanyaan": "What did Fleming observe on one of his dishes?",
+          "pilihan": [
+            "A new type of bacteria that produced a mold",
+            "An area around a mold where bacteria had died",
+            "A mold that was being destroyed by bacteria",
+            "Bacteria growing faster than usual near a mold"
+          ],
+          "jawaban": "B",
+          "pembahasan": "Ada zona bening di sekitar jamur tempat bakteri tidak bertahan."
+        },
+        {
+          "pertanyaan": "What did the Oxford team contribute?",
+          "pilihan": [
+            "The first description of the mold's effect",
+            "A method of growing bacteria without contamination",
+            "A way to extract and concentrate the substance",
+            "A fermentation industry in the United States"
+          ],
+          "jawaban": "C",
+          "pembahasan": "Tim Florey dan Chain menemukan cara mengekstrak dan memekatkannya."
+        },
+        {
+          "pertanyaan": "Why does the speaker mention large-scale fermentation?",
+          "pilihan": [
+            "To show why penicillin was unstable in the laboratory",
+            "To explain how supplies became sufficient for many patients",
+            "To argue that the early Oxford experiments had largely failed",
+            "To describe how Fleming first noticed the mold"
+          ],
+          "jawaban": "B",
+          "pembahasan": "Fermentasi skala besar membuat pasokan cukup untuk ribuan pasien."
+        }
+      ]
+    },
 
     // TAMBAHKAN SOAL BARU DI SINI (LISTENING)
   ],
@@ -2363,6 +4083,468 @@ On isolated oceanic islands that historically lacked native ground predators, ho
       waktuMenit: 10,
       minKata: 100
     },
+    {
+      "id": "w-029",
+      "tipe": "build-sentence",
+      "judul": "Printing and Copy Services",
+      "penulis": "Claude (AI)",
+      "kalimat": [
+        {
+          "awal": "The printer on the second floor isn't working.",
+          "jawaban": "Have you / tried / the one / next to / the computer lab?"
+        },
+        {
+          "awal": "I need forty copies of this handout by noon.",
+          "jawaban": "The copy center / can / have them / ready / if you / order now."
+        },
+        {
+          "awal": "Why did my poster come out so blurry?",
+          "jawaban": "The image / you used / was / too small / to be / enlarged."
+        },
+        {
+          "awal": "I've run out of printing credit again.",
+          "jawaban": "Do you know / how / students / can / add / more?"
+        },
+        {
+          "awal": "Was the binding service worth the extra money?",
+          "jawaban": "Not only / did it / look professional, / but it / also / kept / the pages secure."
+        }
+      ]
+    },
+    {
+      "id": "w-030",
+      "tipe": "build-sentence",
+      "judul": "Joining a Campus Club",
+      "penulis": "Claude (AI)",
+      "kalimat": [
+        {
+          "awal": "I heard you joined the photography club.",
+          "jawaban": "Yes, / and / the members / have / taught me / a lot."
+        },
+        {
+          "awal": "Is it too late to sign up for the chess club?",
+          "jawaban": "I don't think / they / would / turn anyone away / at this point."
+        },
+        {
+          "awal": "What happens at the first debate meeting?",
+          "jawaban": "New members / are / asked / to introduce / themselves / to the group."
+        },
+        {
+          "awal": "Why did Marco stop coming to rehearsals?",
+          "jawaban": "He told me / that / his work schedule / had become / too demanding."
+        },
+        {
+          "awal": "The hiking club canceled its trip.",
+          "jawaban": "Had / more people / signed up, / the organizers / would have / rented / a bus."
+        }
+      ]
+    },
+    {
+      "id": "w-031",
+      "tipe": "build-sentence",
+      "judul": "At the Student Health Center",
+      "penulis": "Claude (AI)",
+      "kalimat": [
+        {
+          "awal": "I've had a headache since this morning.",
+          "jawaban": "Why don't you / see / the nurse / before / your next class?"
+        },
+        {
+          "awal": "Do I need an appointment for a flu shot?",
+          "jawaban": "No, / you can / just walk in and ask / for one."
+        },
+        {
+          "awal": "How long did you have to wait?",
+          "jawaban": "The receptionist / said / it would be / ten minutes, / but it / was / nearly an hour."
+        },
+        {
+          "awal": "Did the doctor give you any advice?",
+          "jawaban": "She suggested / that / I / get / more sleep."
+        },
+        {
+          "awal": "I forgot to bring my insurance card.",
+          "jawaban": "As long as / your information / is / on file, / there shouldn't / be / a problem."
+        }
+      ]
+    },
+    {
+      "id": "w-032",
+      "tipe": "build-sentence",
+      "judul": "Sharing an Apartment",
+      "penulis": "Claude (AI)",
+      "kalimat": [
+        {
+          "awal": "The kitchen is a mess again.",
+          "jawaban": "Whose turn / is it / to / wash / the dishes?"
+        },
+        {
+          "awal": "Our internet bill went up this month.",
+          "jawaban": "Has anyone / called / the company / to find out / what / caused / the increase?"
+        },
+        {
+          "awal": "I'm going to have some friends over on Friday.",
+          "jawaban": "Could you / let / the rest of us / know / what time / they'll arrive?"
+        },
+        {
+          "awal": "The landlord is coming to inspect the windows.",
+          "jawaban": "I wish / he / had / given / us / more notice."
+        },
+        {
+          "awal": "Why is the heating turned off?",
+          "jawaban": "The last person / to leave / must have / assumed / that / nobody / was home."
+        }
+      ]
+    },
+    {
+      "id": "w-033",
+      "tipe": "build-sentence",
+      "judul": "Preparing a Class Presentation",
+      "penulis": "Claude (AI)",
+      "kalimat": [
+        {
+          "awal": "Are you nervous about tomorrow's presentation?",
+          "jawaban": "A little, / but / I've / practiced / it / several times."
+        },
+        {
+          "awal": "Which part should I present?",
+          "jawaban": "How about / taking / the section / that / deals with / our survey results?"
+        },
+        {
+          "awal": "Our slides have too much text.",
+          "jawaban": "Let's / replace / some of / the paragraphs / with / simple charts."
+        },
+        {
+          "awal": "What did the instructor say about our outline?",
+          "jawaban": "He wanted to know / why / we / had left out / the opposing view."
+        },
+        {
+          "awal": "Jin still hasn't sent us the data.",
+          "jawaban": "Unless / it arrives / by tonight, / we'll have no choice / but to / use / last year's figures."
+        }
+      ]
+    },
+    {
+      "id": "w-034",
+      "tipe": "build-sentence",
+      "judul": "Dining Hall Conversations",
+      "penulis": "Claude (AI)",
+      "kalimat": [
+        {
+          "awal": "The line at the dining hall is really long.",
+          "jawaban": "Would you / rather / get / a sandwich / from / the café?"
+        },
+        {
+          "awal": "Have you tried the new vegetarian menu?",
+          "jawaban": "I have, / and / it's / much better / than / I thought / it would be."
+        },
+        {
+          "awal": "Why is the dining hall closing early today?",
+          "jawaban": "The staff / need / time / to set up / for / the alumni dinner."
+        },
+        {
+          "awal": "Can I use my meal card at the snack bar?",
+          "jawaban": "You'd better / ask / the cashier / whether / it's / accepted / there."
+        },
+        {
+          "awal": "They've stopped serving breakfast on weekends.",
+          "jawaban": "What / surprises me / is that / no one / was / consulted / beforehand."
+        }
+      ]
+    },
+    {
+      "id": "w-035",
+      "tipe": "build-sentence",
+      "judul": "Internship Interviews",
+      "penulis": "Claude (AI)",
+      "kalimat": [
+        {
+          "awal": "I have my first interview on Monday.",
+          "jawaban": "Make sure / you / arrive / a few minutes / early."
+        },
+        {
+          "awal": "What did they ask you about?",
+          "jawaban": "They were / mostly interested / in / the projects / I had / worked on."
+        },
+        {
+          "awal": "Have you heard back from the design firm?",
+          "jawaban": "Not yet, / although / they / promised / to contact / me / by Friday."
+        },
+        {
+          "awal": "Should I send a thank-you note afterward?",
+          "jawaban": "It's / a simple way / to show / that / you / value / their time."
+        },
+        {
+          "awal": "How did you prepare for such difficult questions?",
+          "jawaban": "Rather than / memorizing / every answer, / I focused on / examples / that / I could adapt."
+        }
+      ]
+    },
+    {
+      "id": "w-036",
+      "tipe": "build-sentence",
+      "judul": "Field Trips and Lab Work",
+      "penulis": "Claude (AI)",
+      "kalimat": [
+        {
+          "awal": "I can't go on the geology field trip.",
+          "jawaban": "Have you / told / the professor / why / you can't / make it?"
+        },
+        {
+          "awal": "What should we bring to the river site?",
+          "jawaban": "We were / advised / to wear / boots / that / can get / muddy."
+        },
+        {
+          "awal": "Our experiment gave a strange result.",
+          "jawaban": "Do you think / the sample / could have / been / contaminated?"
+        },
+        {
+          "awal": "When will the lab reports be returned?",
+          "jawaban": "The assistant / didn't say / how long / it would take / to grade them."
+        },
+        {
+          "awal": "Why are we repeating the measurements?",
+          "jawaban": "Only by / doing so / can we / be certain / that / the first reading / wasn't an error."
+        }
+      ]
+    },
+    {
+      "id": "w-037",
+      "tipe": "email",
+      "judul": "A Notebook Left in a Lecture Hall",
+      "penulis": "Claude (AI)",
+      "situasi": "You left a notebook in a lecture hall after your afternoon class yesterday. It contains all of your notes for an exam next week. When you went back, it was no longer there.",
+      "kepada": "Ms. Rivera, Building Coordinator",
+      "subjek": "Lost notebook in Lecture Hall B",
+      "poin": [
+        "Describe the notebook so that it can be identified.",
+        "Explain when and where you last had it.",
+        "Ask what you can do to get it back."
+      ],
+      "waktuMenit": 7
+    },
+    {
+      "id": "w-038",
+      "tipe": "email",
+      "judul": "A Double Charge on a Gym Membership",
+      "penulis": "Claude (AI)",
+      "situasi": "You pay a monthly fee for a membership at a local fitness center. When you checked your bank statement, you saw that you had been charged twice this month.",
+      "kepada": "Billing Office, Northside Fitness",
+      "subjek": "Charged twice this month",
+      "poin": [
+        "Explain the problem with the charge.",
+        "Give details that will help the office find your payments.",
+        "Say how you would like the problem to be solved."
+      ],
+      "waktuMenit": 7
+    },
+    {
+      "id": "w-039",
+      "tipe": "email",
+      "judul": "Thanking a Guest Speaker",
+      "penulis": "Claude (AI)",
+      "situasi": "A marine engineer, Dr. Okafor, recently gave a guest talk in one of your courses. You found the talk very interesting and would like to learn more about a career in the field.",
+      "kepada": "Dr. Okafor",
+      "subjek": "Thank you for your talk",
+      "poin": [
+        "Thank Dr. Okafor and mention one part of the talk that interested you.",
+        "Explain why the field appeals to you.",
+        "Ask for advice on how to prepare for this kind of career."
+      ],
+      "waktuMenit": 7
+    },
+    {
+      "id": "w-040",
+      "tipe": "email",
+      "judul": "Trouble Within a Project Group",
+      "penulis": "Claude (AI)",
+      "situasi": "You are working on a four-person project for your sociology course. One member has missed the last two meetings and has not replied to messages. The project is due in two weeks.",
+      "kepada": "Professor Lindgren",
+      "subjek": "Concern about our group project",
+      "poin": [
+        "Describe the situation in your group.",
+        "Explain what you and the others have already tried.",
+        "Ask for advice on what to do next."
+      ],
+      "waktuMenit": 7
+    },
+    {
+      "id": "w-041",
+      "tipe": "email",
+      "judul": "Changing a Catering Order",
+      "penulis": "Claude (AI)",
+      "situasi": "Your student club ordered food from a local restaurant for an event on Saturday. More people have now signed up than expected, and several of them do not eat meat.",
+      "kepada": "Manager, Olive Branch Kitchen",
+      "subjek": "Changes to our Saturday order",
+      "poin": [
+        "Remind the manager of your original order.",
+        "Explain what needs to be changed and why.",
+        "Ask how the changes will affect the price."
+      ],
+      "waktuMenit": 7
+    },
+    {
+      "id": "w-042",
+      "tipe": "email",
+      "judul": "Asking a Friend to Care for Your Plants",
+      "penulis": "Claude (AI)",
+      "situasi": "You will be away for ten days during the winter break. You have several houseplants and would like your friend Dana, who lives nearby, to look after them.",
+      "kepada": "Dana",
+      "subjek": "A favor while I'm away",
+      "poin": [
+        "Explain why you will be away and for how long.",
+        "Describe what the plants need.",
+        "Suggest a way to give Dana your key and to return the favor."
+      ],
+      "waktuMenit": 7
+    },
+    {
+      "id": "w-043",
+      "tipe": "email",
+      "judul": "Feedback on an Evening Cooking Class",
+      "penulis": "Claude (AI)",
+      "situasi": "You recently finished a six-week cooking class at a community center. You enjoyed it, but you often had trouble seeing the instructor's demonstrations, and you hope the center will offer a second course.",
+      "kepada": "Program Director, Elm Street Community Center",
+      "subjek": "Feedback on the cooking class",
+      "poin": [
+        "Describe what you liked about the class.",
+        "Explain the problem with the demonstrations and suggest an improvement.",
+        "Ask about plans for a follow-up course."
+      ],
+      "waktuMenit": 7
+    },
+    {
+      "id": "w-044",
+      "tipe": "discussion",
+      "judul": "Should Students Take a Gap Year Before University?",
+      "penulis": "Claude (AI)",
+      "pertanyaanDosen": "We have been discussing paths into higher education. Some students take a year off between secondary school and university to work, travel, or volunteer. Do you think taking a gap year is a good idea for most students? Why or why not?",
+      "diskusi": [
+        {
+          "nama": "Priya",
+          "pendapat": "I think it helps many people. After twelve years of classes, students can earn some money and discover what really interests them. They are then less likely to choose a major at random."
+        },
+        {
+          "nama": "Lucas",
+          "pendapat": "I'm not convinced. A year away can break study habits, and not everyone can afford to travel or volunteer. Many would simply end up in a temporary job and start university later than their friends."
+        }
+      ],
+      "waktuMenit": 10,
+      "minKata": 100
+    },
+    {
+      "id": "w-045",
+      "tipe": "discussion",
+      "judul": "Should Stores Be Required to Accept Cash?",
+      "penulis": "Claude (AI)",
+      "pertanyaanDosen": "Today we are looking at how technology changes everyday buying and selling. A growing number of shops accept only cards or phone payments. Should businesses be legally required to accept cash as well? Explain your view.",
+      "diskusi": [
+        {
+          "nama": "Amara",
+          "pendapat": "Yes, they should. Some people do not have a bank account, and others, including many older customers, are not comfortable with payment apps. Nobody should be turned away when buying basic things like food."
+        },
+        {
+          "nama": "Felix",
+          "pendapat": "I would leave it to the owners. Handling cash takes time and creates a risk of theft, especially for small cafés. If customers dislike a card-only rule, they can easily shop somewhere else."
+        }
+      ],
+      "waktuMenit": 10,
+      "minKata": 100
+    },
+    {
+      "id": "w-046",
+      "tipe": "discussion",
+      "judul": "Should Universities Require a Foreign Language?",
+      "penulis": "Claude (AI)",
+      "pertanyaanDosen": "In many degree programs, students must complete courses in a second language even if it is unrelated to their major. Should universities keep this requirement, or should language study be optional?",
+      "diskusi": [
+        {
+          "nama": "Nadia",
+          "pendapat": "Keep it. Learning a language shows you how other people organize ideas, and it can open doors at work. Without a requirement, many students would never try and would not find out that they enjoy it."
+        },
+        {
+          "nama": "Tomas",
+          "pendapat": "Make it optional. Two or three introductory courses rarely lead to real ability, yet they take up space that engineering or nursing students need. Motivated learners will sign up anyway."
+        }
+      ],
+      "waktuMenit": 10,
+      "minKata": 100
+    },
+    {
+      "id": "w-047",
+      "tipe": "discussion",
+      "judul": "Should Manufacturers Make Products Easier to Repair?",
+      "penulis": "Claude (AI)",
+      "pertanyaanDosen": "Our topic this week is consumer policy. Some lawmakers want companies to sell spare parts and design electronics that owners or independent shops can repair. Would such a law benefit society? Why or why not?",
+      "diskusi": [
+        {
+          "nama": "Ines",
+          "pendapat": "I support it. When a phone battery or a washing machine part cannot be replaced, people throw away the whole product. Repairable designs would save money and reduce electronic waste."
+        },
+        {
+          "nama": "Kofi",
+          "pendapat": "The goal is good, but the costs worry me. Devices that open easily may be bulkier or less resistant to water, and companies might raise prices. I would rather let buyers choose what matters to them."
+        }
+      ],
+      "waktuMenit": 10,
+      "minKata": 100
+    },
+    {
+      "id": "w-048",
+      "tipe": "discussion",
+      "judul": "Should Secondary Schools Start Later in the Morning?",
+      "penulis": "Claude (AI)",
+      "pertanyaanDosen": "Researchers have found that teenagers' natural sleep schedules tend to shift later during adolescence. Some districts have therefore moved the start of the school day to a later hour. Do you think this is a good policy?",
+      "diskusi": [
+        {
+          "nama": "Grace",
+          "pendapat": "Definitely. Students who are half asleep cannot concentrate, however good the lesson is. A later start could improve attention and mood, and fewer teenagers would be rushing to school without breakfast."
+        },
+        {
+          "nama": "Mateo",
+          "pendapat": "I see problems. A later start means a later finish, which cuts into sports, part-time jobs, and family duties. Parents who leave early for work might also struggle to arrange transportation."
+        }
+      ],
+      "waktuMenit": 10,
+      "minKata": 100
+    },
+    {
+      "id": "w-049",
+      "tipe": "discussion",
+      "judul": "Do Zoos Still Serve a Useful Purpose?",
+      "penulis": "Claude (AI)",
+      "pertanyaanDosen": "For our unit on conservation, consider the role of zoos. Supporters say they protect endangered species and educate the public, while critics question keeping wild animals in captivity. Do the benefits of modern zoos justify them?",
+      "diskusi": [
+        {
+          "nama": "Elena",
+          "pendapat": "I believe good zoos do. Breeding programs have helped return some species, such as the Arabian oryx, to the wild. Seeing a living animal also makes children care in a way that a video cannot."
+        },
+        {
+          "nama": "Arjun",
+          "pendapat": "I disagree in many cases. Large animals like elephants need far more space than most zoos can provide. The money would do more good if it went to protecting natural habitats directly."
+        }
+      ],
+      "waktuMenit": 10,
+      "minKata": 100
+    },
+    {
+      "id": "w-050",
+      "tipe": "discussion",
+      "judul": "Should Group Members All Receive the Same Grade?",
+      "penulis": "Claude (AI)",
+      "pertanyaanDosen": "Many of my courses include team assignments. Some instructors give every member an identical grade, while others adjust individual marks according to each person's contribution. Which approach is better, and why?",
+      "diskusi": [
+        {
+          "nama": "Sofia",
+          "pendapat": "A shared grade is better. In real workplaces, a team succeeds or fails together, so members learn to help one another instead of protecting their own part. It also avoids arguments about who did more."
+        },
+        {
+          "nama": "Daniel",
+          "pendapat": "Individual adjustment is fairer. With one grade for all, a person who does almost nothing gets the same reward as the one who stays up finishing the report. That discourages hard-working students."
+        }
+      ],
+      "waktuMenit": 10,
+      "minKata": 100
+    },
 
     // TAMBAHKAN SOAL BARU DI SINI (WRITING)
   ],
@@ -2797,6 +4979,352 @@ On isolated oceanic islands that historically lacked native ground predators, ho
         "How can scientists communicate their findings more clearly so that the general public trusts and understands research?"
       ],
       bicara: 45
+    },
+    {
+      "id": "s-028",
+      "tipe": "listen-repeat",
+      "judul": "Hotel Front Desk Training",
+      "penulis": "Claude (AI)",
+      "situasi": "You are starting a part-time job at a hotel front desk. Listen to your manager and repeat each sentence exactly.",
+      "kalimat": [
+        "Greet every guest warmly.",
+        "Ask for a photo ID at check-in.",
+        "Breakfast is served downstairs until ten o'clock.",
+        "Room keys stop working at noon on the departure day.",
+        "If a guest has heavy luggage, please offer to call a porter.",
+        "Before you assign a room, check that housekeeping has marked it as clean.",
+        "When two guests arrive at once, acknowledge the second one so that nobody feels ignored."
+      ]
+    },
+    {
+      "id": "s-029",
+      "tipe": "interview",
+      "judul": "Cooking and Eating at Home",
+      "penulis": "Claude (AI)",
+      "situasi": "You have agreed to take part in a study about everyday food habits. A researcher will ask you a few questions.",
+      "pertanyaan": [
+        "Thanks for joining. How often do you prepare your own meals?",
+        "Can you describe a dish that you enjoy making or eating at home, and tell me why you like it?",
+        "Some people believe that everyone should learn to cook before living on their own. Do you agree? Why or why not?",
+        "Do you think food delivery services have had a mostly positive or mostly negative effect on how people eat? Why?"
+      ],
+      "bicara": 45
+    },
+    {
+      "id": "s-030",
+      "tipe": "listen-repeat",
+      "judul": "Dining Hall Kitchen Shift",
+      "penulis": "Claude (AI)",
+      "situasi": "You are a new student worker in a university dining hall. Listen to the kitchen supervisor and repeat each sentence exactly.",
+      "kalimat": [
+        "Tie back long hair.",
+        "Wash your hands before every shift.",
+        "Cutting boards are sorted by color here.",
+        "Keep raw meat on the lowest shelf of the refrigerator.",
+        "Each tray of hot food needs a label showing the time.",
+        "If the floor gets wet, put out a warning sign before you start mopping.",
+        "Tell a supervisor right away whenever a student asks about an ingredient that you are unsure of."
+      ]
+    },
+    {
+      "id": "s-031",
+      "tipe": "interview",
+      "judul": "Music in Daily Life",
+      "penulis": "Claude (AI)",
+      "situasi": "You are being interviewed for a project about the role of music in people's lives. The interviewer will ask you a few questions.",
+      "pertanyaan": [
+        "Thank you for coming. When during the day do you usually listen to music?",
+        "Can you tell me about a song or a performance that you remember well? What made it memorable?",
+        "Some people say that listening to music helps them concentrate, while others find it distracting. What is your view?",
+        "Do you think schools should require all children to learn a musical instrument? Why or why not?"
+      ],
+      "bicara": 45
+    },
+    {
+      "id": "s-032",
+      "tipe": "listen-repeat",
+      "judul": "Community Pool Rules",
+      "penulis": "Claude (AI)",
+      "situasi": "You are training to be an assistant at a community swimming pool. Listen to the head lifeguard and repeat each sentence exactly.",
+      "kalimat": [
+        "Walk, don't run, please.",
+        "Everyone should shower before swimming.",
+        "The deep end is past the blue rope.",
+        "Children under eight must stay with an adult.",
+        "Glass bottles are not allowed anywhere near the water.",
+        "If you hear three short whistles, help people leave the pool calmly.",
+        "Swimming lessons use the two outer lanes, so please direct lap swimmers to the middle ones."
+      ]
+    },
+    {
+      "id": "s-033",
+      "tipe": "interview",
+      "judul": "Shopping and Consumer Choices",
+      "penulis": "Claude (AI)",
+      "situasi": "You have volunteered for a survey about shopping habits. A researcher will ask you some questions.",
+      "pertanyaan": [
+        "Thanks for your time. Do you usually shop online or in stores?",
+        "Can you describe something you bought recently and how you decided to buy it?",
+        "Some people think online reviews are the most reliable guide when choosing a product. Do you agree? Why or why not?",
+        "Should companies be required to make products that can be repaired rather than replaced? Why?"
+      ],
+      "bicara": 45
+    },
+    {
+      "id": "s-034",
+      "tipe": "listen-repeat",
+      "judul": "Animal Shelter Volunteer Briefing",
+      "penulis": "Claude (AI)",
+      "situasi": "You are volunteering at an animal shelter for the first time. Listen to the coordinator and repeat each sentence exactly.",
+      "kalimat": [
+        "Please sign in first.",
+        "Wear closed shoes around the dogs.",
+        "The cats rest in the back room.",
+        "Never open two kennel doors at the same time.",
+        "Fresh water bowls should be filled every morning and afternoon.",
+        "If an animal seems nervous, give it some space and speak in a quiet voice.",
+        "Visitors who want to adopt a pet need to complete an interview before taking one home."
+      ]
+    },
+    {
+      "id": "s-035",
+      "tipe": "interview",
+      "judul": "Celebrations and Traditions",
+      "penulis": "Claude (AI)",
+      "situasi": "You are taking part in a study about how people celebrate special occasions. An interviewer will ask you a few questions.",
+      "pertanyaan": [
+        "Thanks for being here. Which holiday or occasion do you most look forward to?",
+        "Can you describe how you celebrated it the last time?",
+        "Some people feel that traditions lose their meaning when they change over time. Do you agree? Why or why not?",
+        "Do you think businesses have too much influence on the way holidays are celebrated today? Explain your view."
+      ],
+      "bicara": 45
+    },
+    {
+      "id": "s-036",
+      "tipe": "listen-repeat",
+      "judul": "Theater Usher Training",
+      "penulis": "Claude (AI)",
+      "situasi": "You are learning to work as an usher at a theater. Listen to the house manager and repeat each sentence exactly.",
+      "kalimat": [
+        "Check every ticket carefully.",
+        "Row letters are printed on the floor.",
+        "The doors open thirty minutes before the show.",
+        "Please remind the audience to silence their phones.",
+        "Latecomers must wait in the lobby until the first scene ends.",
+        "If someone is sitting in the wrong seat, politely ask to see their ticket.",
+        "During an emergency, stay beside your assigned exit and guide people outside without rushing them."
+      ]
+    },
+    {
+      "id": "s-037",
+      "tipe": "interview",
+      "judul": "Reading for Pleasure",
+      "penulis": "Claude (AI)",
+      "situasi": "You have agreed to be interviewed for a study about reading habits. The researcher will ask you a few questions.",
+      "pertanyaan": [
+        "Thank you for joining. What kinds of things do you like to read in your free time?",
+        "Can you tell me about something you read recently that stayed in your mind?",
+        "Some people prefer printed books to reading on a screen. Which do you think is better, and why?",
+        "Do you think watching a film adaptation can be as valuable as reading the original book? Why or why not?"
+      ],
+      "bicara": 45
+    },
+    {
+      "id": "s-038",
+      "tipe": "listen-repeat",
+      "judul": "Bike Rental Counter",
+      "penulis": "Claude (AI)",
+      "situasi": "You are a new employee at a bicycle rental shop. Listen to the owner and repeat each sentence exactly.",
+      "kalimat": [
+        "Test both brakes first.",
+        "Every rental includes a free helmet.",
+        "Adjust the seat to match the rider's height.",
+        "The hourly rate is cheaper after the first two hours.",
+        "Customers need to leave a deposit before taking a bicycle out.",
+        "Make a note of any scratches while the customer is still standing beside you.",
+        "If a bicycle is returned after closing time, the renter will be charged for one additional day."
+      ]
+    },
+    {
+      "id": "s-039",
+      "tipe": "interview",
+      "judul": "Friendship and Social Ties",
+      "penulis": "Claude (AI)",
+      "situasi": "You are participating in a research project about friendship. A researcher will ask you a few questions.",
+      "pertanyaan": [
+        "Thanks for taking part. How do you usually spend time with your friends?",
+        "Can you describe how you met one of your close friends?",
+        "Some people say it becomes harder to make new friends as we get older. Do you agree? Why or why not?",
+        "Do you think friendships that exist mainly online can be as strong as those formed in person? Why?"
+      ],
+      "bicara": 45
+    },
+    {
+      "id": "s-040",
+      "tipe": "listen-repeat",
+      "judul": "Campus Print Shop",
+      "penulis": "Claude (AI)",
+      "situasi": "You are starting work at a campus print shop. Listen to your coworker and repeat each sentence exactly.",
+      "kalimat": [
+        "Count the pages first.",
+        "Color printing costs a little more.",
+        "Posters are usually ready by the next afternoon.",
+        "Ask whether the customer wants one side or two.",
+        "Large files should be saved in the folder marked with today's date.",
+        "When the paper jams, open the side panel and remove the sheet very slowly.",
+        "Before printing fifty copies of anything, always show the customer a single sample page for approval."
+      ]
+    },
+    {
+      "id": "s-041",
+      "tipe": "interview",
+      "judul": "Pets and Animal Companions",
+      "penulis": "Claude (AI)",
+      "situasi": "You have agreed to answer questions for a study about people and animals. An interviewer will speak with you.",
+      "pertanyaan": [
+        "Thanks for joining. Have you ever had a pet or spent time caring for an animal?",
+        "Can you describe an experience with an animal that you remember clearly?",
+        "Some people argue that large dogs should not be kept in small city apartments. What do you think, and why?",
+        "Should people be required to take a short course before they are allowed to own a pet? Why or why not?"
+      ],
+      "bicara": 45
+    },
+    {
+      "id": "s-042",
+      "tipe": "listen-repeat",
+      "judul": "Planetarium Visit",
+      "penulis": "Claude (AI)",
+      "situasi": "You are being trained to welcome visitors at a planetarium. Listen to the guide and repeat each sentence exactly.",
+      "kalimat": [
+        "Please take your seats.",
+        "The show lasts about forty minutes.",
+        "Lean back and look up at the dome.",
+        "Food and drinks should stay outside the theater.",
+        "The lights will fade slowly so your eyes can adjust.",
+        "Anyone who feels dizzy during the program may close their eyes or step out.",
+        "After the presentation, you are welcome to view the meteorite collection displayed near the main entrance."
+      ]
+    },
+    {
+      "id": "s-043",
+      "tipe": "interview",
+      "judul": "Sports Fans and Team Play",
+      "penulis": "Claude (AI)",
+      "situasi": "You are being interviewed for a project about sports and community. The interviewer will ask you a few questions.",
+      "pertanyaan": [
+        "Thank you for coming. Do you prefer playing sports or watching them?",
+        "Can you tell me about a game or match that you played in or watched recently?",
+        "Some people believe team sports teach skills that individual sports cannot. Do you agree? Why or why not?",
+        "Do you think cities should spend public money on large sports stadiums? Explain your opinion."
+      ],
+      "bicara": 45
+    },
+    {
+      "id": "s-044",
+      "tipe": "listen-repeat",
+      "judul": "Residence Hall Move-In Day",
+      "penulis": "Claude (AI)",
+      "situasi": "You are helping with move-in day at a student residence hall. Listen to the resident advisor and repeat each sentence exactly.",
+      "kalimat": [
+        "Welcome to your new home.",
+        "Pick up your keys at this table.",
+        "The elevators are reserved for heavy boxes today.",
+        "Parking outside the entrance is limited to twenty minutes.",
+        "Each room comes with a bed, a desk, and a closet.",
+        "If something in your room is damaged, report it online before the weekend.",
+        "Residents are invited to a short meeting in the common room this evening to discuss shared responsibilities."
+      ]
+    },
+    {
+      "id": "s-045",
+      "tipe": "interview",
+      "judul": "Clothing and Personal Style",
+      "penulis": "Claude (AI)",
+      "situasi": "You have volunteered for a study about how people choose what to wear. A researcher will ask you some questions.",
+      "pertanyaan": [
+        "Thanks for your help. What do you usually wear on an ordinary weekday?",
+        "Can you describe an occasion when you thought carefully about what to wear?",
+        "Some people say that school uniforms benefit students. Do you agree? Why or why not?",
+        "Do you think it is fair for people to be judged at work by the way they dress? Why?"
+      ],
+      "bicara": 45
+    },
+    {
+      "id": "s-046",
+      "tipe": "listen-repeat",
+      "judul": "Farmers' Market Stall",
+      "penulis": "Claude (AI)",
+      "situasi": "You are helping to sell produce at a weekend farmers' market. Listen to the farmer and repeat each sentence exactly.",
+      "kalimat": [
+        "These apples are very fresh.",
+        "Put the price signs in front.",
+        "We picked the strawberries early this morning.",
+        "Keep the leafy greens in the shade under the table.",
+        "Customers can pay with cash or by scanning this code.",
+        "If someone asks how to cook the squash, hand them one of our recipe cards.",
+        "Toward closing time, we lower the price of soft fruit so that less of it goes to waste."
+      ]
+    },
+    {
+      "id": "s-047",
+      "tipe": "interview",
+      "judul": "Photos and Personal Memories",
+      "penulis": "Claude (AI)",
+      "situasi": "You are taking part in a study about how people record their experiences. An interviewer will ask you a few questions.",
+      "pertanyaan": [
+        "Thank you for joining. How often do you take photographs?",
+        "Can you describe a photo that is special to you and explain what it shows?",
+        "Some people think that taking many pictures keeps us from enjoying the moment. What is your opinion?",
+        "Do you think people should need permission before posting pictures of others online? Why or why not?"
+      ],
+      "bicara": 45
+    },
+    {
+      "id": "s-048",
+      "tipe": "listen-repeat",
+      "judul": "Pottery Studio Introduction",
+      "penulis": "Claude (AI)",
+      "situasi": "You are joining the staff of a community pottery studio. Listen to the instructor and repeat each sentence exactly.",
+      "kalimat": [
+        "Put on an apron.",
+        "The wet clay is stored over here.",
+        "Please wipe the wheel after you use it.",
+        "Carve your initials into the bottom of each piece.",
+        "Unfinished work should be covered with plastic so it stays soft.",
+        "Never pour leftover clay into the sink, because it can easily block the pipes.",
+        "Pieces usually need to dry for about a week before they can safely go into the kiln."
+      ]
+    },
+    {
+      "id": "s-049",
+      "tipe": "interview",
+      "judul": "Weather and the Seasons",
+      "penulis": "Claude (AI)",
+      "situasi": "You have agreed to participate in a survey about how weather affects daily life. A researcher will ask you a few questions.",
+      "pertanyaan": [
+        "Thanks for being here. What is the weather usually like where you live?",
+        "Can you tell me about a time when the weather changed your plans?",
+        "Some people claim that the weather strongly affects their mood and productivity. Is that true for you? Why or why not?",
+        "Would you rather live in a place with four distinct seasons or one that is mild all year? Why?"
+      ],
+      "bicara": 45
+    },
+    {
+      "id": "s-050",
+      "tipe": "listen-repeat",
+      "judul": "Campus Mail Room",
+      "penulis": "Claude (AI)",
+      "situasi": "You are a new assistant in a university mail room. Listen to your supervisor and repeat each sentence exactly.",
+      "kalimat": [
+        "Scan each package first.",
+        "Letters go into the numbered boxes.",
+        "Students receive a message when a parcel arrives.",
+        "Ask for a student card before releasing any item.",
+        "Packages that contain food should be placed on the front shelf.",
+        "If the name on a label is unclear, set the item aside and check the directory.",
+        "Any parcel that has not been collected within two weeks is normally returned to the original sender."
+      ]
     },
 
     // TAMBAHKAN SOAL BARU DI SINI (SPEAKING)
